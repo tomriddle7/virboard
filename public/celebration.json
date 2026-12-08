@@ -2046,6 +2046,50 @@
     "link": " "
   },
   {
+    "id": "bday-stelive-abyss-toa-2026",
+    "vtuber_id": "stelive-abyss-toa",
+    "title": "🎂 시즈키 토아 2026년 생일",
+    "event_start_at": "2026-11-22 0:00",
+    "event_end_at": "2026-11-22 23:59",
+    "color": "bg-[#513661]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-stelive-abyss-rang-2026",
+    "vtuber_id": "stelive-abyss-rang",
+    "title": "🎂 코가네 랑 2026년 생일",
+    "event_start_at": "2026-08-22 0:00",
+    "event_end_at": "2026-08-22 23:59",
+    "color": "bg-[#c29730]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-stelive-abyss-hiyori-2026",
+    "vtuber_id": "stelive-abyss-hiyori",
+    "title": "🎂 하나요 히요리 2026년 생일",
+    "event_start_at": "2026-03-31 0:00",
+    "event_end_at": "2026-03-31 23:59",
+    "color": "bg-[#f99abd]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-stelive-abyss-mary-2026",
+    "vtuber_id": "stelive-abyss-mary",
+    "title": "🎂 토키노 메리 2026년 생일",
+    "event_start_at": "2026-06-13 0:00",
+    "event_end_at": "2026-06-13 23:59",
+    "color": "bg-[#eed06f]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
     "id": "bday-projecti-honeyz-churros-2026",
     "vtuber_id": "projecti-honeyz-churros",
     "title": "🎂 허니츄러스 2026년 생일",
@@ -2151,6 +2195,50 @@
     "event_start_at": "2026-05-25 0:00",
     "event_end_at": "2026-05-25 23:59",
     "color": "bg-[#ffe1a9]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-projecti-lymslt-ziyu-2026",
+    "vtuber_id": "projecti-lymslt-ziyu",
+    "title": "🎂 지유 2026년 생일",
+    "event_start_at": "2026-06-16 0:00",
+    "event_end_at": "2026-06-16 23:59",
+    "color": "bg-[#3c8355]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-projecti-lymslt-rin-2026",
+    "vtuber_id": "projecti-lymslt-rin",
+    "title": "🎂 채린 2026년 생일",
+    "event_start_at": "2026-08-18 0:00",
+    "event_end_at": "2026-08-18 23:59",
+    "color": "bg-[#fec3c9]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-projecti-lymslt-kaya-2026",
+    "vtuber_id": "projecti-lymslt-kaya",
+    "title": "🎂 카야 2026년 생일",
+    "event_start_at": "2026-07-17 0:00",
+    "event_end_at": "2026-07-17 23:59",
+    "color": "bg-[#4266c6]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-projecti-lymslt-oo-2026",
+    "vtuber_id": "projecti-lymslt-oo",
+    "title": "🎂 영영 2026년 생일",
+    "event_start_at": "2026-10-10 0:00",
+    "event_end_at": "2026-10-10 23:59",
+    "color": "bg-[#fdf2b4]",
     "type": "생일",
     "location": "",
     "link": " "
