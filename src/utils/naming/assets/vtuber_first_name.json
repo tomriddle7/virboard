@@ -1,860 +1,7120 @@
 {
-    "vtuberNames": {
-        "wood": [
-            {
-                "name": "Arancium",
-                "kr": "아란치움",
-                "meaning": "오렌지",
-                "gender": "neutral"
-            },
-            {
-                "name": "Arbor",
-                "kr": "아르보르",
-                "meaning": "나무",
-                "gender": "neutral"
-            },
-            {
-                "name": "Floris",
-                "kr": "플로리스",
-                "meaning": "꽃",
-                "gender": "neutral"
-            },
-            {
-                "name": "Herba",
-                "kr": "헤르바",
-                "meaning": "풀, 약초",
-                "gender": "female"
-            },
-            {
-                "name": "Laura",
-                "kr": "라우라",
-                "meaning": "월계수",
-                "gender": "female"
-            },
-            {
-                "name": "Lilium",
-                "kr": "릴리움",
-                "meaning": "백합",
-                "gender": "neutral"
-            },
-            {
-                "name": "Mariposa",
-                "kr": "마리포사",
-                "meaning": "나비",
-                "gender": "female"
-            },
-            {
-                "name": "Natura",
-                "kr": "나투라",
-                "meaning": "자연",
-                "gender": "female"
-            },
-            {
-                "name": "Phyllis",
-                "kr": "필리스",
-                "meaning": "잎이 무성한 가지",
-                "gender": "female"
-            },
-            {
-                "name": "Rana",
-                "kr": "라나",
-                "meaning": "개구리",
-                "gender": "female"
-            },
-            {
-                "name": "Rosa",
-                "kr": "로사",
-                "meaning": "장미",
-                "gender": "female"
-            },
-            {
-                "name": "Trifolium",
-                "kr": "트리폴리움",
-                "meaning": "클로버",
-                "gender": "neutral"
-            },
-            {
-                "name": "Tigris",
-                "kr": "티그리스",
-                "meaning": "호랑이",
-                "gender": "male"
-            },
-            {
-                "name": "Calantha",
-                "kr": "칼란타",
-                "meaning": "꽃 이름 (아름다움)",
-                "gender": "female"
-            },
-            {
-                "name": "Briar",
-                "kr": "브라이어",
-                "meaning": "가시나무",
-                "gender": "neutral"
-            },
-            {
-                "name": "Daphne",
-                "kr": "다프네",
-                "meaning": "아폴로의 연인 (월계수)",
-                "gender": "female"
-            },
-            {
-                "name": "Rowan",
-                "kr": "로완",
-                "meaning": "마법의 나무",
-                "gender": "neutral"
-            },
-            {
-                "name": "Sawyer",
-                "kr": "소이어",
-                "meaning": "나무를 베는 사람",
-                "gender": "male"
-            },
-            {
-                "name": "Willow",
-                "kr": "윌로우",
-                "meaning": "버드나무",
-                "gender": "female"
-            },
-            {
-                "name": "Flora",
-                "kr": "플로라",
-                "meaning": "꽃/식물군",
-                "gender": "female"
-            },
-            {
-                "name": "Ivy",
-                "kr": "아이비",
-                "meaning": "담쟁이덩굴",
-                "gender": "female"
-            },
-            {
-                "name": "Rose",
-                "kr": "로즈",
-                "meaning": "장미",
-                "gender": "female"
-            },
-            {
-                "name": "Silvestra",
-                "kr": "실베스트라",
-                "meaning": "숲의, 야생의",
-                "gender": "female"
-            },
-            {
-                "name": "Leo",
-                "kr": "레오",
-                "meaning": "사자",
-                "gender": "male"
-            }
+  "vtuberNames": {
+    "wood": [
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "유이",
+        "kr": "유이",
+        "kanji": "柳伊",
+        "romaji": "Yui",
+        "meaning": "버드나무처럼 유연하고 고운",
+        "gender": "female",
+        "strokes": 6,
+        "pronunciationElements": [
+          "土",
+          "土"
         ],
-        "fire": [
-            {
-                "name": "Angelus",
-                "kr": "안겔루스",
-                "meaning": "천사",
-                "gender": "male"
-            },
-            {
-                "name": "Aileen",
-                "kr": "에일린",
-                "meaning": "빛",
-                "gender": "female"
-            },
-            {
-                "name": "Amor",
-                "kr": "아모르",
-                "meaning": "사랑",
-                "gender": "male"
-            },
-            {
-                "name": "Aestas",
-                "kr": "아이스타스",
-                "meaning": "여름",
-                "gender": "female"
-            },
-            {
-                "name": "Aura",
-                "kr": "아우라",
-                "meaning": "공기, 미풍",
-                "gender": "female"
-            },
-            {
-                "name": "Bellum",
-                "kr": "벨리움",
-                "meaning": "전쟁",
-                "gender": "neutral"
-            },
-            {
-                "name": "Bellatrix",
-                "kr": "벨라트릭스",
-                "meaning": "여전사",
-                "gender": "female"
-            },
-            {
-                "name": "Carmen",
-                "kr": "카르맨",
-                "meaning": "노래, 시",
-                "gender": "female"
-            },
-            {
-                "name": "Corona",
-                "kr": "코로나",
-                "meaning": "왕관",
-                "gender": "female"
-            },
-            {
-                "name": "Diabolus",
-                "kr": "디아볼로스",
-                "meaning": "악마",
-                "gender": "male"
-            },
-            {
-                "name": "Daemon",
-                "kr": "데몬",
-                "meaning": "악마",
-                "gender": "male"
-            },
-            {
-                "name": "Emotio",
-                "kr": "에모티오",
-                "meaning": "감정, 감동",
-                "gender": "neutral"
-            },
-            {
-                "name": "Gaudium",
-                "kr": "가우디움",
-                "meaning": "기쁨, 환희",
-                "gender": "neutral"
-            },
-            {
-                "name": "Gloria",
-                "kr": "글로리아",
-                "meaning": "명예, 영광",
-                "gender": "female"
-            },
-            {
-                "name": "Ignis",
-                "kr": "이그니스",
-                "meaning": "불",
-                "gender": "male"
-            },
-            {
-                "name": "Lampas",
-                "kr": "람파스",
-                "meaning": "등불, 등잔",
-                "gender": "female"
-            },
-            {
-                "name": "Lumen",
-                "kr": "루멘",
-                "meaning": "빛",
-                "gender": "neutral"
-            },
-            {
-                "name": "Lucifer",
-                "kr": "루치페르",
-                "meaning": "샛별",
-                "gender": "male"
-            },
-            {
-                "name": "Nova",
-                "kr": "노바",
-                "meaning": "새로운 별",
-                "gender": "female"
-            },
-            {
-                "name": "Risus",
-                "kr": "리수스",
-                "meaning": "웃음",
-                "gender": "male"
-            },
-            {
-                "name": "Ridere",
-                "kr": "리데레",
-                "meaning": "미소",
-                "gender": "neutral"
-            },
-            {
-                "name": "Ruber",
-                "kr": "루베르",
-                "meaning": "붉은, 빨간",
-                "gender": "neutral"
-            },
-            {
-                "name": "Sol",
-                "kr": "솔",
-                "meaning": "해",
-                "gender": "male"
-            },
-            {
-                "name": "Stella",
-                "kr": "스텔라",
-                "meaning": "별",
-                "gender": "female"
-            },
-            {
-                "name": "Victoria",
-                "kr": "빅토리아",
-                "meaning": "승리",
-                "gender": "female"
-            },
-            {
-                "name": "Aurora",
-                "kr": "아우로라",
-                "meaning": "여신의 이름, 북극광",
-                "gender": "female"
-            },
-            {
-                "name": "Ember",
-                "kr": "엠버",
-                "meaning": "불꽃",
-                "gender": "neutral"
-            },
-            {
-                "name": "Icarus",
-                "kr": "이카루스",
-                "meaning": "날개를 단 인간",
-                "gender": "male"
-            },
-            {
-                "name": "Lucian",
-                "kr": "루시안",
-                "meaning": "빛의 신",
-                "gender": "male"
-            },
-            {
-                "name": "Orion",
-                "kr": "오리온",
-                "meaning": "사냥꾼",
-                "gender": "male"
-            },
-            {
-                "name": "Phoenix",
-                "kr": "피닉스",
-                "meaning": "불사조",
-                "gender": "neutral"
-            },
-            {
-                "name": "Sirius",
-                "kr": "시리우스",
-                "meaning": "별자리의 이름",
-                "gender": "male"
-            },
-            {
-                "name": "Vega",
-                "kr": "베가",
-                "meaning": "밝은 별",
-                "gender": "female"
-            },
-            {
-                "name": "Zephyr",
-                "kr": "제퍼",
-                "meaning": "서풍",
-                "gender": "male"
-            },
-            {
-                "name": "Seraphina",
-                "kr": "세라핀나",
-                "meaning": "천사(세라핌)",
-                "gender": "female"
-            },
-            {
-                "name": "Athena",
-                "kr": "아테나",
-                "meaning": "지혜와 전략의 여신",
-                "gender": "female"
-            },
-            {
-                "name": "Aria",
-                "kr": "아리아",
-                "meaning": "노래",
-                "gender": "female"
-            },
-            {
-                "name": "Eros",
-                "kr": "에로스",
-                "meaning": "사랑의 신",
-                "gender": "male"
-            }
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          6
         ],
-        "earth": [
-            {
-                "name": "Aeternum",
-                "kr": "아이테르눔",
-                "meaning": "영원",
-                "gender": "neutral"
-            },
-            {
-                "name": "Amicitia",
-                "kr": "아미키티아",
-                "meaning": "우정",
-                "gender": "female"
-            },
-            {
-                "name": "Accredere",
-                "kr": "아크레데레",
-                "meaning": "신용",
-                "gender": "neutral"
-            },
-            {
-                "name": "Bonita",
-                "kr": "보니따",
-                "meaning": "아름다운",
-                "gender": "female"
-            },
-            {
-                "name": "Beatrice",
-                "kr": "비아트리스",
-                "meaning": "축복받은",
-                "gender": "female"
-            },
-            {
-                "name": "Basilica",
-                "kr": "바실리카",
-                "meaning": "대성당",
-                "gender": "female"
-            },
-            {
-                "name": "Bella",
-                "kr": "벨라",
-                "meaning": "예쁜, 멋진",
-                "gender": "female"
-            },
-            {
-                "name": "Cordelia",
-                "kr": "코델리아",
-                "meaning": "바다의 보석",
-                "gender": "female"
-            },
-            {
-                "name": "Creator",
-                "kr": "크레아토르",
-                "meaning": "창조주",
-                "gender": "male"
-            },
-            {
-                "name": "Capitalis",
-                "kr": "카피탈리스",
-                "meaning": "으뜸가는",
-                "gender": "male"
-            },
-            {
-                "name": "Cara",
-                "kr": "카라",
-                "meaning": "귀여운, 소중한",
-                "gender": "female"
-            },
-            {
-                "name": "Dorothy",
-                "kr": "도로시",
-                "meaning": "신이 내린 선물",
-                "gender": "female"
-            },
-            {
-                "name": "Dea",
-                "kr": "데아",
-                "meaning": "여신",
-                "gender": "female"
-            },
-            {
-                "name": "Equus",
-                "kr": "에쿠스",
-                "meaning": "말",
-                "gender": "male"
-            },
-            {
-                "name": "Essentia",
-                "kr": "엣센티아",
-                "meaning": "정수, 본성",
-                "gender": "female"
-            },
-            {
-                "name": "Fortuna",
-                "kr": "포르투나",
-                "meaning": "행운, 운명",
-                "gender": "female"
-            },
-            {
-                "name": "Familia",
-                "kr": "파밀리아",
-                "meaning": "가족, 가문",
-                "gender": "female"
-            },
-            {
-                "name": "Felix",
-                "kr": "펠릭스",
-                "meaning": "행복한, 복 있는",
-                "gender": "male"
-            },
-            {
-                "name": "Gratia",
-                "kr": "그라티아",
-                "meaning": "은혜, 은총",
-                "gender": "female"
-            },
-            {
-                "name": "Lactea",
-                "kr": "락테아",
-                "meaning": "은하수",
-                "gender": "female"
-            },
-            {
-                "name": "Lapis",
-                "kr": "라피스",
-                "meaning": "돌",
-                "gender": "male"
-            },
-            {
-                "name": "Margarita",
-                "kr": "마르가리타",
-                "meaning": "진주",
-                "gender": "female"
-            },
-            {
-                "name": "Magnus",
-                "kr": "마그누스",
-                "meaning": "거대한",
-                "gender": "male"
-            },
-            {
-                "name": "Mel",
-                "kr": "멜",
-                "meaning": "꿀",
-                "gender": "neutral"
-            },
-            {
-                "name": "Nectar",
-                "kr": "넥타르",
-                "meaning": "달콤한 음료",
-                "gender": "neutral"
-            },
-            {
-                "name": "Orbis",
-                "kr": "오르비스",
-                "meaning": "구형, 구",
-                "gender": "male"
-            },
-            {
-                "name": "Petra",
-                "kr": "페트라",
-                "meaning": "바위",
-                "gender": "female"
-            },
-            {
-                "name": "Spatium",
-                "kr": "스파티움",
-                "meaning": "공간",
-                "gender": "neutral"
-            },
-            {
-                "name": "Terra",
-                "kr": "테라",
-                "meaning": "땅",
-                "gender": "female"
-            },
-            {
-                "name": "Universum",
-                "kr": "우니베르줌",
-                "meaning": "우주",
-                "gender": "neutral"
-            },
-            {
-                "name": "Gemma",
-                "kr": "제마",
-                "meaning": "보석",
-                "gender": "female"
-            },
-            {
-                "name": "Jasper",
-                "kr": "재스퍼",
-                "meaning": "보석",
-                "gender": "male"
-            },
-            {
-                "name": "Daxton",
-                "kr": "닥스턴",
-                "meaning": "기분 좋은 돌",
-                "gender": "male"
-            },
-            {
-                "name": "Eden",
-                "kr": "에덴",
-                "meaning": "모든 것이 아름다운 곳",
-                "gender": "neutral"
-            },
-            {
-                "name": "Vida",
-                "kr": "비다",
-                "meaning": "삶",
-                "gender": "female"
-            },
-            {
-                "name": "Cosima",
-                "kr": "코시마",
-                "meaning": "우주의 조화",
-                "gender": "female"
-            },
-            {
-                "name": "Caleb",
-                "kr": "카렙",
-                "meaning": "강한, 믿음직한",
-                "gender": "male"
-            }
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "연우",
+        "kr": "연우",
+        "kanji": "蓮雨",
+        "romaji": "Yeonwoo",
+        "meaning": "연꽃 위에 내리는 맑은 비",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "土"
         ],
-        "metal": [
-            {
-                "name": "Aurum",
-                "kr": "아우룸",
-                "meaning": "황금",
-                "gender": "neutral"
-            },
-            {
-                "name": "Ferrum",
-                "kr": "페룸",
-                "meaning": "철",
-                "gender": "neutral"
-            },
-            {
-                "name": "Gladius",
-                "kr": "글라디우스",
-                "meaning": "검",
-                "gender": "male"
-            },
-            {
-                "name": "Justitia",
-                "kr": "유스티티아",
-                "meaning": "정의, 공정",
-                "gender": "female"
-            },
-            {
-                "name": "Judicis",
-                "kr": "유디키스",
-                "meaning": "재판관, 판사",
-                "gender": "male"
-            },
-            {
-                "name": "Axl",
-                "kr": "액슬",
-                "meaning": "신의 검",
-                "gender": "male"
-            },
-            {
-                "name": "Sterling",
-                "kr": "스털링",
-                "meaning": "고결한, 빛나는",
-                "gender": "male"
-            },
-            {
-                "name": "Talon",
-                "kr": "탤런",
-                "meaning": "발톱",
-                "gender": "male"
-            },
-            {
-                "name": "Tristan",
-                "kr": "트리스탄",
-                "meaning": "기사",
-                "gender": "male"
-            },
-            {
-                "name": "Xander",
-                "kr": "잔더",
-                "meaning": "디펜더",
-                "gender": "male"
-            },
-            {
-                "name": "Xavier",
-                "kr": "자비어",
-                "meaning": "신성한, 새로운 집",
-                "gender": "male"
-            },
-            {
-                "name": "Reese",
-                "kr": "리스",
-                "meaning": "정의",
-                "gender": "neutral"
-            }
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          14
         ],
-        "water": [
-            {
-                "name": "Aqua",
-                "kr": "아쿠아",
-                "meaning": "물",
-                "gender": "female"
-            },
-            {
-                "name": "Atrox",
-                "kr": "아트록스",
-                "meaning": "공포",
-                "gender": "male"
-            },
-            {
-                "name": "Caligo",
-                "kr": "칼리고",
-                "meaning": "안개",
-                "gender": "female"
-            },
-            {
-                "name": "Chaos",
-                "kr": "카오스",
-                "meaning": "혼돈",
-                "gender": "neutral"
-            },
-            {
-                "name": "Glacies",
-                "kr": "글라키에스",
-                "meaning": "얼음",
-                "gender": "female"
-            },
-            {
-                "name": "Hielo",
-                "kr": "이엘로",
-                "meaning": "얼음",
-                "gender": "neutral"
-            },
-            {
-                "name": "Hiemis",
-                "kr": "히에미스",
-                "meaning": "겨울",
-                "gender": "female"
-            },
-            {
-                "name": "Inferna",
-                "kr": "인페르나",
-                "meaning": "지옥",
-                "gender": "female"
-            },
-            {
-                "name": "Lacrima",
-                "kr": "라크리마",
-                "meaning": "눈물",
-                "gender": "female"
-            },
-            {
-                "name": "Luna",
-                "kr": "루나",
-                "meaning": "달",
-                "gender": "female"
-            },
-            {
-                "name": "Maris",
-                "kr": "마리스",
-                "meaning": "바다, 해안",
-                "gender": "female"
-            },
-            {
-                "name": "Mors",
-                "kr": "모르스",
-                "meaning": "죽음",
-                "gender": "female"
-            },
-            {
-                "name": "Nebula",
-                "kr": "네불라",
-                "meaning": "구름",
-                "gender": "female"
-            },
-            {
-                "name": "Nix",
-                "kr": "닉스",
-                "meaning": "눈(Snow)",
-                "gender": "female"
-            },
-            {
-                "name": "Niveus",
-                "kr": "니베우스",
-                "meaning": "순백의",
-                "gender": "male"
-            },
-            {
-                "name": "Nox",
-                "kr": "녹스",
-                "meaning": "어둠",
-                "gender": "female"
-            },
-            {
-                "name": "Seio",
-                "kr": "시오",
-                "meaning": "물결",
-                "gender": "neutral"
-            },
-            {
-                "name": "Caspian",
-                "kr": "카스피안",
-                "meaning": "카스피해",
-                "gender": "male"
-            },
-            {
-                "name": "Darya",
-                "kr": "다리야",
-                "meaning": "해변",
-                "gender": "female"
-            },
-            {
-                "name": "Eira",
-                "kr": "에이라",
-                "meaning": "눈",
-                "gender": "female"
-            },
-            {
-                "name": "Eirlys",
-                "kr": "에어리스",
-                "meaning": "눈",
-                "gender": "female"
-            },
-            {
-                "name": "Kai",
-                "kr": "카이",
-                "meaning": "바다",
-                "gender": "male"
-            },
-            {
-                "name": "Naida",
-                "kr": "나이다",
-                "meaning": "물의 요정",
-                "gender": "female"
-            },
-            {
-                "name": "Nyx",
-                "kr": "닉스",
-                "meaning": "밤의 여신",
-                "gender": "female"
-            },
-            {
-                "name": "Ophelia",
-                "kr": "오펠리아",
-                "meaning": "해변가의 여인",
-                "gender": "female"
-            },
-            {
-                "name": "Rayne",
-                "kr": "레인",
-                "meaning": "비",
-                "gender": "neutral"
-            },
-            {
-                "name": "Selene",
-                "kr": "셀레네",
-                "meaning": "달의 여신",
-                "gender": "female"
-            },
-            {
-                "name": "Yara",
-                "kr": "야라",
-                "meaning": "물의 여신",
-                "gender": "female"
-            },
-            {
-                "name": "Ayla",
-                "kr": "아일라",
-                "meaning": "달빛",
-                "gender": "female"
-            },
-            {
-                "name": "Liriel",
-                "kr": "리리엘",
-                "meaning": "하늘의 노래",
-                "gender": "female"
-            }
-        ]
-    }
+        "kanjiStrokes": 31
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "설화",
+        "kr": "설화",
+        "kanji": "雪花",
+        "romaji": "Seolhwa",
+        "meaning": "눈 속에서 피어나는 고결한 꽃",
+        "gender": "female",
+        "strokes": 16,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          10
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "아린",
+        "kr": "아린",
+        "kanji": "雅璘",
+        "romaji": "Arin",
+        "meaning": "우아하고 영롱하게 빛나는 옥",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          17
+        ],
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "도화",
+        "kr": "도화",
+        "kanji": "桃花",
+        "romaji": "Dohwa",
+        "meaning": "복사꽃처럼 화사한 매력",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          10
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "류하",
+        "kr": "류하",
+        "kanji": "柳夏",
+        "romaji": "Ryuha",
+        "meaning": "여름날 바람에 흔들리는 버들",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          10
+        ],
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "수아",
+        "kr": "수아",
+        "kanji": "秀芽",
+        "romaji": "Sua",
+        "meaning": "빼어나게 돋아나는 새싹",
+        "gender": "female",
+        "strokes": 7,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          7,
+          10
+        ],
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "채원",
+        "kr": "채원",
+        "kanji": "彩園",
+        "romaji": "Chaewon",
+        "meaning": "다채로운 꽃이 가득한 정원",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          13
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "하린",
+        "kr": "하린",
+        "kanji": "夏璘",
+        "romaji": "Harin",
+        "meaning": "여름 햇살 아래 빛나는 옥",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          17
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "세아",
+        "kr": "세아",
+        "kanji": "世雅",
+        "romaji": "Sea",
+        "meaning": "세상에 우아함을 피우는",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          5,
+          12
+        ],
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "소율",
+        "kr": "소율",
+        "kanji": "素栗",
+        "romaji": "Soyul",
+        "meaning": "맑고 단단한 밤나무의 결실",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          10
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "청아",
+        "kr": "청아",
+        "kanji": "淸雅",
+        "romaji": "Cheonga",
+        "meaning": "푸르고 맑으며 우아한 기품",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          12
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "연하",
+        "kr": "연하",
+        "kanji": "蓮夏",
+        "romaji": "Yeonha",
+        "meaning": "여름날 활짝 핀 연꽃",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          10
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "모아",
+        "kr": "모아",
+        "kanji": "慕雅",
+        "romaji": "Moa",
+        "meaning": "우아함과 푸르름을 사모하는",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          15,
+          12
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "비류",
+        "kr": "비류",
+        "kanji": "飛柳",
+        "romaji": "Biryu",
+        "meaning": "바람을 타고 날아오르는 버들",
+        "gender": "male",
+        "strokes": 11,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          9
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "시목",
+        "kr": "시목",
+        "kanji": "時木",
+        "romaji": "Simok",
+        "meaning": "세월을 지키는 굳건한 나무",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "水"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          12
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "하랑",
+        "kr": "하랑",
+        "kanji": "夏朗",
+        "romaji": "Harang",
+        "meaning": "여름 숲처럼 맑고 쾌활한",
+        "gender": "male",
+        "strokes": 13,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          11
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "연초",
+        "kr": "연초",
+        "kanji": "蓮草",
+        "romaji": "Yeoncho",
+        "meaning": "신비로운 연못의 풀빛",
+        "gender": "neutral",
+        "strokes": 11,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          12
+        ],
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "청하",
+        "kr": "청하",
+        "kanji": "靑河",
+        "romaji": "Cheongha",
+        "meaning": "푸른 숲을 흐르는 맑은 물줄기",
+        "gender": "neutral",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          9
+        ],
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "다연",
+        "kr": "다연",
+        "kanji": "多蓮",
+        "romaji": "Dayeon",
+        "meaning": "연꽃처럼 품위가 넘치는",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          6,
+          17
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "림하",
+        "kr": "림하",
+        "kanji": "林下",
+        "romaji": "Rimha",
+        "meaning": "숲 아래 불어오는 서늘한 바람",
+        "gender": "male",
+        "strokes": 13,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          3
+        ],
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "풍하",
+        "kr": "풍하",
+        "kanji": "風河",
+        "romaji": "Pungha",
+        "meaning": "바람을 타고 흐르는 숲의 노래",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          9
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "해솔",
+        "kr": "해솔",
+        "kanji": "",
+        "romaji": "Haesol",
+        "meaning": "해처럼 밝고 소나무처럼 푸른",
+        "gender": "neutral",
+        "strokes": 15,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "초록",
+        "kr": "초록",
+        "kanji": "",
+        "romaji": "Chorok",
+        "meaning": "생기 넘치는 푸른 숲빛",
+        "gender": "neutral",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "봄이",
+        "kr": "봄이",
+        "kanji": "",
+        "romaji": "Bomi",
+        "meaning": "따스한 봄날의 새싹",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "나비",
+        "kr": "나비",
+        "kanji": "",
+        "romaji": "Nabi",
+        "meaning": "꽃잎 위를 노니는 자유로운 나비",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "가온",
+        "kr": "가온",
+        "kanji": "",
+        "romaji": "Gaon",
+        "meaning": "세상의 중심에서 자라는 나무",
+        "gender": "male",
+        "strokes": 8,
+        "pronunciationElements": [
+          "木",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "산들",
+        "kr": "산들",
+        "kanji": "",
+        "romaji": "Sandeul",
+        "meaning": "숲속을 스치는 기분 좋은 바람",
+        "gender": "male",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "푸름",
+        "kr": "푸름",
+        "kanji": "",
+        "romaji": "Pureum",
+        "meaning": "싱그럽게 뻗어 나가는 푸른 기운",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "솔비",
+        "kr": "솔비",
+        "kanji": "",
+        "romaji": "Solbi",
+        "meaning": "소나무에 내리는 맑은 단비",
+        "gender": "female",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "목연",
+        "kr": "목연",
+        "kanji": "木蓮",
+        "romaji": "Mokyeon",
+        "meaning": "고고하게 피어난 목련꽃",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          17
+        ],
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "korean",
+        "element": "wood",
+        "name": "동우",
+        "kr": "동우",
+        "kanji": "東宇",
+        "romaji": "Dongu",
+        "meaning": "동쪽 숲의 기운을 품은 큰 그릇",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          6
+        ],
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "サクラ",
+        "kr": "사쿠라",
+        "kanji": "桜",
+        "romaji": "Sakura",
+        "meaning": "벚꽃",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "カエデ",
+        "kr": "카에데",
+        "kanji": "楓",
+        "romaji": "Kaede",
+        "meaning": "단풍나무",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ユズ",
+        "kr": "유즈",
+        "kanji": "柚",
+        "romaji": "Yuzu",
+        "meaning": "유자",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ツバキ",
+        "kr": "츠바키",
+        "kanji": "椿",
+        "romaji": "Tsubaki",
+        "meaning": "동백",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "モエ",
+        "kr": "모에",
+        "kanji": "萌",
+        "romaji": "Moe",
+        "meaning": "싹틈, 시작",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "リンゴ",
+        "kr": "링고",
+        "kanji": "林檎",
+        "romaji": "Ringo",
+        "meaning": "사과",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ハルカ",
+        "kr": "하루카",
+        "kanji": "遥",
+        "romaji": "Haruka",
+        "meaning": "아득한 봄의 기운",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ミドリ",
+        "kr": "미도리",
+        "kanji": "緑",
+        "romaji": "Midori",
+        "meaning": "싱그러운 초록빛",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ワカバ",
+        "kr": "와카바",
+        "kanji": "若葉",
+        "romaji": "Wakaba",
+        "meaning": "푸른 새싹",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "アオイ",
+        "kr": "아오이",
+        "kanji": "葵",
+        "romaji": "Aoi",
+        "meaning": "해바라기 / 접시꽃",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "イツキ",
+        "kr": "이츠키",
+        "kanji": "樹",
+        "romaji": "Itsuki",
+        "meaning": "울창한 큰 나무",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ハヤテ",
+        "kr": "하야테",
+        "kanji": "疾風",
+        "romaji": "Hayate",
+        "meaning": "숲을 가르는 질풍",
+        "gender": "male",
+        "strokes": 7,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "レン",
+        "kr": "렌",
+        "kanji": "蓮",
+        "romaji": "Ren",
+        "meaning": "고결한 연꽃",
+        "gender": "neutral",
+        "strokes": 3,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ラン",
+        "kr": "란",
+        "kanji": "蘭",
+        "romaji": "Ran",
+        "meaning": "향기로운 난초",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "スミレ",
+        "kr": "스미레",
+        "kanji": "菫",
+        "romaji": "Sumire",
+        "meaning": "제비꽃",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "フウカ",
+        "kr": "후우카",
+        "kanji": "風花",
+        "romaji": "Fuuka",
+        "meaning": "바람에 흩날리는 꽃잎",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "モモ",
+        "kr": "모모",
+        "kanji": "桃",
+        "romaji": "Momo",
+        "meaning": "복숭아꽃",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "アンズ",
+        "kr": "안즈",
+        "kanji": "杏",
+        "romaji": "Anzu",
+        "meaning": "살구꽃",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 7
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ウメ",
+        "kr": "우메",
+        "kanji": "梅",
+        "romaji": "Ume",
+        "meaning": "매화꽃",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "キク",
+        "kr": "키쿠",
+        "kanji": "菊",
+        "romaji": "Kiku",
+        "meaning": "국화",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ヤナギ",
+        "kr": "야나기",
+        "kanji": "柳",
+        "romaji": "Yanagi",
+        "meaning": "버드나무",
+        "gender": "male",
+        "strokes": 9,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ヒイラギ",
+        "kr": "히이라기",
+        "kanji": "柊",
+        "romaji": "Hiiragi",
+        "meaning": "호랑가시나무",
+        "gender": "male",
+        "strokes": 11,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "カズハ",
+        "kr": "카즈하",
+        "kanji": "一葉",
+        "romaji": "Kazuha",
+        "meaning": "한 잎의 단풍",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "コノハ",
+        "kr": "코노하",
+        "kanji": "木葉",
+        "romaji": "Konoha",
+        "meaning": "나뭇잎",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ハル",
+        "kr": "하루",
+        "kanji": "春",
+        "romaji": "Haru",
+        "meaning": "따스한 봄",
+        "gender": "neutral",
+        "strokes": 4,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ソヨギ",
+        "kr": "소요기",
+        "kanji": "戦",
+        "romaji": "Soyogi",
+        "meaning": "바람에 살랑이는 잎",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "フジ",
+        "kr": "후지",
+        "kanji": "藤",
+        "romaji": "Fuji",
+        "meaning": "등나무 꽃",
+        "gender": "neutral",
+        "strokes": 6,
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "シオリ",
+        "kr": "시오리",
+        "kanji": "栞",
+        "romaji": "Shiori",
+        "meaning": "숲의 이정표 / 책갈피",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "メイ",
+        "kr": "메이",
+        "kanji": "芽",
+        "romaji": "Mei",
+        "meaning": "새로운 싹",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "アオバ",
+        "kr": "아오바",
+        "kanji": "青葉",
+        "romaji": "Aoba",
+        "meaning": "푸르른 잎사귀",
+        "gender": "male",
+        "strokes": 9,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "wood",
+        "name": "ナギ",
+        "kr": "나기",
+        "kanji": "凪",
+        "romaji": "Nagi",
+        "meaning": "바람이 멎은 고요함",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 6
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Arancium",
+        "kr": "아란치움",
+        "kanji": "",
+        "romaji": "Arancium",
+        "meaning": "오렌지",
+        "gender": "neutral",
+        "strokes": 19
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Arbor",
+        "kr": "아르보르",
+        "kanji": "",
+        "romaji": "Arbor",
+        "meaning": "나무",
+        "gender": "neutral",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Floris",
+        "kr": "플로리스",
+        "kanji": "",
+        "romaji": "Floris",
+        "meaning": "꽃",
+        "gender": "neutral",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Herba",
+        "kr": "헤르바",
+        "kanji": "",
+        "romaji": "Herba",
+        "meaning": "풀, 약초",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Laura",
+        "kr": "라우라",
+        "kanji": "",
+        "romaji": "Laura",
+        "meaning": "월계수",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Lilium",
+        "kr": "릴리움",
+        "kanji": "",
+        "romaji": "Lilium",
+        "meaning": "백합",
+        "gender": "neutral",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Mariposa",
+        "kr": "마리포사",
+        "kanji": "",
+        "romaji": "Mariposa",
+        "meaning": "나비",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Natura",
+        "kr": "나투라",
+        "kanji": "",
+        "romaji": "Natura",
+        "meaning": "자연",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Phyllis",
+        "kr": "필리스",
+        "kanji": "",
+        "romaji": "Phyllis",
+        "meaning": "잎이 무성한 가지",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Rana",
+        "kr": "라나",
+        "kanji": "",
+        "romaji": "Rana",
+        "meaning": "개구리",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Rosa",
+        "kr": "로사",
+        "kanji": "",
+        "romaji": "Rosa",
+        "meaning": "장미",
+        "gender": "female",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Trifolium",
+        "kr": "트리폴리움",
+        "kanji": "",
+        "romaji": "Trifolium",
+        "meaning": "클로버",
+        "gender": "neutral",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Tigris",
+        "kr": "티그리스",
+        "kanji": "",
+        "romaji": "Tigris",
+        "meaning": "호랑이",
+        "gender": "male",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Calantha",
+        "kr": "칼란타",
+        "kanji": "",
+        "romaji": "Calantha",
+        "meaning": "꽃 이름 (아름다움)",
+        "gender": "female",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Briar",
+        "kr": "브라이어",
+        "kanji": "",
+        "romaji": "Briar",
+        "meaning": "가시나무",
+        "gender": "neutral",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Daphne",
+        "kr": "다프네",
+        "kanji": "",
+        "romaji": "Daphne",
+        "meaning": "아폴로의 연인 (월계수)",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Rowan",
+        "kr": "로완",
+        "kanji": "",
+        "romaji": "Rowan",
+        "meaning": "마법의 나무",
+        "gender": "neutral",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Sawyer",
+        "kr": "소이어",
+        "kanji": "",
+        "romaji": "Sawyer",
+        "meaning": "나무를 베는 사람",
+        "gender": "male",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Willow",
+        "kr": "윌로우",
+        "kanji": "",
+        "romaji": "Willow",
+        "meaning": "버드나무",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Flora",
+        "kr": "플로라",
+        "kanji": "",
+        "romaji": "Flora",
+        "meaning": "꽃/식물군",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Ivy",
+        "kr": "아이비",
+        "kanji": "",
+        "romaji": "Ivy",
+        "meaning": "담쟁이덩굴",
+        "gender": "female",
+        "strokes": 6
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Rose",
+        "kr": "로즈",
+        "kanji": "",
+        "romaji": "Rose",
+        "meaning": "장미",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Silvestra",
+        "kr": "실베스트라",
+        "kanji": "",
+        "romaji": "Silvestra",
+        "meaning": "숲의, 야생의",
+        "gender": "female",
+        "strokes": 19
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Leo",
+        "kr": "레오",
+        "kanji": "",
+        "romaji": "Leo",
+        "meaning": "사자",
+        "gender": "male",
+        "strokes": 7
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Sylvan",
+        "kr": "실반",
+        "kanji": "",
+        "romaji": "Sylvan",
+        "meaning": "숲의 수호자",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Linden",
+        "kr": "린든",
+        "kanji": "",
+        "romaji": "Linden",
+        "meaning": "보리수 나무",
+        "gender": "neutral",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Alder",
+        "kr": "올더",
+        "kanji": "",
+        "romaji": "Alder",
+        "meaning": "오리나무 (전사의 나무)",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Cedar",
+        "kr": "시더",
+        "kanji": "",
+        "romaji": "Cedar",
+        "meaning": "삼나무",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Fern",
+        "kr": "펀",
+        "kanji": "",
+        "romaji": "Fern",
+        "meaning": "고사리, 푸른 잎",
+        "gender": "female",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Hazel",
+        "kr": "헤이즐",
+        "kanji": "",
+        "romaji": "Hazel",
+        "meaning": "개암나무, 지혜",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Olive",
+        "kr": "올리브",
+        "kanji": "",
+        "romaji": "Olive",
+        "meaning": "올리브 나무 (평화)",
+        "gender": "female",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Aspen",
+        "kr": "아스펜",
+        "kanji": "",
+        "romaji": "Aspen",
+        "meaning": "사시나무",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Bramble",
+        "kr": "브램블",
+        "kanji": "",
+        "romaji": "Bramble",
+        "meaning": "가시덤불",
+        "gender": "male",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Clover",
+        "kr": "클로버",
+        "kanji": "",
+        "romaji": "Clover",
+        "meaning": "네잎클로버 (행운)",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Forrest",
+        "kr": "포레스트",
+        "kanji": "",
+        "romaji": "Forrest",
+        "meaning": "울창한 숲",
+        "gender": "male",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Oberon",
+        "kr": "오베론",
+        "kanji": "",
+        "romaji": "Oberon",
+        "meaning": "요정의 왕",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Titania",
+        "kr": "티타니아",
+        "kanji": "",
+        "romaji": "Titania",
+        "meaning": "요정의 여왕",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Robin",
+        "kr": "로빈",
+        "kanji": "",
+        "romaji": "Robin",
+        "meaning": "울새 (숲의 전령)",
+        "gender": "neutral",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "wood",
+        "name": "Verdant",
+        "kr": "버던트",
+        "kanji": "",
+        "romaji": "Verdant",
+        "meaning": "신록의 푸름",
+        "gender": "male",
+        "strokes": 19
+      }
+    ],
+    "fire": [
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "화요",
+        "kr": "화요",
+        "kanji": "花曜",
+        "romaji": "Hwayo",
+        "meaning": "꽃처럼 화사하게 빛나는 날",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          18
+        ],
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "시요",
+        "kr": "시요",
+        "kanji": "時曜",
+        "romaji": "Siyo",
+        "meaning": "시간을 밝히는 찬란한 빛",
+        "gender": "female",
+        "strokes": 7,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          18
+        ],
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "루아",
+        "kr": "루아",
+        "kanji": "樓雅",
+        "romaji": "Rua",
+        "meaning": "빛나는 누각 위의 우아함",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          15,
+          12
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "리아",
+        "kr": "리아",
+        "kanji": "理雅",
+        "romaji": "Ria",
+        "meaning": "밝은 지혜와 우아한 빛",
+        "gender": "female",
+        "strokes": 7,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          12
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "시온",
+        "kr": "시온",
+        "kanji": "時溫",
+        "romaji": "Sion",
+        "meaning": "언제나 따스한 온기를 전하는",
+        "gender": "neutral",
+        "strokes": 7,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          14
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "태오",
+        "kr": "태오",
+        "kanji": "泰悟",
+        "romaji": "Taeo",
+        "meaning": "크고 밝게 세상을 깨우치는",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          11
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "도하",
+        "kr": "도하",
+        "kanji": "道夏",
+        "romaji": "Doha",
+        "meaning": "찬란한 여름의 길을 걷는",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          16,
+          10
+        ],
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "주하",
+        "kr": "주하",
+        "kanji": "宙夏",
+        "romaji": "Juha",
+        "meaning": "우주를 비추는 한여름의 빛",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          10
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "하율",
+        "kr": "하율",
+        "kanji": "夏律",
+        "romaji": "Hayul",
+        "meaning": "여름 햇살 같은 열정의 선율",
+        "gender": "neutral",
+        "strokes": 14,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          9
+        ],
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "찬양",
+        "kr": "찬양",
+        "kanji": "燦陽",
+        "romaji": "Chanyang",
+        "meaning": "눈부시게 찬란한 태양",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          17
+        ],
+        "kanjiStrokes": 34
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "홍연",
+        "kr": "홍연",
+        "kanji": "紅蓮",
+        "romaji": "Hongyeon",
+        "meaning": "붉게 타오르는 연꽃의 불꽃",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          17
+        ],
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "단아",
+        "kr": "단아",
+        "kanji": "丹雅",
+        "romaji": "Dana",
+        "meaning": "붉은 노을처럼 곱고 단정한",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          4,
+          12
+        ],
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "성하",
+        "kr": "성하",
+        "kanji": "星夏",
+        "romaji": "Seongha",
+        "meaning": "여름 밤하늘에 빛나는 별",
+        "gender": "neutral",
+        "strokes": 12,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          10
+        ],
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "비연",
+        "kr": "비연",
+        "kanji": "緋燃",
+        "romaji": "Biyeon",
+        "meaning": "비단빛처럼 곱게 타오르는 불꽃",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          16
+        ],
+        "kanjiStrokes": 30
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "소담",
+        "kr": "소담",
+        "kanji": "昭談",
+        "romaji": "Sodam",
+        "meaning": "밝고 정겹게 이야기를 나누는",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          15
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "채아",
+        "kr": "채아",
+        "kanji": "彩娥",
+        "romaji": "Chaea",
+        "meaning": "화려한 불빛처럼 매혹적인",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          10
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "하은",
+        "kr": "하은",
+        "kanji": "夏恩",
+        "romaji": "Haeun",
+        "meaning": "따스한 여름빛의 은혜",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          10
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "태하",
+        "kr": "태하",
+        "kanji": "太夏",
+        "romaji": "Taeha",
+        "meaning": "거대한 태양과 같은 기세",
+        "gender": "male",
+        "strokes": 11,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          4,
+          10
+        ],
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "찬솔",
+        "kr": "찬솔",
+        "kanji": "燦率",
+        "romaji": "Chansol",
+        "meaning": "찬란하게 빛을 이끄는",
+        "gender": "male",
+        "strokes": 16,
+        "pronunciationElements": [
+          "金",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          11
+        ],
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "염화",
+        "kr": "염화",
+        "kanji": "炎花",
+        "romaji": "Yeomhwa",
+        "meaning": "불꽃처럼 강렬하게 피어난 꽃",
+        "gender": "neutral",
+        "strokes": 15,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          10
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "노을",
+        "kr": "노을",
+        "kanji": "",
+        "romaji": "Noeul",
+        "meaning": "저녁 하늘을 물들이는 붉은 빛",
+        "gender": "neutral",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "별하",
+        "kr": "별하",
+        "kanji": "",
+        "romaji": "Byeolha",
+        "meaning": "별처럼 높이 빛나는 사람",
+        "gender": "female",
+        "strokes": 17,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "하루",
+        "kr": "하루",
+        "kanji": "",
+        "romaji": "Haru",
+        "meaning": "매일 새롭게 떠오르는 태양",
+        "gender": "neutral",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "햇살",
+        "kr": "햇살",
+        "kanji": "",
+        "romaji": "Haetsal",
+        "meaning": "모두를 비추는 따뜻한 빛줄기",
+        "gender": "female",
+        "strokes": 19,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "단비",
+        "kr": "단비",
+        "kanji": "",
+        "romaji": "Danbi",
+        "meaning": "기다렸던 반가운 빛의 비",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "다온",
+        "kr": "다온",
+        "kanji": "",
+        "romaji": "Daon",
+        "meaning": "좋은 일이 모두 불꽃처럼 찾아오는",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "라온",
+        "kr": "라온",
+        "kanji": "",
+        "romaji": "Raon",
+        "meaning": "즐겁고 환한 열정의 기운",
+        "gender": "neutral",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "아라",
+        "kr": "아라",
+        "kanji": "",
+        "romaji": "Ara",
+        "meaning": "불꽃처럼 환하게 빛나는 매력",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "빛나",
+        "kr": "빛나",
+        "kanji": "",
+        "romaji": "Bitna",
+        "meaning": "어둠 속에서도 스스로 빛나는",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "새벽",
+        "kr": "새벽",
+        "kanji": "",
+        "romaji": "Saebyeok",
+        "meaning": "여명을 깨우는 첫 번째 빛",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "한별",
+        "kr": "한별",
+        "kanji": "",
+        "romaji": "Hanbyeol",
+        "meaning": "크고 밝게 빛나는 하나의 별",
+        "gender": "neutral",
+        "strokes": 18,
+        "pronunciationElements": [
+          "土",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "fire",
+        "name": "여름",
+        "kr": "여름",
+        "kanji": "",
+        "romaji": "Yeoreum",
+        "meaning": "뜨겁고 생동감 넘치는 계절",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アカリ",
+        "kr": "아카리",
+        "kanji": "灯",
+        "romaji": "Akari",
+        "meaning": "등불, 밝음",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ホタル",
+        "kr": "호타루",
+        "kanji": "蛍",
+        "romaji": "Hotaru",
+        "meaning": "반딧불이",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ヒナ",
+        "kr": "히나",
+        "kanji": "陽菜",
+        "romaji": "Hina",
+        "meaning": "햇살",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 31
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アカネ",
+        "kr": "아카네",
+        "kanji": "茜",
+        "romaji": "Akane",
+        "meaning": "붉은 빛",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ホムラ",
+        "kr": "호무라",
+        "kanji": "焔",
+        "romaji": "Homura",
+        "meaning": "불꽃",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "マツリ",
+        "kr": "마츠리",
+        "kanji": "祭",
+        "romaji": "Matsuri",
+        "meaning": "축제",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ヒカリ",
+        "kr": "히카리",
+        "kanji": "光",
+        "romaji": "Hikari",
+        "meaning": "눈부신 빛",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 6
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アキラ",
+        "kr": "아키라",
+        "kanji": "明",
+        "romaji": "Akira",
+        "meaning": "밝고 명석한 태양",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "レンカ",
+        "kr": "렌카",
+        "kanji": "恋火",
+        "romaji": "Renka",
+        "meaning": "타오르는 사랑의 불꽃",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 35
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "コウ",
+        "kr": "코우",
+        "kanji": "煌",
+        "romaji": "Kou",
+        "meaning": "찬란하게 번쩍이는 빛",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ハルヒ",
+        "kr": "하루히",
+        "kanji": "春日",
+        "romaji": "Haruhi",
+        "meaning": "따뜻한 봄날의 태양",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "カガリ",
+        "kr": "카가리",
+        "kanji": "篝",
+        "romaji": "Kagari",
+        "meaning": "어둠을 밝히는 화톳불",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ヒイロ",
+        "kr": "히이로",
+        "kanji": "緋色",
+        "romaji": "Hiiro",
+        "meaning": "짙고 강렬한 진홍빛",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ナツキ",
+        "kr": "나츠키",
+        "kanji": "夏輝",
+        "romaji": "Natsuki",
+        "meaning": "여름처럼 눈부신 광채",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ヨウ",
+        "kr": "요우",
+        "kanji": "陽",
+        "romaji": "You",
+        "meaning": "뜨거운 태양의 기운",
+        "gender": "male",
+        "strokes": 6,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アツシ",
+        "kr": "아츠시",
+        "kanji": "熱",
+        "romaji": "Atsushi",
+        "meaning": "식지 않는 열정",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "トモシビ",
+        "kr": "토모시비",
+        "kanji": "灯火",
+        "romaji": "Tomoshibi",
+        "meaning": "밤을 밝히는 등불",
+        "gender": "female",
+        "strokes": 12,
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "キラ",
+        "kr": "키라",
+        "kanji": "綺羅",
+        "romaji": "Kira",
+        "meaning": "비단처럼 빛나는 광휘",
+        "gender": "neutral",
+        "strokes": 5,
+        "kanjiStrokes": 34
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "スバル",
+        "kr": "스바루",
+        "kanji": "昴",
+        "romaji": "Subaru",
+        "meaning": "찬란히 빛나는 별무리",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ホシ",
+        "kr": "호시",
+        "kanji": "星",
+        "romaji": "Hoshi",
+        "meaning": "밤하늘의 별",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アカツキ",
+        "kr": "아카츠キ",
+        "kanji": "暁",
+        "romaji": "Akatsuki",
+        "meaning": "여명의 붉은 새벽",
+        "gender": "male",
+        "strokes": 10,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "アサヒ",
+        "kr": "아사히",
+        "kanji": "朝日",
+        "romaji": "Asahi",
+        "meaning": "떠오르는 아침 해",
+        "gender": "male",
+        "strokes": 7,
+        "kanjiStrokes": 30
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ユウヒ",
+        "kr": "유우히",
+        "kanji": "夕陽",
+        "romaji": "Yuuhi",
+        "meaning": "붉게 물든 석양",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ショウ",
+        "kr": "쇼우",
+        "kanji": "翔",
+        "romaji": "Shou",
+        "meaning": "빛을 향해 날아오르는",
+        "gender": "male",
+        "strokes": 9,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "イブキ",
+        "kr": "이부키",
+        "kanji": "息吹",
+        "romaji": "Ibuki",
+        "meaning": "뜨거운 생명의 숨결",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "クレナイ",
+        "kr": "쿠레나이",
+        "kanji": "紅",
+        "romaji": "Kurenai",
+        "meaning": "화려한 붉은빛",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ミライ",
+        "kr": "미라이",
+        "kanji": "未来",
+        "romaji": "Mirai",
+        "meaning": "희망차게 빛나는 미래",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "テル",
+        "kr": "테루",
+        "kanji": "輝",
+        "romaji": "Teru",
+        "meaning": "찬란하게 비추다",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "カグラ",
+        "kr": "카구라",
+        "kanji": "神楽",
+        "romaji": "Kagura",
+        "meaning": "신에게 바치는 화려한 춤",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "japanese",
+        "element": "fire",
+        "name": "ヒメ",
+        "kr": "히메",
+        "kanji": "姫",
+        "romaji": "Hime",
+        "meaning": "고귀하게 빛나는 공주",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Angelus",
+        "kr": "안겔루스",
+        "kanji": "",
+        "romaji": "Angelus",
+        "meaning": "천사",
+        "gender": "male",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Aileen",
+        "kr": "에일린",
+        "kanji": "",
+        "romaji": "Aileen",
+        "meaning": "빛",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Amor",
+        "kr": "아모르",
+        "kanji": "",
+        "romaji": "Amor",
+        "meaning": "사랑",
+        "gender": "male",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Aestas",
+        "kr": "아이스타스",
+        "kanji": "",
+        "romaji": "Aestas",
+        "meaning": "여름",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Aura",
+        "kr": "아우라",
+        "kanji": "",
+        "romaji": "Aura",
+        "meaning": "공기, 미풍",
+        "gender": "female",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Bellum",
+        "kr": "벨리움",
+        "kanji": "",
+        "romaji": "Bellum",
+        "meaning": "전쟁",
+        "gender": "neutral",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Bellatrix",
+        "kr": "벨라트릭스",
+        "kanji": "",
+        "romaji": "Bellatrix",
+        "meaning": "여전사",
+        "gender": "female",
+        "strokes": 21
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Carmen",
+        "kr": "카르맨",
+        "kanji": "",
+        "romaji": "Carmen",
+        "meaning": "노래, 시",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Corona",
+        "kr": "코로나",
+        "kanji": "",
+        "romaji": "Corona",
+        "meaning": "왕관",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Diabolus",
+        "kr": "디아볼로스",
+        "kanji": "",
+        "romaji": "Diabolus",
+        "meaning": "악마",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Daemon",
+        "kr": "데몬",
+        "kanji": "",
+        "romaji": "Daemon",
+        "meaning": "악마",
+        "gender": "male",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Emotio",
+        "kr": "에모티오",
+        "kanji": "",
+        "romaji": "Emotio",
+        "meaning": "감정, 감동",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Gaudium",
+        "kr": "가우디움",
+        "kanji": "",
+        "romaji": "Gaudium",
+        "meaning": "기쁨, 환희",
+        "gender": "neutral",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Gloria",
+        "kr": "글로리아",
+        "kanji": "",
+        "romaji": "Gloria",
+        "meaning": "명예, 영광",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Ignis",
+        "kr": "이그니스",
+        "kanji": "",
+        "romaji": "Ignis",
+        "meaning": "불",
+        "gender": "male",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Lampas",
+        "kr": "람파스",
+        "kanji": "",
+        "romaji": "Lampas",
+        "meaning": "등불, 등잔",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Lumen",
+        "kr": "루멘",
+        "kanji": "",
+        "romaji": "Lumen",
+        "meaning": "빛",
+        "gender": "neutral",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Lucifer",
+        "kr": "루치페르",
+        "kanji": "",
+        "romaji": "Lucifer",
+        "meaning": "샛별",
+        "gender": "male",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Nova",
+        "kr": "노바",
+        "kanji": "",
+        "romaji": "Nova",
+        "meaning": "새로운 별",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Risus",
+        "kr": "리수스",
+        "kanji": "",
+        "romaji": "Risus",
+        "meaning": "웃음",
+        "gender": "male",
+        "strokes": 7
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Ridere",
+        "kr": "리데레",
+        "kanji": "",
+        "romaji": "Ridere",
+        "meaning": "미소",
+        "gender": "neutral",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Ruber",
+        "kr": "루베르",
+        "kanji": "",
+        "romaji": "Ruber",
+        "meaning": "붉은, 빨간",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Sol",
+        "kr": "솔",
+        "kanji": "",
+        "romaji": "Sol",
+        "meaning": "해",
+        "gender": "male",
+        "strokes": 4
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Stella",
+        "kr": "스텔라",
+        "kanji": "",
+        "romaji": "Stella",
+        "meaning": "별",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Victoria",
+        "kr": "빅토리아",
+        "kanji": "",
+        "romaji": "Victoria",
+        "meaning": "승리",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Aurora",
+        "kr": "아우로라",
+        "kanji": "",
+        "romaji": "Aurora",
+        "meaning": "여신의 이름, 북극광",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Ember",
+        "kr": "엠버",
+        "kanji": "",
+        "romaji": "Ember",
+        "meaning": "불꽃",
+        "gender": "neutral",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Icarus",
+        "kr": "이카루스",
+        "kanji": "",
+        "romaji": "Icarus",
+        "meaning": "날개를 단 인간",
+        "gender": "male",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Lucian",
+        "kr": "루시안",
+        "kanji": "",
+        "romaji": "Lucian",
+        "meaning": "빛의 신",
+        "gender": "male",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Orion",
+        "kr": "오리온",
+        "kanji": "",
+        "romaji": "Orion",
+        "meaning": "사냥꾼",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Phoenix",
+        "kr": "피닉스",
+        "kanji": "",
+        "romaji": "Phoenix",
+        "meaning": "불사조",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Sirius",
+        "kr": "시리우스",
+        "kanji": "",
+        "romaji": "Sirius",
+        "meaning": "별자리의 이름",
+        "gender": "male",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Vega",
+        "kr": "베가",
+        "kanji": "",
+        "romaji": "Vega",
+        "meaning": "밝은 별",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Zephyr",
+        "kr": "제퍼",
+        "kanji": "",
+        "romaji": "Zephyr",
+        "meaning": "서풍",
+        "gender": "male",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Seraphina",
+        "kr": "세라핀나",
+        "kanji": "",
+        "romaji": "Seraphina",
+        "meaning": "천사(세라핌)",
+        "gender": "female",
+        "strokes": 23
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Athena",
+        "kr": "아테나",
+        "kanji": "",
+        "romaji": "Athena",
+        "meaning": "지혜와 전략의 여신",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Aria",
+        "kr": "아리아",
+        "kanji": "",
+        "romaji": "Aria",
+        "meaning": "노래",
+        "gender": "female",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Eros",
+        "kr": "에로스",
+        "kanji": "",
+        "romaji": "Eros",
+        "meaning": "사랑의 신",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Blaze",
+        "kr": "블레이즈",
+        "kanji": "",
+        "romaji": "Blaze",
+        "meaning": "타오르는 불길",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Pyra",
+        "kr": "파이라",
+        "kanji": "",
+        "romaji": "Pyra",
+        "meaning": "불꽃의 정령",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Scarlet",
+        "kr": "스칼렛",
+        "kanji": "",
+        "romaji": "Scarlet",
+        "meaning": "진홍빛",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Lyra",
+        "kr": "라이라",
+        "kanji": "",
+        "romaji": "Lyra",
+        "meaning": "거문고자리 별빛",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Cinder",
+        "kr": "신더",
+        "kanji": "",
+        "romaji": "Cinder",
+        "meaning": "타다 남은 불씨",
+        "gender": "neutral",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "fire",
+        "name": "Helios",
+        "kr": "헬리오스",
+        "kanji": "",
+        "romaji": "Helios",
+        "meaning": "태양의 신",
+        "gender": "male",
+        "strokes": 12
+      }
+    ],
+    "earth": [
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "사유",
+        "kr": "사유",
+        "kanji": "思悠",
+        "romaji": "Sayu",
+        "meaning": "깊은 생각과 여유로운 품격",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          11
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "소야",
+        "kr": "소야",
+        "kanji": "素耶",
+        "romaji": "Soya",
+        "meaning": "순수하고 온화한 대지의 기운",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          9
+        ],
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "유나",
+        "kr": "유나",
+        "kanji": "維娜",
+        "romaji": "Yuna",
+        "meaning": "단단하게 이어지는 부드러운 매력",
+        "gender": "female",
+        "strokes": 7,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          10
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "이안",
+        "kr": "이안",
+        "kanji": "怡安",
+        "romaji": "Ian",
+        "meaning": "기쁘고 평안한 마음의 안식처",
+        "gender": "male",
+        "strokes": 6,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          6
+        ],
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "지오",
+        "kr": "지오",
+        "kanji": "智奧",
+        "romaji": "Jio",
+        "meaning": "지혜롭고 깊은 대지의 신비",
+        "gender": "male",
+        "strokes": 7,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          13
+        ],
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "노아",
+        "kr": "노아",
+        "kanji": "路雅",
+        "romaji": "Noa",
+        "meaning": "우아하게 걸어가는 탄탄한 길",
+        "gender": "neutral",
+        "strokes": 6,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          12
+        ],
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "로아",
+        "kr": "로아",
+        "kanji": "路亞",
+        "romaji": "Roa",
+        "meaning": "세상을 잇는 따뜻한 중심",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          8
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "시우",
+        "kr": "시우",
+        "kanji": "時宇",
+        "romaji": "Siwoo",
+        "meaning": "시대를 품는 너른 우주",
+        "gender": "male",
+        "strokes": 6,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          6
+        ],
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "도윤",
+        "kr": "도윤",
+        "kanji": "道允",
+        "romaji": "Doyun",
+        "meaning": "올바른 길을 걷는 믿음직한 성품",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          16,
+          4
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "유안",
+        "kr": "유안",
+        "kanji": "裕安",
+        "romaji": "Yuan",
+        "meaning": "넉넉하고 편안한 안식",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          6
+        ],
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "온유",
+        "kr": "온유",
+        "kanji": "溫柔",
+        "romaji": "Onyu",
+        "meaning": "따뜻하고 부드러운 포용력",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          9
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "서하",
+        "kr": "서하",
+        "kanji": "瑞夏",
+        "romaji": "Seoha",
+        "meaning": "상서로운 기운이 깃든 여름 대지",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          10
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "지안",
+        "kr": "지안",
+        "kanji": "智安",
+        "romaji": "Jian",
+        "meaning": "지혜롭고 흔들리지 않는 평온",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          6
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "예온",
+        "kr": "예온",
+        "kanji": "藝溫",
+        "romaji": "Yeon",
+        "meaning": "예술적 감성과 따뜻한 마음",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          21,
+          14
+        ],
+        "kanjiStrokes": 35
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "시현",
+        "kr": "시현",
+        "kanji": "時賢",
+        "romaji": "Sihyeon",
+        "meaning": "시대를 밝히는 어질고 단단한 빛",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          15
+        ],
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "우주",
+        "kr": "우주",
+        "kanji": "宇宙",
+        "romaji": "Wooju",
+        "meaning": "만물을 포용하는 광활한 세계",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          6,
+          8
+        ],
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "도원",
+        "kr": "도원",
+        "kanji": "桃源",
+        "romaji": "Dowon",
+        "meaning": "복숭아꽃 피는 평화로운 이상향",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          14
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "서진",
+        "kr": "서진",
+        "kanji": "瑞珍",
+        "romaji": "Seojin",
+        "meaning": "상서롭고 귀한 대지의 보물",
+        "gender": "neutral",
+        "strokes": 9,
+        "pronunciationElements": [
+          "金",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          10
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "아랑",
+        "kr": "아랑",
+        "kanji": "雅郞",
+        "romaji": "Arang",
+        "meaning": "단정하고 믿음직한 품격",
+        "gender": "neutral",
+        "strokes": 11,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          14
+        ],
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "선하",
+        "kr": "선하",
+        "kanji": "善河",
+        "romaji": "Seonha",
+        "meaning": "선하고 부드럽게 흐르는 기운",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          9
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "가람",
+        "kr": "가람",
+        "kanji": "",
+        "romaji": "Garam",
+        "meaning": "대지를 가로지르는 유유한 강",
+        "gender": "male",
+        "strokes": 13,
+        "pronunciationElements": [
+          "木",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "마루",
+        "kr": "마루",
+        "kanji": "",
+        "romaji": "Maru",
+        "meaning": "가장 높고 든든한 산의 정상",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "한결",
+        "kr": "한결",
+        "kanji": "",
+        "romaji": "Hangyeol",
+        "meaning": "변함없이 한결같은 단단함",
+        "gender": "male",
+        "strokes": 16,
+        "pronunciationElements": [
+          "土",
+          "木"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "다솜",
+        "kr": "다솜",
+        "kanji": "",
+        "romaji": "Dasom",
+        "meaning": "애틋하고 따뜻한 사랑",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "火",
+          "金"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "나래",
+        "kr": "나래",
+        "kanji": "",
+        "romaji": "Narae",
+        "meaning": "대지 위를 자유롭게 날아오르는 날개",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "火",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "하얀",
+        "kr": "하얀",
+        "kanji": "",
+        "romaji": "Hayan",
+        "meaning": "티 없이 순수하고 깨끗한 마음",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "이든",
+        "kr": "이든",
+        "kanji": "",
+        "romaji": "Ideun",
+        "meaning": "어질고 착하며 믿음직한",
+        "gender": "male",
+        "strokes": 6,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "보라",
+        "kr": "보라",
+        "kanji": "",
+        "romaji": "Bora",
+        "meaning": "신비로운 대지의 보랏빛 보석",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "솜이",
+        "kr": "솜이",
+        "kanji": "",
+        "romaji": "Somi",
+        "meaning": "포근하고 부드러운 솜결 같은",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "라윤",
+        "kr": "라윤",
+        "kanji": "羅允",
+        "romaji": "Rayun",
+        "meaning": "비단처럼 곱고 신의가 두터운",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          20,
+          4
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "earth",
+        "name": "아성",
+        "kr": "아성",
+        "kanji": "雅城",
+        "romaji": "Aseong",
+        "meaning": "우아하고 견고한 성채",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          10
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "コハク",
+        "kr": "코하쿠",
+        "kanji": "琥珀",
+        "romaji": "Kohaku",
+        "meaning": "호박(보석)",
+        "gender": "neutral",
+        "strokes": 6,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ユイ",
+        "kr": "유이",
+        "kanji": "結",
+        "romaji": "Yui",
+        "meaning": "결속, 맺음",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ダイチ",
+        "kr": "다이치",
+        "kanji": "大地",
+        "romaji": "Daichi",
+        "meaning": "대지",
+        "gender": "male",
+        "strokes": 10,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "カナ",
+        "kr": "카나",
+        "kanji": "奏",
+        "romaji": "Kana",
+        "meaning": "온화함, 조화로운 연주",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "マシロ",
+        "kr": "마시로",
+        "kanji": "真白",
+        "romaji": "Mashiro",
+        "meaning": "순백, 깨끗함",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "チセ",
+        "kr": "치세",
+        "kanji": "千星",
+        "romaji": "Chise",
+        "meaning": "요정, 수많은 작은 별",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ヤマト",
+        "kr": "야마토",
+        "kanji": "大和",
+        "romaji": "Yamato",
+        "meaning": "큰 조화와 중심",
+        "gender": "male",
+        "strokes": 6,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "サト",
+        "kr": "사토",
+        "kanji": "里",
+        "romaji": "Sato",
+        "meaning": "평온한 고향 마을",
+        "gender": "neutral",
+        "strokes": 5,
+        "kanjiStrokes": 7
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ツムギ",
+        "kr": "츠무기",
+        "kanji": "紬",
+        "romaji": "Tsumugi",
+        "meaning": "단단히 엮어낸 명주실",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ミヤコ",
+        "kr": "미야코",
+        "kanji": "都",
+        "romaji": "Miyako",
+        "meaning": "풍요롭고 우아한 도성",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "イワオ",
+        "kr": "이와오",
+        "kanji": "巌",
+        "romaji": "Iwao",
+        "meaning": "흔들리지 않는 거대한 바위",
+        "gender": "male",
+        "strokes": 7,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "マコト",
+        "kr": "마코토",
+        "kanji": "誠",
+        "romaji": "Makoto",
+        "meaning": "변함없는 진실함",
+        "gender": "neutral",
+        "strokes": 6,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ヒヨリ",
+        "kr": "히요리",
+        "kanji": "日和",
+        "romaji": "Hiyori",
+        "meaning": "포근하고 맑은 날씨",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ソラ",
+        "kr": "소라",
+        "kanji": "空",
+        "romaji": "Sora",
+        "meaning": "대지를 감싸는 드넓은 하늘",
+        "gender": "neutral",
+        "strokes": 4,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "アユミ",
+        "kr": "아유미",
+        "kanji": "歩",
+        "romaji": "Ayumi",
+        "meaning": "한 걸음씩 나아가는 길",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "タカラ",
+        "kr": "타카라",
+        "kanji": "宝",
+        "romaji": "Takara",
+        "meaning": "대지가 품은 보물",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ユタカ",
+        "kr": "유타카",
+        "kanji": "豊",
+        "romaji": "Yutaka",
+        "meaning": "풍요롭고 넉넉한 마음",
+        "gender": "male",
+        "strokes": 7,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ミノリ",
+        "kr": "미노리",
+        "kanji": "実",
+        "romaji": "Minori",
+        "meaning": "풍성하게 맺힌 결실",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ノゾミ",
+        "kr": "노조미",
+        "kanji": "望",
+        "romaji": "Nozomi",
+        "meaning": "변치 않는 소망",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ハルナ",
+        "kr": "하루나",
+        "kanji": "春菜",
+        "romaji": "Haruna",
+        "meaning": "대지에 피어난 봄나물",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ココロ",
+        "kr": "코코로",
+        "kanji": "心",
+        "romaji": "Kokoro",
+        "meaning": "따뜻하고 깊은 마음",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "タケル",
+        "kr": "타케루",
+        "kanji": "尊",
+        "romaji": "Takeru",
+        "meaning": "존귀하고 듬직한 기상",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 12
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "リク",
+        "kr": "리쿠",
+        "kanji": "陸",
+        "romaji": "Riku",
+        "meaning": "드넓고 단단한 대륙",
+        "gender": "male",
+        "strokes": 4,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "カナデ",
+        "kr": "카나데",
+        "kanji": "奏",
+        "romaji": "Kanade",
+        "meaning": "세상을 조화롭게 연주하는",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ユメ",
+        "kr": "유메",
+        "kanji": "夢",
+        "romaji": "Yume",
+        "meaning": "포근히 품은 아름다운 꿈",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "アマネ",
+        "kr": "아마네",
+        "kanji": "周",
+        "romaji": "Amane",
+        "meaning": "두루 감싸 안는 온화함",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "トワ",
+        "kr": "토와",
+        "kanji": "永遠",
+        "romaji": "Towa",
+        "meaning": "영원히 변치 않는 시간",
+        "gender": "neutral",
+        "strokes": 4,
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ノドカ",
+        "kr": "노도카",
+        "kanji": "和",
+        "romaji": "Nodoka",
+        "meaning": "평화롭고 온화한 기운",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "ケイ",
+        "kr": "케이",
+        "kanji": "圭",
+        "romaji": "Kei",
+        "meaning": "모서리가 단정한 옥",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 6
+      },
+      {
+        "style": "japanese",
+        "element": "earth",
+        "name": "イツミ",
+        "kr": "이츠미",
+        "kanji": "逸美",
+        "romaji": "Itsumi",
+        "meaning": "뛰어나고 온전한 아름다움",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Aeternum",
+        "kr": "아이테르눔",
+        "kanji": "",
+        "romaji": "Aeternum",
+        "meaning": "영원",
+        "gender": "neutral",
+        "strokes": 24
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Amicitia",
+        "kr": "아미키티아",
+        "kanji": "",
+        "romaji": "Amicitia",
+        "meaning": "우정",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Accredere",
+        "kr": "아크레데레",
+        "kanji": "",
+        "romaji": "Accredere",
+        "meaning": "신용",
+        "gender": "neutral",
+        "strokes": 25
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Bonita",
+        "kr": "보니따",
+        "kanji": "",
+        "romaji": "Bonita",
+        "meaning": "아름다운",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Beatrice",
+        "kr": "비아트리스",
+        "kanji": "",
+        "romaji": "Beatrice",
+        "meaning": "축복받은",
+        "gender": "female",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Basilica",
+        "kr": "바실리카",
+        "kanji": "",
+        "romaji": "Basilica",
+        "meaning": "대성당",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Bella",
+        "kr": "벨라",
+        "kanji": "",
+        "romaji": "Bella",
+        "meaning": "예쁜, 멋진",
+        "gender": "female",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Cordelia",
+        "kr": "코델리아",
+        "kanji": "",
+        "romaji": "Cordelia",
+        "meaning": "바다의 보석",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Creator",
+        "kr": "크레아토르",
+        "kanji": "",
+        "romaji": "Creator",
+        "meaning": "창조주",
+        "gender": "male",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Capitalis",
+        "kr": "카피탈리스",
+        "kanji": "",
+        "romaji": "Capitalis",
+        "meaning": "으뜸가는",
+        "gender": "male",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Cara",
+        "kr": "카라",
+        "kanji": "",
+        "romaji": "Cara",
+        "meaning": "귀여운, 소중한",
+        "gender": "female",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Dorothy",
+        "kr": "도로시",
+        "kanji": "",
+        "romaji": "Dorothy",
+        "meaning": "신이 내린 선물",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Dea",
+        "kr": "데아",
+        "kanji": "",
+        "romaji": "Dea",
+        "meaning": "여신",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Equus",
+        "kr": "에쿠스",
+        "kanji": "",
+        "romaji": "Equus",
+        "meaning": "말",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Essentia",
+        "kr": "엣센티아",
+        "kanji": "",
+        "romaji": "Essentia",
+        "meaning": "정수, 본성",
+        "gender": "female",
+        "strokes": 19
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Fortuna",
+        "kr": "포르투나",
+        "kanji": "",
+        "romaji": "Fortuna",
+        "meaning": "행운, 운명",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Familia",
+        "kr": "파밀리아",
+        "kanji": "",
+        "romaji": "Familia",
+        "meaning": "가족, 가문",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Felix",
+        "kr": "펠릭스",
+        "kanji": "",
+        "romaji": "Felix",
+        "meaning": "행복한, 복 있는",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Gratia",
+        "kr": "그라티아",
+        "kanji": "",
+        "romaji": "Gratia",
+        "meaning": "은혜, 은총",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Lactea",
+        "kr": "락테아",
+        "kanji": "",
+        "romaji": "Lactea",
+        "meaning": "은하수",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Lapis",
+        "kr": "라피스",
+        "kanji": "",
+        "romaji": "Lapis",
+        "meaning": "돌",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Margarita",
+        "kr": "마르가리타",
+        "kanji": "",
+        "romaji": "Margarita",
+        "meaning": "진주",
+        "gender": "female",
+        "strokes": 24
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Magnus",
+        "kr": "마그누스",
+        "kanji": "",
+        "romaji": "Magnus",
+        "meaning": "거대한",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Mel",
+        "kr": "멜",
+        "kanji": "",
+        "romaji": "Mel",
+        "meaning": "꿀",
+        "gender": "neutral",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Nectar",
+        "kr": "넥타르",
+        "kanji": "",
+        "romaji": "Nectar",
+        "meaning": "달콤한 음료",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Orbis",
+        "kr": "오르비스",
+        "kanji": "",
+        "romaji": "Orbis",
+        "meaning": "구형, 구",
+        "gender": "male",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Petra",
+        "kr": "페트라",
+        "kanji": "",
+        "romaji": "Petra",
+        "meaning": "바위",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Spatium",
+        "kr": "스파티움",
+        "kanji": "",
+        "romaji": "Spatium",
+        "meaning": "공간",
+        "gender": "neutral",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Terra",
+        "kr": "테라",
+        "kanji": "",
+        "romaji": "Terra",
+        "meaning": "땅",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Universum",
+        "kr": "우니베르줌",
+        "kanji": "",
+        "romaji": "Universum",
+        "meaning": "우주",
+        "gender": "neutral",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Gemma",
+        "kr": "제마",
+        "kanji": "",
+        "romaji": "Gemma",
+        "meaning": "보석",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Jasper",
+        "kr": "재스퍼",
+        "kanji": "",
+        "romaji": "Jasper",
+        "meaning": "보석",
+        "gender": "male",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Daxton",
+        "kr": "닥스턴",
+        "kanji": "",
+        "romaji": "Daxton",
+        "meaning": "기분 좋은 돌",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Eden",
+        "kr": "에덴",
+        "kanji": "",
+        "romaji": "Eden",
+        "meaning": "모든 것이 아름다운 곳",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Vida",
+        "kr": "비다",
+        "kanji": "",
+        "romaji": "Vida",
+        "meaning": "삶",
+        "gender": "female",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Cosima",
+        "kr": "코시마",
+        "kanji": "",
+        "romaji": "Cosima",
+        "meaning": "우주의 조화",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Caleb",
+        "kr": "카렙",
+        "kanji": "",
+        "romaji": "Caleb",
+        "meaning": "강한, 믿음직한",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Atlas",
+        "kr": "아틀라스",
+        "kanji": "",
+        "romaji": "Atlas",
+        "meaning": "세상을 떠받치는 거인",
+        "gender": "male",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Gaia",
+        "kr": "가이아",
+        "kanji": "",
+        "romaji": "Gaia",
+        "meaning": "대지의 여신",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Clay",
+        "kr": "클레이",
+        "kanji": "",
+        "romaji": "Clay",
+        "meaning": "대지의 흙",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Amber",
+        "kr": "앰버",
+        "kanji": "",
+        "romaji": "Amber",
+        "meaning": "황금빛 호박 보석",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "earth",
+        "name": "Jade",
+        "kr": "제이드",
+        "kanji": "",
+        "romaji": "Jade",
+        "meaning": "신성한 비취 옥",
+        "gender": "neutral",
+        "strokes": 11
+      }
+    ],
+    "metal": [
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "시호",
+        "kr": "시호",
+        "kanji": "詩豪",
+        "romaji": "Siho",
+        "meaning": "시적 감성과 호탕한 기개",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          14
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "은하",
+        "kr": "은하",
+        "kanji": "銀河",
+        "romaji": "Eunha",
+        "meaning": "은빛으로 반짝이는 밤하늘의 강",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          9
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "유리",
+        "kr": "유리",
+        "kanji": "琉璃",
+        "romaji": "Yuri",
+        "meaning": "맑고 투명하게 빛나는 보석",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          16
+        ],
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "설리",
+        "kr": "설리",
+        "kanji": "雪璃",
+        "romaji": "Seolri",
+        "meaning": "눈처럼 맑고 영롱한 유리 보석",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          16
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "은우",
+        "kr": "은우",
+        "kanji": "銀宇",
+        "romaji": "Eunwoo",
+        "meaning": "은빛 별이 수놓아진 우주",
+        "gender": "male",
+        "strokes": 6,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          6
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "수호",
+        "kr": "수호",
+        "kanji": "守護",
+        "romaji": "Suho",
+        "meaning": "소중한 이들을 지켜내는 기사",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          6,
+          21
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "지한",
+        "kr": "지한",
+        "kanji": "智瀚",
+        "romaji": "Jihan",
+        "meaning": "예리한 지혜와 드넓은 기상",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          20
+        ],
+        "kanjiStrokes": 32
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "검우",
+        "kr": "검우",
+        "kanji": "劍羽",
+        "romaji": "Geomwoo",
+        "meaning": "날카로운 검과 가벼운 깃털",
+        "gender": "male",
+        "strokes": 11,
+        "pronunciationElements": [
+          "木",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          15,
+          6
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "백호",
+        "kr": "백호",
+        "kanji": "白虎",
+        "romaji": "Baekho",
+        "meaning": "고결하고 강인한 서방의 수호신",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          5,
+          8
+        ],
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "설유",
+        "kr": "설유",
+        "kanji": "雪琉",
+        "romaji": "Seolyu",
+        "meaning": "눈빛처럼 맑고 투명한 보석",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          12
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "은율",
+        "kr": "은율",
+        "kanji": "銀律",
+        "romaji": "Eunyul",
+        "meaning": "은방울처럼 맑고 단정한 선율",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          9
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "창월",
+        "kr": "창월",
+        "kanji": "蒼月",
+        "romaji": "Changwol",
+        "meaning": "푸르고 서늘하게 빛나는 달",
+        "gender": "male",
+        "strokes": 19,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          16,
+          4
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "세린",
+        "kr": "세린",
+        "kanji": "世璘",
+        "romaji": "Serin",
+        "meaning": "세상에서 가장 빛나는 옥구슬",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          5,
+          17
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "아현",
+        "kr": "아현",
+        "kanji": "雅絃",
+        "romaji": "Ahyeon",
+        "meaning": "우아하게 울리는 현악기 소리",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          11
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "시은",
+        "kr": "시은",
+        "kanji": "詩銀",
+        "romaji": "Sieun",
+        "meaning": "시처럼 아름다운 은빛 광채",
+        "gender": "female",
+        "strokes": 6,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          14
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "채율",
+        "kr": "채율",
+        "kanji": "彩律",
+        "romaji": "Chaeyul",
+        "meaning": "다채롭고 정교한 음악의 율동",
+        "gender": "female",
+        "strokes": 16,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          9
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "성율",
+        "kr": "성율",
+        "kanji": "星律",
+        "romaji": "Seongyul",
+        "meaning": "별빛이 빚어내는 영롱한 화음",
+        "gender": "neutral",
+        "strokes": 16,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          9
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "선우",
+        "kr": "선우",
+        "kanji": "善宇",
+        "romaji": "Sunwoo",
+        "meaning": "올곧고 맑은 빛의 세계",
+        "gender": "male",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          6
+        ],
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "리안",
+        "kr": "리안",
+        "kanji": "璃安",
+        "romaji": "Rian",
+        "meaning": "보석처럼 맑고 고요한 기품",
+        "gender": "neutral",
+        "strokes": 8,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          16,
+          6
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "주원",
+        "kr": "주원",
+        "kanji": "珠圓",
+        "romaji": "Juwon",
+        "meaning": "완벽하게 둥글고 빛나는 진주",
+        "gender": "male",
+        "strokes": 11,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          13
+        ],
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "시원",
+        "kr": "시원",
+        "kanji": "始源",
+        "romaji": "Siwon",
+        "meaning": "맑고 시원하게 뻗어 나가는 근원",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          8,
+          14
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "백연",
+        "kr": "백연",
+        "kanji": "白蓮",
+        "romaji": "Baekyeon",
+        "meaning": "순백으로 피어난 고결한 연꽃",
+        "gender": "female",
+        "strokes": 14,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          5,
+          17
+        ],
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "단하",
+        "kr": "단하",
+        "kanji": "丹霞",
+        "romaji": "Danha",
+        "meaning": "아침 노을처럼 선명한 광채",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          4,
+          17
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "진하",
+        "kr": "진하",
+        "kanji": "珍霞",
+        "romaji": "Jinha",
+        "meaning": "진귀한 보석빛 노을",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          10,
+          17
+        ],
+        "kanjiStrokes": 27
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "소리",
+        "kr": "소리",
+        "kanji": "",
+        "romaji": "Sori",
+        "meaning": "맑고 청아하게 울려 퍼지는 음색",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "은비",
+        "kr": "은비",
+        "kanji": "",
+        "romaji": "Eunbi",
+        "meaning": "은빛으로 내리는 섬세한 비",
+        "gender": "female",
+        "strokes": 8,
+        "pronunciationElements": [
+          "土",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "슬기",
+        "kr": "슬기",
+        "kanji": "",
+        "romaji": "Seulgi",
+        "meaning": "예리하고 지혜로운 판단력",
+        "gender": "neutral",
+        "strokes": 11,
+        "pronunciationElements": [
+          "金",
+          "木"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "겨울",
+        "kr": "겨울",
+        "kanji": "",
+        "romaji": "Gyeoul",
+        "meaning": "서늘하고 투명한 겨울의 결정",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "木",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "하음",
+        "kr": "하음",
+        "kanji": "",
+        "romaji": "Haeum",
+        "meaning": "하늘에서 울리는 맑은 소리",
+        "gender": "female",
+        "strokes": 11,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "결이",
+        "kr": "결이",
+        "kanji": "",
+        "romaji": "Gyeoli",
+        "meaning": "결이 곱고 단단한 보석 같은",
+        "gender": "neutral",
+        "strokes": 12,
+        "pronunciationElements": [
+          "木",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "metal",
+        "name": "은성",
+        "kr": "은성",
+        "kanji": "銀星",
+        "romaji": "Eunseong",
+        "meaning": "은빛으로 반짝이는 차가운 별",
+        "gender": "neutral",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          9
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "スズ",
+        "kr": "스즈",
+        "kanji": "鈴",
+        "romaji": "Suzu",
+        "meaning": "방울",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ツルギ",
+        "kr": "츠루기",
+        "kanji": "剣",
+        "romaji": "Tsurugi",
+        "meaning": "검",
+        "gender": "male",
+        "strokes": 10,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ギン",
+        "kr": "긴",
+        "kanji": "銀",
+        "romaji": "Gin",
+        "meaning": "은",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "コテツ",
+        "kr": "코테츠",
+        "kanji": "虎徹",
+        "romaji": "Kotetsu",
+        "meaning": "강철 명검",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ウタ",
+        "kr": "우타",
+        "kanji": "詩",
+        "romaji": "Uta",
+        "meaning": "노래",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "カノン",
+        "kr": "카논",
+        "kanji": "音",
+        "romaji": "Kanon",
+        "meaning": "선율",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ハガネ",
+        "kr": "하가네",
+        "kanji": "鋼",
+        "romaji": "Hagane",
+        "meaning": "단련된 강철",
+        "gender": "male",
+        "strokes": 10,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "リョウ",
+        "kr": "료우",
+        "kanji": "凌",
+        "romaji": "Ryou",
+        "meaning": "예리하게 솟아오르는",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ルリ",
+        "kr": "루리",
+        "kanji": "瑠璃",
+        "romaji": "Ruri",
+        "meaning": "푸른 보석 유리",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 31
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ヒビキ",
+        "kr": "히비키",
+        "kanji": "響",
+        "romaji": "Hibiki",
+        "meaning": "맑게 울려 퍼지는 메아리",
+        "gender": "neutral",
+        "strokes": 9,
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "シオン",
+        "kr": "시온",
+        "kanji": "紫苑",
+        "romaji": "Shion",
+        "meaning": "보랏빛 결실의 꽃",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "カガミ",
+        "kr": "카가미",
+        "kanji": "鏡",
+        "romaji": "Kagami",
+        "meaning": "진실을 비추는 맑은 거울",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "タマキ",
+        "kr": "타마키",
+        "kanji": "環",
+        "romaji": "Tamaki",
+        "meaning": "영원히 이어지는 보석 고리",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 18
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "コトネ",
+        "kr": "코토네",
+        "kanji": "琴音",
+        "romaji": "Kotone",
+        "meaning": "영롱한 거문고 소리",
+        "gender": "female",
+        "strokes": 8,
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "リン",
+        "kr": "린",
+        "kanji": "凛",
+        "romaji": "Rin",
+        "meaning": "차가우면서도 맑고 늠름한",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ツバサ",
+        "kr": "츠바사",
+        "kanji": "翼",
+        "romaji": "Tsubasa",
+        "meaning": "은빛으로 날아오르는 날개",
+        "gender": "neutral",
+        "strokes": 10,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "セイラ",
+        "kr": "세이라",
+        "kanji": "星羅",
+        "romaji": "Seira",
+        "meaning": "별빛처럼 찬란한 보석",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "サヤ",
+        "kr": "사야",
+        "kanji": "鞘",
+        "romaji": "Saya",
+        "meaning": "날카로운 검을 감싸는 칼집",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ミコト",
+        "kr": "미코토",
+        "kanji": "命",
+        "romaji": "Mikoto",
+        "meaning": "고귀한 명령과 운명",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ヤイバ",
+        "kr": "야이바",
+        "kanji": "刃",
+        "romaji": "Yaiba",
+        "meaning": "서슬 퍼런 칼날",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 3
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "セン",
+        "kr": "센",
+        "kanji": "閃",
+        "romaji": "Sen",
+        "meaning": "번쩍이는 섬광",
+        "gender": "male",
+        "strokes": 4,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "シュン",
+        "kr": "슌",
+        "kanji": "瞬",
+        "romaji": "Shun",
+        "meaning": "찰나를 가르는 빛",
+        "gender": "male",
+        "strokes": 7,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ホウセキ",
+        "kr": "호우세키",
+        "kanji": "宝石",
+        "romaji": "Houseki",
+        "meaning": "찬란한 보석",
+        "gender": "female",
+        "strokes": 12,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "サク",
+        "kr": "사쿠",
+        "kanji": "朔",
+        "romaji": "Saku",
+        "meaning": "초승달의 서늘한 기운",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "シン",
+        "kr": "신",
+        "kanji": "真",
+        "romaji": "Shin",
+        "meaning": "티 없이 순수한 진실",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "キョウ",
+        "kr": "쿄우",
+        "kanji": "京",
+        "romaji": "Kyou",
+        "meaning": "기품 있고 정갈한 중심",
+        "gender": "neutral",
+        "strokes": 9,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "スズネ",
+        "kr": "스즈네",
+        "kanji": "鈴音",
+        "romaji": "Suzune",
+        "meaning": "맑은 방울 소리",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 22
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "コトハ",
+        "kr": "코토하",
+        "kanji": "琴葉",
+        "romaji": "Kotoha",
+        "meaning": "노래로 엮은 아름다운 말",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 28
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "マユ",
+        "kr": "마유",
+        "kanji": "繭",
+        "romaji": "Mayu",
+        "meaning": "단단하고 고운 비단 고치",
+        "gender": "female",
+        "strokes": 4,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "japanese",
+        "element": "metal",
+        "name": "ジュリ",
+        "kr": "쥬리",
+        "kanji": "珠理",
+        "romaji": "Juri",
+        "meaning": "빛나는 진주의 결",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Aurum",
+        "kr": "아우룸",
+        "kanji": "",
+        "romaji": "Aurum",
+        "meaning": "황금",
+        "gender": "neutral",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Ferrum",
+        "kr": "페룸",
+        "kanji": "",
+        "romaji": "Ferrum",
+        "meaning": "철",
+        "gender": "neutral",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Gladius",
+        "kr": "글라디우스",
+        "kanji": "",
+        "romaji": "Gladius",
+        "meaning": "검",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Justitia",
+        "kr": "유스티티아",
+        "kanji": "",
+        "romaji": "Justitia",
+        "meaning": "정의, 공정",
+        "gender": "female",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Judicis",
+        "kr": "유디키스",
+        "kanji": "",
+        "romaji": "Judicis",
+        "meaning": "재판관, 판사",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Axl",
+        "kr": "액슬",
+        "kanji": "",
+        "romaji": "Axl",
+        "meaning": "신의 검",
+        "gender": "male",
+        "strokes": 7
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Sterling",
+        "kr": "스털링",
+        "kanji": "",
+        "romaji": "Sterling",
+        "meaning": "고결한, 빛나는",
+        "gender": "male",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Talon",
+        "kr": "탤런",
+        "kanji": "",
+        "romaji": "Talon",
+        "meaning": "발톱",
+        "gender": "male",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Tristan",
+        "kr": "트리스탄",
+        "kanji": "",
+        "romaji": "Tristan",
+        "meaning": "기사",
+        "gender": "male",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Xander",
+        "kr": "잔더",
+        "kanji": "",
+        "romaji": "Xander",
+        "meaning": "디펜더",
+        "gender": "male",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Xavier",
+        "kr": "자비어",
+        "kanji": "",
+        "romaji": "Xavier",
+        "meaning": "신성한, 새로운 집",
+        "gender": "male",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Reese",
+        "kr": "리스",
+        "kanji": "",
+        "romaji": "Reese",
+        "meaning": "정의",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Aurelia",
+        "kr": "아우렐리아",
+        "kanji": "",
+        "romaji": "Aurelia",
+        "meaning": "황금빛 여인",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Sylvia",
+        "kr": "실비아",
+        "kanji": "",
+        "romaji": "Sylvia",
+        "meaning": "은빛 여왕",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Celeste",
+        "kr": "셀레스트",
+        "kanji": "",
+        "romaji": "Celeste",
+        "meaning": "천상의 순수한 빛",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Astrea",
+        "kr": "아스트레아",
+        "kanji": "",
+        "romaji": "Astrea",
+        "meaning": "정의의 별 여신",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Freya",
+        "kr": "프레야",
+        "kanji": "",
+        "romaji": "Freya",
+        "meaning": "미와 전쟁의 여신",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Valkyrie",
+        "kr": "발키리",
+        "kanji": "",
+        "romaji": "Valkyrie",
+        "meaning": "전장의 여전사",
+        "gender": "female",
+        "strokes": 21
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Iris",
+        "kr": "아이리스",
+        "kanji": "",
+        "romaji": "Iris",
+        "meaning": "무지개빛 보석의 전령",
+        "gender": "female",
+        "strokes": 6
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Klara",
+        "kr": "클라라",
+        "kanji": "",
+        "romaji": "Klara",
+        "meaning": "맑고 빛나는",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Veronica",
+        "kr": "베로니카",
+        "kanji": "",
+        "romaji": "Veronica",
+        "meaning": "승리를 가져오는 자",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Isolde",
+        "kr": "이졸데",
+        "kanji": "",
+        "romaji": "Isolde",
+        "meaning": "강철의 지배자",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Minerva",
+        "kr": "미네르바",
+        "kanji": "",
+        "romaji": "Minerva",
+        "meaning": "지혜와 기예의 여신",
+        "gender": "female",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Hera",
+        "kr": "헤라",
+        "kanji": "",
+        "romaji": "Hera",
+        "meaning": "천상의 여왕",
+        "gender": "female",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Eleanor",
+        "kr": "엘리노어",
+        "kanji": "",
+        "romaji": "Eleanor",
+        "meaning": "빛나는 자",
+        "gender": "female",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Nadia",
+        "kr": "나디아",
+        "kanji": "",
+        "romaji": "Nadia",
+        "meaning": "희망의 보석",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Seraph",
+        "kr": "세라프",
+        "kanji": "",
+        "romaji": "Seraph",
+        "meaning": "고결한 치천사",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Aegis",
+        "kr": "이지스",
+        "kanji": "",
+        "romaji": "Aegis",
+        "meaning": "신성한 수호의 방패",
+        "gender": "neutral",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Chrome",
+        "kr": "크롬",
+        "kanji": "",
+        "romaji": "Chrome",
+        "meaning": "빛나는 금속",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Ciel",
+        "kr": "시엘",
+        "kanji": "",
+        "romaji": "Ciel",
+        "meaning": "하늘의 영롱한 빛",
+        "gender": "neutral",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Alabaster",
+        "kr": "알라바스터",
+        "kanji": "",
+        "romaji": "Alabaster",
+        "meaning": "순백의 설화석고",
+        "gender": "neutral",
+        "strokes": 23
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Noctis",
+        "kr": "녹티스",
+        "kanji": "",
+        "romaji": "Noctis",
+        "meaning": "밤을 가르는 기사",
+        "gender": "male",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Arthur",
+        "kr": "아서",
+        "kanji": "",
+        "romaji": "Arthur",
+        "meaning": "전설의 왕",
+        "gender": "male",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Lancelot",
+        "kr": "란슬롯",
+        "kanji": "",
+        "romaji": "Lancelot",
+        "meaning": "호수의 기사",
+        "gender": "male",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Cyril",
+        "kr": "시릴",
+        "kanji": "",
+        "romaji": "Cyril",
+        "meaning": "고귀한 군주",
+        "gender": "male",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Gideon",
+        "kr": "기드온",
+        "kanji": "",
+        "romaji": "Gideon",
+        "meaning": "용맹한 전사",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Zero",
+        "kr": "제로",
+        "kanji": "",
+        "romaji": "Zero",
+        "meaning": "완전한 사이버 기점",
+        "gender": "neutral",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "metal",
+        "name": "Ariadne",
+        "kr": "아리아드네",
+        "kanji": "",
+        "romaji": "Ariadne",
+        "meaning": "가장 순수하고 고귀한",
+        "gender": "female",
+        "strokes": 19
+      }
+    ],
+    "water": [
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "설아",
+        "kr": "설아",
+        "kanji": "雪雅",
+        "romaji": "Seola",
+        "meaning": "눈처럼 희고 우아한 자태",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          12
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "해인",
+        "kr": "해인",
+        "kanji": "海仁",
+        "romaji": "Haein",
+        "meaning": "바다처럼 깊고 너그러운 마음",
+        "gender": "neutral",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          4
+        ],
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "해월",
+        "kr": "해월",
+        "kanji": "海月",
+        "romaji": "Haewol",
+        "meaning": "바다 위에 고요히 비친 달",
+        "gender": "female",
+        "strokes": 16,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          4
+        ],
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "월하",
+        "kr": "월하",
+        "kanji": "月下",
+        "romaji": "Wolha",
+        "meaning": "달빛 아래 흐르는 신비로운 밤",
+        "gender": "female",
+        "strokes": 15,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          4,
+          3
+        ],
+        "kanjiStrokes": 7
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "설백",
+        "kr": "설백",
+        "kanji": "雪白",
+        "romaji": "Seolbaek",
+        "meaning": "한 점 티 없이 순수한 눈빛",
+        "gender": "neutral",
+        "strokes": 18,
+        "pronunciationElements": [
+          "金",
+          "水"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          5
+        ],
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "하운",
+        "kr": "하운",
+        "kanji": "河雲",
+        "romaji": "Hawoon",
+        "meaning": "강물 위로 흘러가는 구름",
+        "gender": "male",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          9,
+          12
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "서운",
+        "kr": "서운",
+        "kanji": "瑞雲",
+        "romaji": "Seowoon",
+        "meaning": "상서로운 안개와 구름",
+        "gender": "male",
+        "strokes": 8,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          14,
+          12
+        ],
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "시월",
+        "kr": "시월",
+        "kanji": "詩月",
+        "romaji": "Siwol",
+        "meaning": "시처럼 서정적인 달빛",
+        "gender": "female",
+        "strokes": 13,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          13,
+          4
+        ],
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "청연",
+        "kr": "청연",
+        "kanji": "淸淵",
+        "romaji": "Cheongyeon",
+        "meaning": "맑고 깊은 연못의 지혜",
+        "gender": "female",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          13
+        ],
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "무영",
+        "kr": "무영",
+        "kanji": "霧影",
+        "romaji": "Muyeong",
+        "meaning": "안개 속을 거니는 신비한 그림자",
+        "gender": "male",
+        "strokes": 12,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          19,
+          15
+        ],
+        "kanjiStrokes": 34
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "천운",
+        "kr": "천운",
+        "kanji": "天雲",
+        "romaji": "Cheonwoon",
+        "meaning": "하늘을 자유롭게 떠도는 구름",
+        "gender": "male",
+        "strokes": 11,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          4,
+          12
+        ],
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "강하",
+        "kr": "강하",
+        "kanji": "江河",
+        "romaji": "Gangha",
+        "meaning": "도도하게 흐르는 큰 강물",
+        "gender": "male",
+        "strokes": 12,
+        "pronunciationElements": [
+          "木",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          7,
+          9
+        ],
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "호연",
+        "kr": "호연",
+        "kanji": "浩然",
+        "romaji": "Hoyeon",
+        "meaning": "넓고 깊은 바다 같은 기상",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          12
+        ],
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "무진",
+        "kr": "무진",
+        "kanji": "無盡",
+        "romaji": "Mujin",
+        "meaning": "끝없이 흘러가는 지혜의 물결",
+        "gender": "male",
+        "strokes": 10,
+        "pronunciationElements": [
+          "水",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          14
+        ],
+        "kanjiStrokes": 26
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "흑연",
+        "kr": "흑연",
+        "kanji": "黑淵",
+        "romaji": "Heukyeon",
+        "meaning": "심해처럼 깊고 매혹적인 어둠",
+        "gender": "neutral",
+        "strokes": 11,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          13
+        ],
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "해나",
+        "kr": "해나",
+        "kanji": "海娜",
+        "romaji": "Haena",
+        "meaning": "바다처럼 맑고 아름다운",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          10
+        ],
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "수린",
+        "kr": "수린",
+        "kanji": "水璘",
+        "romaji": "Surin",
+        "meaning": "물빛처럼 영롱하게 빛나는 옥",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "金",
+          "火"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          12,
+          17
+        ],
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "유하",
+        "kr": "유하",
+        "kanji": "流河",
+        "romaji": "Yuha",
+        "meaning": "부드럽게 흘러가는 은하수",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          9
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "연수",
+        "kr": "연수",
+        "kanji": "蓮水",
+        "romaji": "Yeonsu",
+        "meaning": "연못의 맑고 고요한 물결",
+        "gender": "female",
+        "strokes": 9,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          17,
+          12
+        ],
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "설하",
+        "kr": "설하",
+        "kanji": "雪河",
+        "romaji": "Seolha",
+        "meaning": "눈 내리는 밤의 고요한 강",
+        "gender": "female",
+        "strokes": 14,
+        "pronunciationElements": [
+          "金",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          11,
+          9
+        ],
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "바다",
+        "kr": "바다",
+        "kanji": "",
+        "romaji": "Bada",
+        "meaning": "모든 생명을 품은 깊고 푸른 바다",
+        "gender": "neutral",
+        "strokes": 10,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "하늘",
+        "kr": "하늘",
+        "kanji": "",
+        "romaji": "Haneul",
+        "meaning": "끝없이 펼쳐진 맑은 창공",
+        "gender": "neutral",
+        "strokes": 12,
+        "pronunciationElements": [
+          "土",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "이슬",
+        "kr": "이슬",
+        "kanji": "",
+        "romaji": "Iseul",
+        "meaning": "새벽녘 꽃잎에 맺힌 영롱한 물방울",
+        "gender": "female",
+        "strokes": 10,
+        "pronunciationElements": [
+          "土",
+          "金"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "여울",
+        "kr": "여울",
+        "kanji": "",
+        "romaji": "Yeoul",
+        "meaning": "맑게 흐르며 노래하는 물살",
+        "gender": "female",
+        "strokes": 12,
+        "pronunciationElements": [
+          "土",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "구름",
+        "kr": "구름",
+        "kanji": "",
+        "romaji": "Gureum",
+        "meaning": "하늘을 유유히 떠다니는 안개결",
+        "gender": "neutral",
+        "strokes": 12,
+        "pronunciationElements": [
+          "木",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "물결",
+        "kr": "물결",
+        "kanji": "",
+        "romaji": "Mulgyeol",
+        "meaning": "유연하고 끊임없이 흐르는 파동",
+        "gender": "neutral",
+        "strokes": 20,
+        "pronunciationElements": [
+          "水",
+          "木"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "파랑",
+        "kr": "파랑",
+        "kanji": "",
+        "romaji": "Parang",
+        "meaning": "심해를 닮은 깊고 푸른 물결",
+        "gender": "male",
+        "strokes": 14,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "미리",
+        "kr": "미리",
+        "kanji": "",
+        "romaji": "Miri",
+        "meaning": "신비로운 물의 용을 뜻하는 순우리말",
+        "gender": "male",
+        "strokes": 8,
+        "pronunciationElements": [
+          "水",
+          "火"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "달하",
+        "kr": "달하",
+        "kanji": "",
+        "romaji": "Dalha",
+        "meaning": "밤하늘 달빛 아래 고요히 흐르는",
+        "gender": "female",
+        "strokes": 14,
+        "pronunciationElements": [
+          "火",
+          "土"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "찬비",
+        "kr": "찬비",
+        "kanji": "",
+        "romaji": "Chanbi",
+        "meaning": "시원하게 마음을 적시는 맑은 비",
+        "gender": "male",
+        "strokes": 12,
+        "pronunciationElements": [
+          "金",
+          "水"
+        ],
+        "isPureKorean": true
+      },
+      {
+        "style": "korean",
+        "element": "water",
+        "name": "빙하",
+        "kr": "빙하",
+        "kanji": "氷河",
+        "romaji": "Bingha",
+        "meaning": "만 년의 시간을 품은 차가운 얼음강",
+        "gender": "neutral",
+        "strokes": 13,
+        "pronunciationElements": [
+          "水",
+          "土"
+        ],
+        "isPureKorean": false,
+        "hanjaStrokes": [
+          5,
+          9
+        ],
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "シズク",
+        "kr": "시즈쿠",
+        "kanji": "雫",
+        "romaji": "Shizuku",
+        "meaning": "물방울",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ミナト",
+        "kr": "미나토",
+        "kanji": "湊",
+        "romaji": "Minato",
+        "meaning": "항구",
+        "gender": "neutral",
+        "strokes": 7,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ウミ",
+        "kr": "우미",
+        "kanji": "海",
+        "romaji": "Umi",
+        "meaning": "바다",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ユキ",
+        "kr": "유키",
+        "kanji": "雪",
+        "romaji": "Yuki",
+        "meaning": "눈",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 11
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "イズミ",
+        "kr": "이즈미",
+        "kanji": "泉",
+        "romaji": "Izumi",
+        "meaning": "샘",
+        "gender": "neutral",
+        "strokes": 9,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ミオ",
+        "kr": "미오",
+        "kanji": "澪",
+        "romaji": "Mio",
+        "meaning": "물결, 물길",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ナギサ",
+        "kr": "나기사",
+        "kanji": "渚",
+        "romaji": "Nagisa",
+        "meaning": "물결이 닿는 해변",
+        "gender": "female",
+        "strokes": 10,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "シズカ",
+        "kr": "시즈카",
+        "kanji": "静",
+        "romaji": "Shizuka",
+        "meaning": "고요한 심해의 평온",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ツユ",
+        "kr": "츠유",
+        "kanji": "露",
+        "romaji": "Tsuyu",
+        "meaning": "새벽 이슬",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 21
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "カスミ",
+        "kr": "카스미",
+        "kanji": "霞",
+        "romaji": "Kasumi",
+        "meaning": "몽환적인 봄안개",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 17
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "アオ",
+        "kr": "아오",
+        "kanji": "蒼",
+        "romaji": "Ao",
+        "meaning": "깊고 푸른 바다빛",
+        "gender": "neutral",
+        "strokes": 5,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "レイ",
+        "kr": "레이",
+        "kanji": "零",
+        "romaji": "Rei",
+        "meaning": "얼음처럼 투명한 영혼",
+        "gender": "neutral",
+        "strokes": 3,
+        "kanjiStrokes": 13
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ヨル",
+        "kr": "요루",
+        "kanji": "夜",
+        "romaji": "Yoru",
+        "meaning": "고요한 밤의 심연",
+        "gender": "neutral",
+        "strokes": 5,
+        "kanjiStrokes": 8
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ツキ",
+        "kr": "츠키",
+        "kanji": "月",
+        "romaji": "Tsuki",
+        "meaning": "물 위에 비친 달",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 4
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "コオリ",
+        "kr": "코오리",
+        "kanji": "氷",
+        "romaji": "Koori",
+        "meaning": "투명하게 얼어붙은 수정",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 5
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "シオ",
+        "kr": "시오",
+        "kanji": "汐",
+        "romaji": "Shio",
+        "meaning": "저녁 바닷물의 흐름",
+        "gender": "neutral",
+        "strokes": 6,
+        "kanjiStrokes": 7
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ナミ",
+        "kr": "나미",
+        "kanji": "波",
+        "romaji": "Nami",
+        "meaning": "자유로운 바다의 파도",
+        "gender": "female",
+        "strokes": 5,
+        "kanjiStrokes": 9
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "アヤメ",
+        "kr": "아야메",
+        "kanji": "菖蒲",
+        "romaji": "Ayame",
+        "meaning": "물가에 피는 붓꽃",
+        "gender": "female",
+        "strokes": 6,
+        "kanjiStrokes": 30
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ホノカ",
+        "kr": "호노카",
+        "kanji": "帆香",
+        "romaji": "Honoka",
+        "meaning": "바다를 건너는 은은한 돛",
+        "gender": "female",
+        "strokes": 7,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "カイト",
+        "kr": "카이토",
+        "kanji": "海斗",
+        "romaji": "Kaito",
+        "meaning": "바다와 북두칠성",
+        "gender": "male",
+        "strokes": 6,
+        "kanjiStrokes": 15
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "レンヤ",
+        "kr": "렌야",
+        "kanji": "蓮夜",
+        "romaji": "Renya",
+        "meaning": "연못에 내린 깊은 밤",
+        "gender": "male",
+        "strokes": 5,
+        "kanjiStrokes": 25
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ソウタ",
+        "kr": "소우타",
+        "kanji": "蒼太",
+        "romaji": "Souta",
+        "meaning": "푸른 바다처럼 넓은",
+        "gender": "male",
+        "strokes": 8,
+        "kanjiStrokes": 20
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ハルト",
+        "kr": "하루토",
+        "kanji": "晴海",
+        "romaji": "Haruto",
+        "meaning": "맑게 갠 바다",
+        "gender": "male",
+        "strokes": 6,
+        "kanjiStrokes": 23
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ヨゾラ",
+        "kr": "요조라",
+        "kanji": "夜空",
+        "romaji": "Yozora",
+        "meaning": "별이 비친 밤하늘",
+        "gender": "female",
+        "strokes": 9,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ミズホ",
+        "kr": "미즈호",
+        "kanji": "瑞穂",
+        "romaji": "Mizuho",
+        "meaning": "촉촉하고 풍요로운 이삭",
+        "gender": "female",
+        "strokes": 11,
+        "kanjiStrokes": 29
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "ウシオ",
+        "kr": "우시오",
+        "kanji": "潮",
+        "romaji": "Ushio",
+        "meaning": "거대한 조류의 흐름",
+        "gender": "male",
+        "strokes": 9,
+        "kanjiStrokes": 16
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "スイ",
+        "kr": "스이",
+        "kanji": "翠",
+        "romaji": "Sui",
+        "meaning": "비취빛 심해의 보석",
+        "gender": "neutral",
+        "strokes": 4,
+        "kanjiStrokes": 14
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "キサラギ",
+        "kr": "키사라기",
+        "kanji": "如月",
+        "romaji": "Kisaragi",
+        "meaning": "이른 봄의 차가운 달",
+        "gender": "female",
+        "strokes": 13,
+        "kanjiStrokes": 10
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "シグレ",
+        "kr": "시구레",
+        "kanji": "時雨",
+        "romaji": "Shigure",
+        "meaning": "늦가을의 정취 있는 비",
+        "gender": "neutral",
+        "strokes": 8,
+        "kanjiStrokes": 24
+      },
+      {
+        "style": "japanese",
+        "element": "water",
+        "name": "キリ",
+        "kr": "키리",
+        "kanji": "霧",
+        "romaji": "Kiri",
+        "meaning": "신비롭게 피어오르는 안개",
+        "gender": "neutral",
+        "strokes": 5,
+        "kanjiStrokes": 19
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Aqua",
+        "kr": "아쿠아",
+        "kanji": "",
+        "romaji": "Aqua",
+        "meaning": "물",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Atrox",
+        "kr": "아트록스",
+        "kanji": "",
+        "romaji": "Atrox",
+        "meaning": "공포",
+        "gender": "male",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Caligo",
+        "kr": "칼리고",
+        "kanji": "",
+        "romaji": "Caligo",
+        "meaning": "안개",
+        "gender": "female",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Chaos",
+        "kr": "카오스",
+        "kanji": "",
+        "romaji": "Chaos",
+        "meaning": "혼돈",
+        "gender": "neutral",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Glacies",
+        "kr": "글라키에스",
+        "kanji": "",
+        "romaji": "Glacies",
+        "meaning": "얼음",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Hielo",
+        "kr": "이엘로",
+        "kanji": "",
+        "romaji": "Hielo",
+        "meaning": "얼음",
+        "gender": "neutral",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Hiemis",
+        "kr": "히에미스",
+        "kanji": "",
+        "romaji": "Hiemis",
+        "meaning": "겨울",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Inferna",
+        "kr": "인페르나",
+        "kanji": "",
+        "romaji": "Inferna",
+        "meaning": "지옥",
+        "gender": "female",
+        "strokes": 20
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Lacrima",
+        "kr": "라크리마",
+        "kanji": "",
+        "romaji": "Lacrima",
+        "meaning": "눈물",
+        "gender": "female",
+        "strokes": 17
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Luna",
+        "kr": "루나",
+        "kanji": "",
+        "romaji": "Luna",
+        "meaning": "달",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Maris",
+        "kr": "마리스",
+        "kanji": "",
+        "romaji": "Maris",
+        "meaning": "바다, 해안",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Mors",
+        "kr": "모르스",
+        "kanji": "",
+        "romaji": "Mors",
+        "meaning": "죽음",
+        "gender": "female",
+        "strokes": 9
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Nebula",
+        "kr": "네불라",
+        "kanji": "",
+        "romaji": "Nebula",
+        "meaning": "구름",
+        "gender": "female",
+        "strokes": 15
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Nix",
+        "kr": "닉스",
+        "kanji": "",
+        "romaji": "Nix",
+        "meaning": "눈(Snow)",
+        "gender": "female",
+        "strokes": 6
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Niveus",
+        "kr": "니베우스",
+        "kanji": "",
+        "romaji": "Niveus",
+        "meaning": "순백의",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Nox",
+        "kr": "녹스",
+        "kanji": "",
+        "romaji": "Nox",
+        "meaning": "어둠",
+        "gender": "female",
+        "strokes": 6
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Seio",
+        "kr": "시오",
+        "kanji": "",
+        "romaji": "Seio",
+        "meaning": "물결",
+        "gender": "neutral",
+        "strokes": 7
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Caspian",
+        "kr": "카스피안",
+        "kanji": "",
+        "romaji": "Caspian",
+        "meaning": "카스피해",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Darya",
+        "kr": "다리야",
+        "kanji": "",
+        "romaji": "Darya",
+        "meaning": "해변",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Eira",
+        "kr": "에이라",
+        "kanji": "",
+        "romaji": "Eira",
+        "meaning": "눈",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Eirlys",
+        "kr": "에어리스",
+        "kanji": "",
+        "romaji": "Eirlys",
+        "meaning": "눈",
+        "gender": "female",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Kai",
+        "kr": "카이",
+        "kanji": "",
+        "romaji": "Kai",
+        "meaning": "바다",
+        "gender": "male",
+        "strokes": 7
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Naida",
+        "kr": "나이다",
+        "kanji": "",
+        "romaji": "Naida",
+        "meaning": "물의 요정",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Nyx",
+        "kr": "닉스",
+        "kanji": "",
+        "romaji": "Nyx",
+        "meaning": "밤의 여신",
+        "gender": "female",
+        "strokes": 8
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Ophelia",
+        "kr": "오펠리아",
+        "kanji": "",
+        "romaji": "Ophelia",
+        "meaning": "해변가의 여인",
+        "gender": "female",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Rayne",
+        "kr": "레인",
+        "kanji": "",
+        "romaji": "Rayne",
+        "meaning": "비",
+        "gender": "neutral",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Selene",
+        "kr": "셀레네",
+        "kanji": "",
+        "romaji": "Selene",
+        "meaning": "달의 여신",
+        "gender": "female",
+        "strokes": 18
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Yara",
+        "kr": "야라",
+        "kanji": "",
+        "romaji": "Yara",
+        "meaning": "물의 여신",
+        "gender": "female",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Ayla",
+        "kr": "아일라",
+        "kanji": "",
+        "romaji": "Ayla",
+        "meaning": "달빛",
+        "gender": "female",
+        "strokes": 11
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Liriel",
+        "kr": "리리엘",
+        "kanji": "",
+        "romaji": "Liriel",
+        "meaning": "하늘의 노래",
+        "gender": "female",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Nereus",
+        "kr": "네레우스",
+        "kanji": "",
+        "romaji": "Nereus",
+        "meaning": "고대 바다의 신",
+        "gender": "male",
+        "strokes": 16
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Triton",
+        "kr": "트리톤",
+        "kanji": "",
+        "romaji": "Triton",
+        "meaning": "바다의 전령",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Ronan",
+        "kr": "로난",
+        "kanji": "",
+        "romaji": "Ronan",
+        "meaning": "바다표범, 작은 물결",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Dylan",
+        "kr": "딜런",
+        "kanji": "",
+        "romaji": "Dylan",
+        "meaning": "바다의 아들",
+        "gender": "male",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Boreas",
+        "kr": "보레아스",
+        "kanji": "",
+        "romaji": "Boreas",
+        "meaning": "겨울의 북풍",
+        "gender": "male",
+        "strokes": 14
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Soren",
+        "kr": "소렌",
+        "kanji": "",
+        "romaji": "Soren",
+        "meaning": "차가운 밤의 사색가",
+        "gender": "male",
+        "strokes": 12
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "River",
+        "kr": "리버",
+        "kanji": "",
+        "romaji": "River",
+        "meaning": "흐르는 강물",
+        "gender": "neutral",
+        "strokes": 13
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Frost",
+        "kr": "프로스트",
+        "kanji": "",
+        "romaji": "Frost",
+        "meaning": "투명한 서리",
+        "gender": "neutral",
+        "strokes": 10
+      },
+      {
+        "style": "western",
+        "element": "water",
+        "name": "Ocean",
+        "kr": "오션",
+        "kanji": "",
+        "romaji": "Ocean",
+        "meaning": "광활한 대양",
+        "gender": "neutral",
+        "strokes": 12
+      }
+    ]
+  }
 }

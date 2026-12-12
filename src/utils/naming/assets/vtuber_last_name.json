@@ -1,258 +1,4294 @@
 {
-    "vtuberSurnames": {
-        "twoCharSurnames": [
-            {
-                "kanji": "星宮",
-                "kana": "호시미야",
-                "meaning": "별의 궁전"
-            },
-            {
-                "kanji": "白羽",
-                "kana": "시라하네",
-                "meaning": "하얀 깃털"
-            },
-            {
-                "kanji": "黒影",
-                "kana": "쿠로카게",
-                "meaning": "검은 그림자"
-            },
-            {
-                "kanji": "月代",
-                "kana": "츠키시로",
-                "meaning": "달빛 / 달의 시대"
-            },
-            {
-                "kanji": "天海",
-                "kana": "아마미",
-                "meaning": "하늘과 바다"
-            },
-            {
-                "kanji": "水城",
-                "kana": "미즈키",
-                "meaning": "물의 성"
-            },
-            {
-                "kanji": "炎城",
-                "kana": "엔죠",
-                "meaning": "불꽃의 성"
-            },
-            {
-                "kanji": "風間",
-                "kana": "카자마",
-                "meaning": "바람이 부는 사이"
-            },
-            {
-                "kanji": "蒼井",
-                "kana": "아오이",
-                "meaning": "푸른 우물"
-            },
-            {
-                "kanji": "桜野",
-                "kana": "사쿠라노",
-                "meaning": "벚꽃이 피는 들판"
-            },
-            {
-                "kanji": "華月",
-                "kana": "카츠키",
-                "meaning": "꽃과 달"
-            },
-            {
-                "kanji": "幻夜",
-                "kana": "겐야",
-                "meaning": "환상의 밤"
-            },
-            {
-                "kanji": "霧雨",
-                "kana": "키리사메",
-                "meaning": "안개비"
-            },
-            {
-                "kanji": "雷門",
-                "kana": "카미나리몬",
-                "meaning": "천둥의 문"
-            },
-            {
-                "kanji": "剣崎",
-                "kana": "켄자키",
-                "meaning": "검의 곶(지형)"
-            },
-            {
-                "kanji": "琴音",
-                "kana": "코토네",
-                "meaning": "거문고 소리"
-            },
-            {
-                "kanji": "鈴谷",
-                "kana": "스즈야",
-                "meaning": "방울 소리가 나는 계곡"
-            },
-            {
-                "kanji": "舞風",
-                "kana": "마이카제",
-                "meaning": "춤추는 바람"
-            },
-            {
-                "kanji": "神楽",
-                "kana": "카구라",
-                "meaning": "신을 위한 연주/춤"
-            },
-            {
-                "kanji": "御影",
-                "kana": "미카게",
-                "meaning": "신성한 그림자 / 영혼"
-            },
-            {
-                "kanji": "龍崎",
-                "kana": "류자키",
-                "meaning": "용의 곶"
-            },
-            {
-                "kanji": "獅堂",
-                "kana": "시도우",
-                "meaning": "사자의 전당"
-            },
-            {
-                "kanji": "兎月",
-                "kana": "우즈키",
-                "meaning": "토끼의 달"
-            },
-            {
-                "kanji": "狐塚",
-                "kana": "키츠네즈카",
-                "meaning": "여우 무덤"
-            },
-            {
-                "kanji": "狼谷",
-                "kana": "카미가야",
-                "meaning": "늑대 계곡"
-            },
-            {
-                "kanji": "氷室",
-                "kana": "히무로",
-                "meaning": "얼음 방"
-            },
-            {
-                "kanji": "冬木",
-                "kana": "후유키",
-                "meaning": "겨울 나무"
-            },
-            {
-                "kanji": "夏目",
-                "kana": "나츠메",
-                "meaning": "여름의 눈"
-            },
-            {
-                "kanji": "春風",
-                "kana": "하루카제",
-                "meaning": "봄바람"
-            },
-            {
-                "kanji": "秋葉",
-                "kana": "아키하",
-                "meaning": "가을 단풍"
-            }
+  "vtuberSurnames": {
+    "wood": [
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "이",
+        "kr": "이",
+        "kanji": "李",
+        "kana": "이",
+        "romaji": "Lee",
+        "meaning": "자두나무, 번성함",
+        "strokes": 7,
+        "charStrokes": [
+          7
         ],
-        "longSurnames": [
-            {
-                "kanji": "小鳥遊",
-                "kana": "타카나시",
-                "meaning": "작은 새가 노는 곳 (천적이 없음)"
-            },
-            {
-                "kanji": "有栖川",
-                "kana": "아리스가와",
-                "meaning": "앨리스 강 (명문가/아가씨 속성)"
-            },
-            {
-                "kanji": "西園寺",
-                "kana": "사이온지",
-                "meaning": "서원사 (전통적인 부잣집/명문가)"
-            },
-            {
-                "kanji": "神宮寺",
-                "kana": "진구지",
-                "meaning": "신궁사 (신비롭고 기품있는 속성)"
-            },
-            {
-                "kanji": "早乙女",
-                "kana": "사오토메",
-                "meaning": "벼 심는 소녀 (청순/무술가 속성)"
-            },
-            {
-                "kanji": "獅子王",
-                "kana": "시시오",
-                "meaning": "사자왕 (카리스마/압도적인 힘)"
-            },
-            {
-                "kanji": "九頭竜",
-                "kana": "쿠즈류",
-                "meaning": "구두룡 (드래곤/보스 속성)"
-            },
-            {
-                "kanji": "雪ノ下",
-                "kana": "유키노시타",
-                "meaning": "눈 아래 (지적이고 차가운 느낌)"
-            },
-            {
-                "kanji": "綾小路",
-                "kana": "아야노코지",
-                "meaning": "비단 좁은 길 (최상위 귀족 속성)"
-            },
-            {
-                "kanji": "東雲",
-                "kana": "시노노메",
-                "meaning": "새벽의 구름 (신비롭고 고풍스러운 느낌)"
-            },
-            {
-                "kanji": "五十嵐",
-                "kana": "이가라시",
-                "meaning": "50의 폭풍 (어감이 강렬하고 세련됨)"
-            },
-            {
-                "kanji": "薬師寺",
-                "kana": "야쿠시지",
-                "meaning": "약사사 (치유, 신성한 느낌)"
-            },
-            {
-                "kanji": "飛鳥井",
-                "kana": "아스카이",
-                "meaning": "나는 새의 우물 (고전적인 명문가 느낌)"
-            },
-            {
-                "kanji": "伊集院",
-                "kana": "이쥬인",
-                "meaning": "이주인 (엘리트, 부잣집 속성)"
-            },
-            {
-                "kanji": "鳳凰院",
-                "kana": "호오인",
-                "meaning": "봉황원 (웅장하고 중2병스러운 느낌)"
-            },
-            {
-                "kanji": "天王寺",
-                "kana": "텐노지",
-                "meaning": "천왕사 (당당하고 강한 느낌)"
-            },
-            {
-                "kanji": "宇都宮",
-                "kana": "우츠노미야",
-                "meaning": "우츠노미야 (우주나 별의 느낌을 은유적으로 줌)"
-            },
-            {
-                "kanji": "八百万",
-                "kana": "야오요로즈",
-                "meaning": "8백만 (일본의 수많은 신을 의미, 신성함)"
-            },
-            {
-                "kanji": "不知火",
-                "kana": "시라누이",
-                "meaning": "도깨비불 / 바다의 신기루 (요괴, 불꽃 속성)"
-            },
-            {
-                "kanji": "四ノ宮",
-                "kana": "시노미야",
-                "meaning": "4의 궁전 (왕족, 엘리트 느낌)"
-            }
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "박",
+        "kr": "박",
+        "kanji": "朴",
+        "kana": "박",
+        "romaji": "Park",
+        "meaning": "후박나무, 소박함",
+        "strokes": 6,
+        "charStrokes": [
+          6
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "강",
+        "kr": "강",
+        "kanji": "姜",
+        "kana": "강",
+        "romaji": "Kang",
+        "meaning": "물가의 맑은 생강, 강인함",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "木"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "임",
+        "kr": "임",
+        "kanji": "林",
+        "kana": "임",
+        "romaji": "Lim",
+        "meaning": "울창하고 푸른 숲",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "오",
+        "kr": "오",
+        "kanji": "吳",
+        "kana": "오",
+        "romaji": "Oh",
+        "meaning": "크고 밝은 기상",
+        "strokes": 7,
+        "charStrokes": [
+          7
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "권",
+        "kr": "권",
+        "kanji": "權",
+        "kana": "권",
+        "romaji": "Kwon",
+        "meaning": "권세와 지혜로운 저울",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ],
+        "pronunciationElement": "木"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "류",
+        "kr": "류",
+        "kanji": "柳",
+        "kana": "류",
+        "romaji": "Ryu",
+        "meaning": "유연한 버드나무",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "양",
+        "kr": "양",
+        "kanji": "梁",
+        "kana": "양",
+        "romaji": "Yang",
+        "meaning": "다리처럼 세상을 잇는",
+        "strokes": 11,
+        "charStrokes": [
+          11
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "wood",
+        "name": "설",
+        "kr": "설",
+        "kanji": "薛",
+        "kana": "설",
+        "romaji": "Seol",
+        "meaning": "푸른 쑥풀의 생명력",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "연",
+        "kr": "연",
+        "kanji": "蓮",
+        "kana": "연",
+        "romaji": "Yeon",
+        "meaning": "진흙 속에서도 고결한 연꽃",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "화",
+        "kr": "화",
+        "kanji": "花",
+        "kana": "화",
+        "romaji": "Hwa",
+        "meaning": "화사하게 피어나는 꽃",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "도",
+        "kr": "도",
+        "kanji": "桃",
+        "kana": "도",
+        "romaji": "Do",
+        "meaning": "신비로운 복숭아꽃",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "청",
+        "kr": "청",
+        "kanji": "靑",
+        "kana": "청",
+        "romaji": "Cheong",
+        "meaning": "푸르른 청춘과 맑음",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "풍",
+        "kr": "풍",
+        "kanji": "風",
+        "kana": "풍",
+        "romaji": "Poong",
+        "meaning": "세상을 누비는 바람",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "몽",
+        "kr": "몽",
+        "kanji": "夢",
+        "kana": "몽",
+        "romaji": "Mong",
+        "meaning": "환상적인 꿈의 세계",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "제갈",
+        "kr": "제갈",
+        "kanji": "諸葛",
+        "kana": "제갈",
+        "romaji": "Jegal",
+        "meaning": "지혜와 책략의 명문가",
+        "strokes": 31,
+        "charStrokes": [
+          16,
+          15
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "wood",
+        "name": "동방",
+        "kr": "동방",
+        "kanji": "東方",
+        "kana": "동방",
+        "romaji": "Dongbang",
+        "meaning": "해 뜨는 동방의 신비로운 가문",
+        "strokes": 12,
+        "charStrokes": [
+          8,
+          4
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "風間",
+        "kr": "카자마",
+        "kanji": "風間",
+        "kana": "카자마",
+        "romaji": "Kazama",
+        "meaning": "바람이 부는 사이",
+        "strokes": 21,
+        "charStrokes": [
+          9,
+          12
         ]
-    }
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "桜野",
+        "kr": "사쿠라노",
+        "kanji": "桜野",
+        "kana": "사쿠라노",
+        "romaji": "Sakurano",
+        "meaning": "벚꽃이 피는 들판",
+        "strokes": 32,
+        "charStrokes": [
+          21,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "華月",
+        "kr": "카츠키",
+        "kanji": "華月",
+        "kana": "카츠키",
+        "romaji": "Katsuki",
+        "meaning": "꽃과 달",
+        "strokes": 18,
+        "charStrokes": [
+          14,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "舞風",
+        "kr": "마이카제",
+        "kanji": "舞風",
+        "kana": "마이카제",
+        "romaji": "Maikaze",
+        "meaning": "춤추는 바람",
+        "strokes": 23,
+        "charStrokes": [
+          14,
+          9
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "兎月",
+        "kr": "우즈키",
+        "kanji": "兎月",
+        "kana": "우즈키",
+        "romaji": "Uzuki",
+        "meaning": "토끼의 달",
+        "strokes": 12,
+        "charStrokes": [
+          8,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "春風",
+        "kr": "하루카제",
+        "kanji": "春風",
+        "kana": "하루카제",
+        "romaji": "Harukaze",
+        "meaning": "봄바람",
+        "strokes": 18,
+        "charStrokes": [
+          9,
+          9
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "秋葉",
+        "kr": "아키하",
+        "kanji": "秋葉",
+        "kana": "아키하",
+        "romaji": "Akiha",
+        "meaning": "가을 단풍",
+        "strokes": 24,
+        "charStrokes": [
+          9,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "青葉",
+        "kr": "아오바",
+        "kanji": "青葉",
+        "kana": "아오바",
+        "romaji": "Aoba",
+        "meaning": "푸른 나뭇잎",
+        "strokes": 23,
+        "charStrokes": [
+          8,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "森下",
+        "kr": "모리시타",
+        "kanji": "森下",
+        "kana": "모리시타",
+        "romaji": "Morishita",
+        "meaning": "깊은 숲 아래",
+        "strokes": 15,
+        "charStrokes": [
+          12,
+          3
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "花咲",
+        "kr": "하나사키",
+        "kanji": "花咲",
+        "kana": "하나사키",
+        "romaji": "Hanasaki",
+        "meaning": "꽃이 피어나는 곳",
+        "strokes": 19,
+        "charStrokes": [
+          10,
+          9
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "若菜",
+        "kr": "와카나",
+        "kanji": "若菜",
+        "kana": "와카나",
+        "romaji": "Wakana",
+        "meaning": "봄의 어린 새싹",
+        "strokes": 25,
+        "charStrokes": [
+          11,
+          14
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "wood",
+        "name": "藤宮",
+        "kr": "후지미야",
+        "kanji": "藤宮",
+        "kana": "후지미야",
+        "romaji": "Fujimiya",
+        "meaning": "등나무 궁전",
+        "strokes": 31,
+        "charStrokes": [
+          21,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "小鳥遊",
+        "kr": "타카나시",
+        "kanji": "小鳥遊",
+        "kana": "타카나시",
+        "romaji": "Takanashi",
+        "meaning": "작은 새가 노는 곳 (천적이 없음)",
+        "strokes": 29,
+        "charStrokes": [
+          3,
+          11,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "早乙女",
+        "kr": "사오토메",
+        "kanji": "早乙女",
+        "kana": "사오토메",
+        "romaji": "Saotome",
+        "meaning": "벼 심는 소녀 (청순/무술가 속성)",
+        "strokes": 24,
+        "charStrokes": [
+          6,
+          1,
+          17
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "五十嵐",
+        "kr": "이가라시",
+        "kanji": "五十嵐",
+        "kana": "이가라시",
+        "romaji": "Igarashi",
+        "meaning": "50의 폭풍 (어감이 강렬하고 세련됨)",
+        "strokes": 27,
+        "charStrokes": [
+          5,
+          10,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "橘花院",
+        "kr": "킷카인",
+        "kanji": "橘花院",
+        "kana": "킷카인",
+        "romaji": "Kikkain",
+        "meaning": "귤꽃이 피는 고귀한 원림",
+        "strokes": 41,
+        "charStrokes": [
+          16,
+          10,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "花山院",
+        "kr": "카잔인",
+        "kanji": "花山院",
+        "kana": "카잔인",
+        "romaji": "Kazanin",
+        "meaning": "꽃이 만발한 산의 명문가",
+        "strokes": 33,
+        "charStrokes": [
+          10,
+          8,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "葉月野",
+        "kr": "하즈키노",
+        "kanji": "葉月野",
+        "kana": "하즈키노",
+        "romaji": "Hazukino",
+        "meaning": "8월의 달과 푸른 잎의 들판",
+        "strokes": 30,
+        "charStrokes": [
+          15,
+          4,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "wood",
+        "name": "風見鶏",
+        "kr": "카자미도리",
+        "kanji": "風見鶏",
+        "kana": "카자미도리",
+        "romaji": "Kazamidori",
+        "meaning": "바람의 방향을 읽는 수호자",
+        "strokes": 37,
+        "charStrokes": [
+          9,
+          7,
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Evergreen",
+        "kr": "에버그린",
+        "kanji": "",
+        "kana": "에버그린",
+        "romaji": "Evergreen",
+        "meaning": "시들지 않는 상록의 숲",
+        "strokes": 29,
+        "charStrokes": [
+          29
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Thornwood",
+        "kr": "손우드",
+        "kanji": "",
+        "kana": "손우드",
+        "romaji": "Thornwood",
+        "meaning": "가시나무 숲의 수호자",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Willowbrook",
+        "kr": "윌로우브룩",
+        "kanji": "",
+        "kana": "윌로우브룩",
+        "romaji": "Willowbrook",
+        "meaning": "버드나무가 흐르는 시냇가",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Oakenshield",
+        "kr": "오큰실드",
+        "kanji": "",
+        "kana": "오큰실드",
+        "romaji": "Oakenshield",
+        "meaning": "참나무의 견고한 방패",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Sylvanus",
+        "kr": "실바누스",
+        "kanji": "",
+        "kana": "실바누스",
+        "romaji": "Sylvanus",
+        "meaning": "고대 숲의 정령 가문",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Briarwood",
+        "kr": "브라이어우드",
+        "kanji": "",
+        "kana": "브라이어우드",
+        "romaji": "Briarwood",
+        "meaning": "들장미가 피는 덤불",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Wildflower",
+        "kr": "와일드플라워",
+        "kanji": "",
+        "kana": "와일드플라워",
+        "romaji": "Wildflower",
+        "meaning": "자유롭게 피어나는 야생화",
+        "strokes": 26,
+        "charStrokes": [
+          26
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Rosethorn",
+        "kr": "로즈손",
+        "kanji": "",
+        "kana": "로즈손",
+        "romaji": "Rosethorn",
+        "meaning": "아름답지만 날카로운 장미 가시",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Hawthorne",
+        "kr": "호손",
+        "kanji": "",
+        "kana": "호손",
+        "romaji": "Hawthorne",
+        "meaning": "산사나무의 신비로운 가문",
+        "strokes": 26,
+        "charStrokes": [
+          26
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Greenleaf",
+        "kr": "그린리프",
+        "kanji": "",
+        "kana": "그린리프",
+        "romaji": "Greenleaf",
+        "meaning": "싱그러운 푸른 잎사귀",
+        "strokes": 28,
+        "charStrokes": [
+          28
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Mossglen",
+        "kr": "모스글렌",
+        "kanji": "",
+        "kana": "모스글렌",
+        "romaji": "Mossglen",
+        "meaning": "이끼 낀 고요한 숲골짜기",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Elmsworth",
+        "kr": "엘름스워스",
+        "kanji": "",
+        "kana": "엘름스워스",
+        "romaji": "Elmsworth",
+        "meaning": "느릅나무가 자라는 고귀한 영지",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Windwalker",
+        "kr": "윈드워커",
+        "kanji": "",
+        "kana": "윈드워커",
+        "romaji": "Windwalker",
+        "meaning": "숲바람을 타고 걷는 자",
+        "strokes": 29,
+        "charStrokes": [
+          29
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Faunwood",
+        "kr": "폰우드",
+        "kanji": "",
+        "kana": "폰우드",
+        "romaji": "Faunwood",
+        "meaning": "숲속 요정들이 깃든 터전",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Bloomfield",
+        "kr": "블룸필드",
+        "kanji": "",
+        "kana": "블룸필드",
+        "romaji": "Bloomfield",
+        "meaning": "꽃이 만발한 초원",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Aldercrest",
+        "kr": "올더크레스트",
+        "kanji": "",
+        "kana": "올더크레스트",
+        "romaji": "Aldercrest",
+        "meaning": "오리나무 문장의 기사단",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Fernhollow",
+        "kr": "펀할로우",
+        "kanji": "",
+        "kana": "펀할로우",
+        "romaji": "Fernhollow",
+        "meaning": "고사리가 우거진 비밀 계곡",
+        "strokes": 26,
+        "charStrokes": [
+          26
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Summerisle",
+        "kr": "서머아일",
+        "kanji": "",
+        "kana": "서머아일",
+        "romaji": "Summerisle",
+        "meaning": "생기 넘치는 초여름의 섬",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Larkspur",
+        "kr": "락스퍼",
+        "kanji": "",
+        "kana": "락스퍼",
+        "romaji": "Larkspur",
+        "meaning": "제비고깔꽃의 푸른 가문",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "wood",
+        "name": "Meadowlark",
+        "kr": "메도우락",
+        "kanji": "",
+        "kana": "메도우락",
+        "romaji": "Meadowlark",
+        "meaning": "초원의 종달새",
+        "strokes": 29,
+        "charStrokes": [
+          29
+        ]
+      }
+    ],
+    "fire": [
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "fire",
+        "name": "정",
+        "kr": "정",
+        "kanji": "鄭",
+        "kana": "정",
+        "romaji": "Jung",
+        "meaning": "정중하고 바른 나라",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "fire",
+        "name": "조",
+        "kr": "조",
+        "kanji": "趙",
+        "kana": "조",
+        "romaji": "Cho",
+        "meaning": "재빠르고 빼어난 기상",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "fire",
+        "name": "장",
+        "kr": "장",
+        "kanji": "張",
+        "kana": "장",
+        "romaji": "Jang",
+        "meaning": "활을 당기듯 크게 펼침",
+        "strokes": 11,
+        "charStrokes": [
+          11
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "fire",
+        "name": "남",
+        "kr": "남",
+        "kanji": "南",
+        "kana": "남",
+        "romaji": "Nam",
+        "meaning": "따뜻한 남쪽의 빛",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "fire",
+        "name": "노",
+        "kr": "노",
+        "kanji": "盧",
+        "kana": "노",
+        "romaji": "Noh",
+        "meaning": "단단한 그릇, 불빛",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "성",
+        "kr": "성",
+        "kanji": "星",
+        "kana": "성",
+        "romaji": "Seong",
+        "meaning": "찬란히 반짝이는 별",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "하",
+        "kr": "하",
+        "kanji": "夏",
+        "kana": "하",
+        "romaji": "Ha",
+        "meaning": "뜨겁고 눈부신 여름",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "단",
+        "kr": "단",
+        "kanji": "丹",
+        "kana": "단",
+        "romaji": "Dan",
+        "meaning": "선명한 붉은빛과 정성",
+        "strokes": 4,
+        "charStrokes": [
+          4
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "비",
+        "kr": "비",
+        "kanji": "緋",
+        "kana": "비",
+        "romaji": "Bi",
+        "meaning": "매혹적인 진홍빛 비단",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "호",
+        "kr": "호",
+        "kanji": "狐",
+        "kana": "호",
+        "romaji": "Ho",
+        "meaning": "영민하고 매혹적인 여우",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "뇌",
+        "kr": "뇌",
+        "kanji": "雷",
+        "kana": "뇌",
+        "romaji": "Roe",
+        "meaning": "하늘을 울리는 천둥번개",
+        "strokes": 13,
+        "charStrokes": [
+          13
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "홍",
+        "kr": "홍",
+        "kanji": "紅",
+        "kana": "홍",
+        "romaji": "Hong",
+        "meaning": "붉게 물든 열정",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "남궁",
+        "kr": "남궁",
+        "kanji": "南宮",
+        "kana": "남궁",
+        "romaji": "Namgung",
+        "meaning": "남쪽 궁전의 고귀한 가문",
+        "strokes": 19,
+        "charStrokes": [
+          9,
+          10
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "염",
+        "kr": "염",
+        "kanji": "炎",
+        "kana": "염",
+        "romaji": "Yeom",
+        "meaning": "강렬하게 타오르는 불꽃",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "fire",
+        "name": "찬",
+        "kr": "찬",
+        "kanji": "燦",
+        "kana": "찬",
+        "romaji": "Chan",
+        "meaning": "눈부시고 찬란한 빛",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "星宮",
+        "kr": "호시미야",
+        "kanji": "星宮",
+        "kana": "호시미야",
+        "romaji": "Hoshimiya",
+        "meaning": "별의 궁전",
+        "strokes": 19,
+        "charStrokes": [
+          9,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "炎城",
+        "kr": "엔죠",
+        "kanji": "炎城",
+        "kana": "엔죠",
+        "romaji": "Enjou",
+        "meaning": "불꽃의 성",
+        "strokes": 18,
+        "charStrokes": [
+          8,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "雷門",
+        "kr": "카미나리몬",
+        "kanji": "雷門",
+        "kana": "카미나리몬",
+        "romaji": "Kaminarimon",
+        "meaning": "천둥의 문",
+        "strokes": 29,
+        "charStrokes": [
+          13,
+          16
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "神楽",
+        "kr": "카구라",
+        "kanji": "神楽",
+        "kana": "카구라",
+        "romaji": "Kagura",
+        "meaning": "신을 위한 연주/춤",
+        "strokes": 25,
+        "charStrokes": [
+          10,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "龍崎",
+        "kr": "류자키",
+        "kanji": "龍崎",
+        "kana": "류자키",
+        "romaji": "Ryuuzaki",
+        "meaning": "용의 곶",
+        "strokes": 27,
+        "charStrokes": [
+          16,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "夏目",
+        "kr": "나츠메",
+        "kanji": "夏目",
+        "kana": "나츠메",
+        "romaji": "Natsume",
+        "meaning": "여름의 눈",
+        "strokes": 22,
+        "charStrokes": [
+          10,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "暁月",
+        "kr": "아카츠키",
+        "kanji": "暁月",
+        "kana": "아카츠키",
+        "romaji": "Akatsuki",
+        "meaning": "새벽녘의 붉은 달",
+        "strokes": 20,
+        "charStrokes": [
+          16,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "陽向",
+        "kr": "히나타",
+        "kanji": "陽向",
+        "kana": "히나타",
+        "romaji": "Hinata",
+        "meaning": "태양을 향한 빛",
+        "strokes": 23,
+        "charStrokes": [
+          17,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "天城",
+        "kr": "아마기",
+        "kanji": "天城",
+        "kana": "아마기",
+        "romaji": "Amagi",
+        "meaning": "하늘에 닿은 성",
+        "strokes": 14,
+        "charStrokes": [
+          4,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "紅林",
+        "kr": "쿠레바야시",
+        "kanji": "紅林",
+        "kana": "쿠레바야시",
+        "romaji": "Kurebayashi",
+        "meaning": "붉은 단풍 숲",
+        "strokes": 17,
+        "charStrokes": [
+          9,
+          8
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "鳳条",
+        "kr": "호우죠",
+        "kanji": "鳳条",
+        "kana": "호우죠",
+        "romaji": "Houjou",
+        "meaning": "봉황의 줄기",
+        "strokes": 25,
+        "charStrokes": [
+          14,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "fire",
+        "name": "日向",
+        "kr": "휴우가",
+        "kanji": "日向",
+        "kana": "휴우가",
+        "romaji": "Hyuuga",
+        "meaning": "햇빛이 비치는 양지",
+        "strokes": 24,
+        "charStrokes": [
+          18,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "九頭竜",
+        "kr": "쿠즈류",
+        "kanji": "九頭竜",
+        "kana": "쿠즈류",
+        "romaji": "Kuzuryuu",
+        "meaning": "구두룡 (드래곤/보스 속성)",
+        "strokes": 35,
+        "charStrokes": [
+          9,
+          16,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "東雲",
+        "kr": "시노노메",
+        "kanji": "東雲",
+        "kana": "시노노메",
+        "romaji": "Shinonome",
+        "meaning": "새벽의 구름 (신비롭고 고풍스러운 느낌)",
+        "strokes": 20,
+        "charStrokes": [
+          8,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "鳳凰院",
+        "kr": "호오인",
+        "kanji": "鳳凰院",
+        "kana": "호오인",
+        "romaji": "Hououin",
+        "meaning": "봉황원 (웅장하고 중2병스러운 느낌)",
+        "strokes": 40,
+        "charStrokes": [
+          14,
+          11,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "宇都宮",
+        "kr": "우츠노미야",
+        "kanji": "宇都宮",
+        "kana": "우츠노미야",
+        "romaji": "Utsunomiya",
+        "meaning": "우츠노미야 (우주나 별의 느낌을 은유적으로 줌)",
+        "strokes": 32,
+        "charStrokes": [
+          6,
+          16,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "不知火",
+        "kr": "시라누이",
+        "kanji": "不知火",
+        "kana": "시라누이",
+        "romaji": "Shiranui",
+        "meaning": "도깨비불 / 바다의 신기루 (요괴, 불꽃 속성)",
+        "strokes": 24,
+        "charStrokes": [
+          4,
+          8,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "陽炎座",
+        "kr": "카게로우자",
+        "kanji": "陽炎座",
+        "kana": "카게로우자",
+        "romaji": "Kagerouza",
+        "meaning": "아지랑이처럼 아른거리는 불꽃",
+        "strokes": 35,
+        "charStrokes": [
+          17,
+          8,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "fire",
+        "name": "天照院",
+        "kr": "아마테라스인",
+        "kanji": "天照院",
+        "kana": "아마테라스인",
+        "romaji": "Amaterasuin",
+        "meaning": "태양신 아마테라스의 신전",
+        "strokes": 32,
+        "charStrokes": [
+          4,
+          13,
+          15
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Bloodflame",
+        "kr": "블러드플레임",
+        "kanji": "",
+        "kana": "블러드플레임",
+        "romaji": "Bloodflame",
+        "meaning": "핏빛으로 타오르는 불꽃",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Starlight",
+        "kr": "스타라이트",
+        "kanji": "",
+        "kana": "스타라이트",
+        "romaji": "Starlight",
+        "meaning": "밤하늘을 수놓는 별빛",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Sunfire",
+        "kr": "선파이어",
+        "kanji": "",
+        "kana": "선파이어",
+        "romaji": "Sunfire",
+        "meaning": "태양처럼 작열하는 화염",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Phoenixia",
+        "kr": "피닉시아",
+        "kanji": "",
+        "kana": "피닉시아",
+        "romaji": "Phoenixia",
+        "meaning": "영원히 부활하는 불사조",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Emberheart",
+        "kr": "엠버하트",
+        "kanji": "",
+        "kana": "엠버하트",
+        "romaji": "Emberheart",
+        "meaning": "꺼지지 않는 불씨의 심장",
+        "strokes": 32,
+        "charStrokes": [
+          32
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Solstice",
+        "kr": "솔스티스",
+        "kanji": "",
+        "kana": "솔스티스",
+        "romaji": "Solstice",
+        "meaning": "태양이 가장 높이 뜨는 날",
+        "strokes": 13,
+        "charStrokes": [
+          13
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Dawnbreaker",
+        "kr": "던브레이커",
+        "kanji": "",
+        "kana": "던브레이커",
+        "romaji": "Dawnbreaker",
+        "meaning": "여명을 여는 빛의 개척자",
+        "strokes": 34,
+        "charStrokes": [
+          34
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Ignatius",
+        "kr": "이그나티우스",
+        "kanji": "",
+        "kana": "이그나티우스",
+        "romaji": "Ignatius",
+        "meaning": "성스러운 불의 계승자",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Ashborne",
+        "kr": "애쉬본",
+        "kanji": "",
+        "kana": "애쉬본",
+        "romaji": "Ashborne",
+        "meaning": "잿더미 속에서 태어난 자",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Brightstar",
+        "kr": "브라이트스타",
+        "kanji": "",
+        "kana": "브라이트스타",
+        "romaji": "Brightstar",
+        "meaning": "가장 밝게 빛나는 샛별",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Cinderfell",
+        "kr": "신더펠",
+        "kanji": "",
+        "kana": "신더펠",
+        "romaji": "Cinderfell",
+        "meaning": "불꽃이 내리는 성채",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Crimsonveil",
+        "kr": "크림슨베일",
+        "kanji": "",
+        "kana": "크림슨베일",
+        "romaji": "Crimsonveil",
+        "meaning": "진홍빛 장막의 마도사",
+        "strokes": 23,
+        "charStrokes": [
+          23
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Flarewing",
+        "kr": "플레어윙",
+        "kanji": "",
+        "kana": "플레어윙",
+        "romaji": "Flarewing",
+        "meaning": "화염을 두른 날개",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Pyrecrest",
+        "kr": "파이어크레스트",
+        "kanji": "",
+        "kana": "파이어크레스트",
+        "romaji": "Pyrecrest",
+        "meaning": "성화의 문장을 지닌 가문",
+        "strokes": 23,
+        "charStrokes": [
+          23
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Luminares",
+        "kr": "루미나레스",
+        "kanji": "",
+        "kana": "루미나레스",
+        "romaji": "Luminares",
+        "meaning": "찬란한 광휘의 수호자",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Hellscream",
+        "kr": "헬스크림",
+        "kanji": "",
+        "kana": "헬스크림",
+        "romaji": "Hellscream",
+        "meaning": "전장을 뒤흔드는 악마의 포효",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Dragonspire",
+        "kr": "드래곤스파이어",
+        "kanji": "",
+        "kana": "드래곤스파이어",
+        "romaji": "Dragonspire",
+        "meaning": "드래곤이 깃든 첨탑",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Sparkweaver",
+        "kr": "스파크위버",
+        "kanji": "",
+        "kana": "스파크위버",
+        "romaji": "Sparkweaver",
+        "meaning": "불꽃과 마력을 엮는 자",
+        "strokes": 32,
+        "charStrokes": [
+          32
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Aurelius",
+        "kr": "아우렐리우스",
+        "kanji": "",
+        "kana": "아우렐리우스",
+        "romaji": "Aurelius",
+        "meaning": "황금빛 태양의 영광",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "fire",
+        "name": "Radiance",
+        "kr": "래디언스",
+        "kanji": "",
+        "kana": "래디언스",
+        "romaji": "Radiance",
+        "meaning": "눈부시게 퍼져나가는 빛",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      }
+    ],
+    "earth": [
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "earth",
+        "name": "최",
+        "kr": "최",
+        "kanji": "崔",
+        "kana": "최",
+        "romaji": "Choi",
+        "meaning": "높고 웅장한 산",
+        "strokes": 11,
+        "charStrokes": [
+          11
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "earth",
+        "name": "윤",
+        "kr": "윤",
+        "kanji": "尹",
+        "kana": "윤",
+        "romaji": "Yoon",
+        "meaning": "다스리고 이끄는 지도자",
+        "strokes": 4,
+        "charStrokes": [
+          4
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "earth",
+        "name": "황",
+        "kr": "황",
+        "kanji": "黃",
+        "kana": "황",
+        "romaji": "Hwang",
+        "meaning": "황금빛 대지",
+        "strokes": 12,
+        "charStrokes": [
+          12
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "earth",
+        "name": "안",
+        "kr": "안",
+        "kanji": "安",
+        "kana": "안",
+        "romaji": "Ahn",
+        "meaning": "평안하고 고요한 안식",
+        "strokes": 6,
+        "charStrokes": [
+          6
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "묵",
+        "kr": "묵",
+        "kanji": "墨",
+        "kana": "묵",
+        "romaji": "Muk",
+        "meaning": "깊은 먹빛과 고요함",
+        "strokes": 15,
+        "charStrokes": [
+          15
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "영",
+        "kr": "영",
+        "kanji": "影",
+        "kana": "영",
+        "romaji": "Young",
+        "meaning": "달빛 아래 깃든 그림자",
+        "strokes": 15,
+        "charStrokes": [
+          15
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "람",
+        "kr": "람",
+        "kanji": "嵐",
+        "kana": "람",
+        "romaji": "Ram",
+        "meaning": "산허리를 감도는 푸른 안개",
+        "strokes": 12,
+        "charStrokes": [
+          12
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "황보",
+        "kr": "황보",
+        "kanji": "皇甫",
+        "kana": "황보",
+        "romaji": "Hwangbo",
+        "meaning": "황실을 보좌하는 위엄 있는 가문",
+        "strokes": 16,
+        "charStrokes": [
+          9,
+          7
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "사공",
+        "kr": "사공",
+        "kanji": "司空",
+        "kana": "사공",
+        "romaji": "Sagong",
+        "meaning": "대지와 성채를 다스리는 가문",
+        "strokes": 13,
+        "charStrokes": [
+          5,
+          8
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "야율",
+        "kr": "야율",
+        "kanji": "耶律",
+        "kana": "야율",
+        "romaji": "Yayul",
+        "meaning": "초원을 호령하는 왕족의 성씨",
+        "strokes": 18,
+        "charStrokes": [
+          9,
+          9
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "산",
+        "kr": "산",
+        "kanji": "山",
+        "kana": "산",
+        "romaji": "San",
+        "meaning": "높고 웅장한 산봉우리",
+        "strokes": 3,
+        "charStrokes": [
+          3
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "우",
+        "kr": "우",
+        "kanji": "宇",
+        "kana": "우",
+        "romaji": "Woo",
+        "meaning": "드넓은 우주와 공간",
+        "strokes": 6,
+        "charStrokes": [
+          6
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "원",
+        "kr": "원",
+        "kanji": "園",
+        "kana": "원",
+        "romaji": "Won",
+        "meaning": "꽃과 생명이 깃든 정원",
+        "strokes": 13,
+        "charStrokes": [
+          13
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "earth",
+        "name": "진",
+        "kr": "진",
+        "kanji": "珍",
+        "kana": "진",
+        "romaji": "Jin",
+        "meaning": "진귀하고 빛나는 보물",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "御影",
+        "kr": "미카게",
+        "kanji": "御影",
+        "kana": "미카게",
+        "romaji": "Mikage",
+        "meaning": "신성한 그림자 / 영혼",
+        "strokes": 26,
+        "charStrokes": [
+          11,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "獅堂",
+        "kr": "시도우",
+        "kanji": "獅堂",
+        "kana": "시도우",
+        "romaji": "Shidou",
+        "meaning": "사자의 전당",
+        "strokes": 25,
+        "charStrokes": [
+          14,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "狐塚",
+        "kr": "키츠네즈카",
+        "kanji": "狐塚",
+        "kana": "키츠네즈카",
+        "romaji": "Kitsunezuka",
+        "meaning": "여우 무덤",
+        "strokes": 22,
+        "charStrokes": [
+          9,
+          13
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "狼谷",
+        "kr": "카미가야",
+        "kanji": "狼谷",
+        "kana": "카미가야",
+        "romaji": "Kamigaya",
+        "meaning": "늑대 계곡",
+        "strokes": 23,
+        "charStrokes": [
+          11,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "大地",
+        "kr": "다이치",
+        "kanji": "大地",
+        "kana": "다이치",
+        "romaji": "Daichi",
+        "meaning": "거대한 땅",
+        "strokes": 9,
+        "charStrokes": [
+          3,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "土御",
+        "kr": "츠치미",
+        "kanji": "土御",
+        "kana": "츠치미",
+        "romaji": "Tsuchimi",
+        "meaning": "대지의 수호자",
+        "strokes": 14,
+        "charStrokes": [
+          3,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "琥珀",
+        "kr": "코하쿠",
+        "kanji": "琥珀",
+        "kana": "코하쿠",
+        "romaji": "Kohaku",
+        "meaning": "황금빛 호박 보석",
+        "strokes": 23,
+        "charStrokes": [
+          13,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "花園",
+        "kr": "하나조노",
+        "kanji": "花園",
+        "kana": "하나조노",
+        "romaji": "Hanazono",
+        "meaning": "꽃이 핀 정원",
+        "strokes": 23,
+        "charStrokes": [
+          10,
+          13
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "山城",
+        "kr": "야마시로",
+        "kanji": "山城",
+        "kana": "야마시로",
+        "romaji": "Yamashiro",
+        "meaning": "산 위의 요새",
+        "strokes": 18,
+        "charStrokes": [
+          8,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "岩崎",
+        "kr": "이와사키",
+        "kanji": "岩崎",
+        "kana": "이와사키",
+        "romaji": "Iwasaki",
+        "meaning": "단단한 바위 곶",
+        "strokes": 19,
+        "charStrokes": [
+          8,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "高嶺",
+        "kr": "타카네",
+        "kanji": "高嶺",
+        "kana": "타카네",
+        "romaji": "Takane",
+        "meaning": "높은 산봉우리",
+        "strokes": 27,
+        "charStrokes": [
+          10,
+          17
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "earth",
+        "name": "宮本",
+        "kr": "미야모토",
+        "kanji": "宮本",
+        "kana": "미야모토",
+        "romaji": "Miyamoto",
+        "meaning": "신전의 근원",
+        "strokes": 15,
+        "charStrokes": [
+          10,
+          5
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "西園寺",
+        "kr": "사이온지",
+        "kanji": "西園寺",
+        "kana": "사이온지",
+        "romaji": "Saionji",
+        "meaning": "서원사 (전통적인 부잣집/명문가)",
+        "strokes": 25,
+        "charStrokes": [
+          6,
+          13,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "獅子王",
+        "kr": "시시오",
+        "kanji": "獅子王",
+        "kana": "시시오",
+        "romaji": "Shishiou",
+        "meaning": "사자왕 (카리스마/압도적인 힘)",
+        "strokes": 22,
+        "charStrokes": [
+          14,
+          3,
+          5
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "薬師寺",
+        "kr": "야쿠시지",
+        "kanji": "薬師寺",
+        "kana": "야쿠시지",
+        "romaji": "Yakushiji",
+        "meaning": "약사사 (치유, 신성한 느낌)",
+        "strokes": 37,
+        "charStrokes": [
+          21,
+          10,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "伊集院",
+        "kr": "이쥬인",
+        "kanji": "伊集院",
+        "kana": "이쥬인",
+        "romaji": "Ijuuin",
+        "meaning": "이주인 (엘리트, 부잣집 속성)",
+        "strokes": 33,
+        "charStrokes": [
+          6,
+          12,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "八百万",
+        "kr": "야오요로즈",
+        "kanji": "八百万",
+        "kana": "야오요로즈",
+        "romaji": "Yaoyorozu",
+        "meaning": "8백만 (일본의 수많은 신을 의미, 신성함)",
+        "strokes": 17,
+        "charStrokes": [
+          8,
+          6,
+          3
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "九条院",
+        "kr": "쿠죠인",
+        "kanji": "九条院",
+        "kana": "쿠죠인",
+        "romaji": "Kujouin",
+        "meaning": "아홉 줄기 빛의 전통 명문가",
+        "strokes": 35,
+        "charStrokes": [
+          9,
+          11,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "earth",
+        "name": "大隈重",
+        "kr": "오오쿠마",
+        "kanji": "大隈重",
+        "kana": "오오쿠마",
+        "romaji": "Ookuma",
+        "meaning": "거대한 대지의 기둥",
+        "strokes": 29,
+        "charStrokes": [
+          3,
+          17,
+          9
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Pendragon",
+        "kr": "펜드래곤",
+        "kanji": "",
+        "kana": "펜드래곤",
+        "romaji": "Pendragon",
+        "meaning": "대지를 수호하는 용의 왕가",
+        "strokes": 23,
+        "charStrokes": [
+          23
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Evergarden",
+        "kr": "에버가든",
+        "kanji": "",
+        "kana": "에버가든",
+        "romaji": "Evergarden",
+        "meaning": "영원히 아름다운 정원",
+        "strokes": 30,
+        "charStrokes": [
+          30
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Stoneheart",
+        "kr": "스톤하트",
+        "kanji": "",
+        "kana": "스톤하트",
+        "romaji": "Stoneheart",
+        "meaning": "흔들리지 않는 바위 같은 심장",
+        "strokes": 26,
+        "charStrokes": [
+          26
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Ironhill",
+        "kr": "아이언힐",
+        "kanji": "",
+        "kana": "아이언힐",
+        "romaji": "Ironhill",
+        "meaning": "굳건한 언덕의 요새",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Goldcrest",
+        "kr": "골드크레스트",
+        "kanji": "",
+        "kana": "골드크레스트",
+        "romaji": "Goldcrest",
+        "meaning": "풍요로운 황금 문장",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Highcastle",
+        "kr": "하이캐슬",
+        "kanji": "",
+        "kana": "하이캐슬",
+        "romaji": "Highcastle",
+        "meaning": "드높은 성채의 귀족",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Earthbound",
+        "kr": "어스바운드",
+        "kanji": "",
+        "kana": "어스바운드",
+        "romaji": "Earthbound",
+        "meaning": "대지의 축복을 받은 자",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Oakhaven",
+        "kr": "오크헤이븐",
+        "kanji": "",
+        "kana": "오크헤이븐",
+        "romaji": "Oakhaven",
+        "meaning": "따스하고 평화로운 안식처",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Ambervale",
+        "kr": "앰버베일",
+        "kanji": "",
+        "kana": "앰버베일",
+        "romaji": "Ambervale",
+        "meaning": "호박빛 보석이 흐르는 계곡",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Clayborne",
+        "kr": "클레이본",
+        "kanji": "",
+        "kana": "클레이본",
+        "romaji": "Clayborne",
+        "meaning": "대지에서 태어난 강인함",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Crownwell",
+        "kr": "크라운웰",
+        "kanji": "",
+        "kana": "크라운웰",
+        "romaji": "Crownwell",
+        "meaning": "왕관이 깃든 풍요의 샘",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Granite",
+        "kr": "그래니트",
+        "kanji": "",
+        "kana": "그래니트",
+        "romaji": "Granite",
+        "meaning": "만 년을 버티는 화강암",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Heartwood",
+        "kr": "하트우드",
+        "kanji": "",
+        "kana": "하트우드",
+        "romaji": "Heartwood",
+        "meaning": "세상의 중심을 지탱하는 뿌리",
+        "strokes": 23,
+        "charStrokes": [
+          23
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Rockwell",
+        "kr": "록웰",
+        "kanji": "",
+        "kana": "록웰",
+        "romaji": "Rockwell",
+        "meaning": "단단한 반석 위의 영지",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Terranova",
+        "kr": "테라노바",
+        "kanji": "",
+        "kana": "테라노바",
+        "romaji": "Terranova",
+        "meaning": "새로운 대지의 개척자",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Sanderson",
+        "kr": "샌더슨",
+        "kanji": "",
+        "kana": "샌더슨",
+        "romaji": "Sanderson",
+        "meaning": "광활한 사막과 땅의 후예",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Fairhaven",
+        "kr": "페어헤이븐",
+        "kanji": "",
+        "kana": "페어헤이븐",
+        "romaji": "Fairhaven",
+        "meaning": "누구에게나 평온한 항구",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Jadevalley",
+        "kr": "제이드밸리",
+        "kanji": "",
+        "kana": "제이드밸리",
+        "romaji": "Jadevalley",
+        "meaning": "비취가 빛나는 신비로운 계곡",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Hillcrest",
+        "kr": "힐크레스트",
+        "kanji": "",
+        "kana": "힐크레스트",
+        "romaji": "Hillcrest",
+        "meaning": "푸른 언덕 마루의 가문",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "earth",
+        "name": "Steadfast",
+        "kr": "스테드패스트",
+        "kanji": "",
+        "kana": "스테드패스트",
+        "romaji": "Steadfast",
+        "meaning": "결코 변치 않는 신의와 굳건함",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      }
+    ],
+    "metal": [
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "김",
+        "kr": "김",
+        "kanji": "金",
+        "kana": "김",
+        "romaji": "Kim",
+        "meaning": "쇠, 황금",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "木"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "서",
+        "kr": "서",
+        "kanji": "徐",
+        "kana": "서",
+        "romaji": "Seo",
+        "meaning": "차분하고 여유로운 걸음",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "신",
+        "kr": "신",
+        "kanji": "申",
+        "kana": "신",
+        "romaji": "Shin",
+        "meaning": "거듭 밝아지는 새벽",
+        "strokes": 5,
+        "charStrokes": [
+          5
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "송",
+        "kr": "송",
+        "kanji": "宋",
+        "kana": "송",
+        "romaji": "Song",
+        "meaning": "단단하게 자리 잡은 터전",
+        "strokes": 7,
+        "charStrokes": [
+          7
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "유",
+        "kr": "유",
+        "kanji": "兪",
+        "kana": "유",
+        "romaji": "Yoo",
+        "meaning": "흐르는 듯 부드러운 지혜",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "metal",
+        "name": "백",
+        "kr": "백",
+        "kanji": "白",
+        "kana": "백",
+        "romaji": "Baek",
+        "meaning": "순수하고 고결한 흰빛",
+        "strokes": 5,
+        "charStrokes": [
+          5
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "천",
+        "kr": "천",
+        "kanji": "天",
+        "kana": "천",
+        "romaji": "Cheon",
+        "meaning": "만물을 굽어보는 하늘",
+        "strokes": 4,
+        "charStrokes": [
+          4
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "은",
+        "kr": "은",
+        "kanji": "銀",
+        "kana": "은",
+        "romaji": "Eun",
+        "meaning": "고결하고 영롱한 은빛",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "금",
+        "kr": "금",
+        "kanji": "琴",
+        "kana": "금",
+        "romaji": "Geum",
+        "meaning": "우아하게 울리는 거문고",
+        "strokes": 13,
+        "charStrokes": [
+          13
+        ],
+        "pronunciationElement": "木"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "서",
+        "kr": "서",
+        "kanji": "瑞",
+        "kana": "서",
+        "romaji": "Seo",
+        "meaning": "상서롭고 아름다운 옥",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "시",
+        "kr": "시",
+        "kanji": "時",
+        "kana": "시",
+        "romaji": "Si",
+        "meaning": "시간을 다스리는 흐름",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "유",
+        "kr": "유",
+        "kanji": "琉",
+        "kana": "유",
+        "romaji": "Yoo",
+        "meaning": "투명하게 빛나는 보석",
+        "strokes": 12,
+        "charStrokes": [
+          12
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "독고",
+        "kr": "독고",
+        "kanji": "獨孤",
+        "kana": "독고",
+        "romaji": "Dokgo",
+        "meaning": "고독하고 압도적인 검객 가문",
+        "strokes": 25,
+        "charStrokes": [
+          17,
+          8
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "선우",
+        "kr": "선우",
+        "kanji": "鮮于",
+        "kana": "선우",
+        "romaji": "Sunwoo",
+        "meaning": "맑고 광활한 기상의 가문",
+        "strokes": 20,
+        "charStrokes": [
+          17,
+          3
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "metal",
+        "name": "서문",
+        "kr": "서문",
+        "kanji": "西門",
+        "kana": "서문",
+        "romaji": "Seomun",
+        "meaning": "서쪽 성문을 지키는 명문가",
+        "strokes": 22,
+        "charStrokes": [
+          6,
+          16
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "白羽",
+        "kr": "시라하네",
+        "kanji": "白羽",
+        "kana": "시라하네",
+        "romaji": "Shirahane",
+        "meaning": "하얀 깃털",
+        "strokes": 11,
+        "charStrokes": [
+          5,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "剣崎",
+        "kr": "켄자키",
+        "kanji": "剣崎",
+        "kana": "켄자키",
+        "romaji": "Kenzaki",
+        "meaning": "검의 곶(지형)",
+        "strokes": 26,
+        "charStrokes": [
+          15,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "琴音",
+        "kr": "코토네",
+        "kanji": "琴音",
+        "kana": "코토네",
+        "romaji": "Kotone",
+        "meaning": "거문고 소리",
+        "strokes": 22,
+        "charStrokes": [
+          13,
+          9
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "鈴谷",
+        "kr": "스즈야",
+        "kanji": "鈴谷",
+        "kana": "스즈야",
+        "romaji": "Suzuya",
+        "meaning": "방울 소리가 나는 계곡",
+        "strokes": 25,
+        "charStrokes": [
+          13,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "白銀",
+        "kr": "시로가네",
+        "kanji": "白銀",
+        "kana": "시로가네",
+        "romaji": "Shirogane",
+        "meaning": "고결한 순은",
+        "strokes": 19,
+        "charStrokes": [
+          5,
+          14
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "黄金",
+        "kr": "코가네",
+        "kanji": "黄金",
+        "kana": "코가네",
+        "romaji": "Kogane",
+        "meaning": "찬란한 황금",
+        "strokes": 20,
+        "charStrokes": [
+          12,
+          8
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "鉄砲",
+        "kr": "텟포우",
+        "kanji": "鉄砲",
+        "kana": "텟포우",
+        "romaji": "Teppou",
+        "meaning": "강철의 기개",
+        "strokes": 23,
+        "charStrokes": [
+          13,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "鏡花",
+        "kr": "쿄우카",
+        "kanji": "鏡花",
+        "kana": "쿄우카",
+        "romaji": "Kyouka",
+        "meaning": "거울 속에 비친 꽃",
+        "strokes": 29,
+        "charStrokes": [
+          19,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "銀月",
+        "kr": "긴게츠",
+        "kanji": "銀月",
+        "kana": "긴게츠",
+        "romaji": "Gingetsu",
+        "meaning": "은빛으로 빛나는 달",
+        "strokes": 18,
+        "charStrokes": [
+          14,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "綾瀬",
+        "kr": "아야세",
+        "kanji": "綾瀬",
+        "kana": "아야세",
+        "romaji": "Ayase",
+        "meaning": "비단결 같은 여울",
+        "strokes": 34,
+        "charStrokes": [
+          14,
+          20
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "真壁",
+        "kr": "마카베",
+        "kanji": "真壁",
+        "kana": "마카베",
+        "romaji": "Makabe",
+        "meaning": "견고하고 곧은 벽",
+        "strokes": 26,
+        "charStrokes": [
+          10,
+          16
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "metal",
+        "name": "響野",
+        "kr": "히비키노",
+        "kanji": "響野",
+        "kana": "히비키노",
+        "romaji": "Hibikino",
+        "meaning": "울림이 퍼지는 들판",
+        "strokes": 33,
+        "charStrokes": [
+          22,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "神宮寺",
+        "kr": "진구지",
+        "kanji": "神宮寺",
+        "kana": "진구지",
+        "romaji": "Jinguuji",
+        "meaning": "신궁사 (신비롭고 기품있는 속성)",
+        "strokes": 26,
+        "charStrokes": [
+          10,
+          10,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "綾小路",
+        "kr": "아야노코지",
+        "kanji": "綾小路",
+        "kana": "아야노코지",
+        "romaji": "Ayanokouji",
+        "meaning": "비단 좁은 길 (최상위 귀족 속성)",
+        "strokes": 30,
+        "charStrokes": [
+          14,
+          3,
+          13
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "天王寺",
+        "kr": "텐노지",
+        "kanji": "天王寺",
+        "kana": "텐노지",
+        "romaji": "Tennouji",
+        "meaning": "천왕사 (당당하고 강한 느낌)",
+        "strokes": 15,
+        "charStrokes": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "四ノ宮",
+        "kr": "시노미야",
+        "kanji": "四ノ宮",
+        "kana": "시노미야",
+        "romaji": "Shinomiya",
+        "meaning": "4의 궁전 (왕족, 엘리트 느낌)",
+        "strokes": 15,
+        "charStrokes": [
+          4,
+          1,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "白銀堂",
+        "kr": "시로가네도우",
+        "kanji": "白銀堂",
+        "kana": "시로가네도우",
+        "romaji": "Shiroganedou",
+        "meaning": "순은으로 세워진 고귀한 전당",
+        "strokes": 30,
+        "charStrokes": [
+          5,
+          14,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "京極院",
+        "kr": "쿄우고쿠인",
+        "kanji": "京極院",
+        "kana": "쿄우고쿠인",
+        "romaji": "Kyougokuin",
+        "meaning": "제도의 끝에 자리한 최고 가문",
+        "strokes": 36,
+        "charStrokes": [
+          8,
+          13,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "metal",
+        "name": "剣持宮",
+        "kr": "켄모치미야",
+        "kanji": "剣持宮",
+        "kana": "켄모치미야",
+        "romaji": "Kenmochimiya",
+        "meaning": "성스러운 검을 지키는 궁전",
+        "strokes": 35,
+        "charStrokes": [
+          15,
+          10,
+          10
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Silverstein",
+        "kr": "실버스타인",
+        "kanji": "",
+        "kana": "실버스타인",
+        "romaji": "Silverstein",
+        "meaning": "순은으로 세공된 보석",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Valkyrie",
+        "kr": "발키리",
+        "kanji": "",
+        "kana": "발키리",
+        "romaji": "Valkyrie",
+        "meaning": "전장을 수호하는 영광의 날개",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Sterling",
+        "kr": "스털링",
+        "kanji": "",
+        "kana": "스털링",
+        "romaji": "Sterling",
+        "meaning": "최고 순도의 고결한 은",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Ironside",
+        "kr": "아이언사이드",
+        "kanji": "",
+        "kana": "아이언사이드",
+        "romaji": "Ironside",
+        "meaning": "강철처럼 견고한 기사",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Chromeheart",
+        "kr": "크롬하트",
+        "kanji": "",
+        "kana": "크롬하트",
+        "romaji": "Chromeheart",
+        "meaning": "빛나는 강철의 심장",
+        "strokes": 31,
+        "charStrokes": [
+          31
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Bladewalker",
+        "kr": "블레이드워커",
+        "kanji": "",
+        "kana": "블레이드워커",
+        "romaji": "Bladewalker",
+        "meaning": "검의 길을 걷는 결투자",
+        "strokes": 32,
+        "charStrokes": [
+          32
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Silvermoon",
+        "kr": "실버문",
+        "kanji": "",
+        "kana": "실버문",
+        "romaji": "Silvermoon",
+        "meaning": "은빛 달 아래 빛나는 성채",
+        "strokes": 22,
+        "charStrokes": [
+          22
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Steelwind",
+        "kr": "스틸윈드",
+        "kanji": "",
+        "kana": "스틸윈드",
+        "romaji": "Steelwind",
+        "meaning": "칼날처럼 예리한 바람",
+        "strokes": 23,
+        "charStrokes": [
+          23
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Aurelian",
+        "kr": "아우렐리안",
+        "kanji": "",
+        "kana": "아우렐리안",
+        "romaji": "Aurelian",
+        "meaning": "황금빛 갑옷의 수호자",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Clockwork",
+        "kr": "클락워크",
+        "kanji": "",
+        "kana": "클락워크",
+        "romaji": "Clockwork",
+        "meaning": "정교한 태엽 장치의 연금술사",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Vanguard",
+        "kr": "뱅가드",
+        "kanji": "",
+        "kana": "뱅가드",
+        "romaji": "Vanguard",
+        "meaning": "선봉에 서는 철벽의 기사단",
+        "strokes": 19,
+        "charStrokes": [
+          19
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Platinum",
+        "kr": "플래티넘",
+        "kanji": "",
+        "kana": "플래티넘",
+        "romaji": "Platinum",
+        "meaning": "변치 않는 백금의 품격",
+        "strokes": 18,
+        "charStrokes": [
+          18
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Argent",
+        "kr": "아르젠트",
+        "kanji": "",
+        "kana": "아르젠트",
+        "romaji": "Argent",
+        "meaning": "고귀한 은빛 문장",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Sovereign",
+        "kr": "소버린",
+        "kanji": "",
+        "kana": "소버린",
+        "romaji": "Sovereign",
+        "meaning": "절대적인 군주의 위엄",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Gilded",
+        "kr": "길디드",
+        "kanji": "",
+        "kana": "길디드",
+        "romaji": "Gilded",
+        "meaning": "찬란한 황금빛 세공",
+        "strokes": 13,
+        "charStrokes": [
+          13
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Aegisborn",
+        "kr": "이지스본",
+        "kanji": "",
+        "kana": "이지스본",
+        "romaji": "Aegisborn",
+        "meaning": "신성한 방패의 후예",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Bellatrix",
+        "kr": "벨라트릭스",
+        "kanji": "",
+        "kana": "벨라트릭스",
+        "romaji": "Bellatrix",
+        "meaning": "별처럼 빛나는 여전사 가문",
+        "strokes": 21,
+        "charStrokes": [
+          21
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Sharpthorne",
+        "kr": "샤프손",
+        "kanji": "",
+        "kana": "샤프손",
+        "romaji": "Sharpthorne",
+        "meaning": "예리한 검날 같은 가시",
+        "strokes": 28,
+        "charStrokes": [
+          28
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Justiciar",
+        "kr": "저스티시아",
+        "kanji": "",
+        "kana": "저스티시아",
+        "romaji": "Justiciar",
+        "meaning": "공정한 심판의 집행자",
+        "strokes": 15,
+        "charStrokes": [
+          15
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "metal",
+        "name": "Cyberia",
+        "kr": "사이버리아",
+        "kanji": "",
+        "kana": "사이버리아",
+        "romaji": "Cyberia",
+        "meaning": "미래 도시의 기계 지배자",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ]
+      }
+    ],
+    "water": [
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "한",
+        "kr": "한",
+        "kanji": "韓",
+        "kana": "한",
+        "romaji": "Han",
+        "meaning": "크고 맑은 중심",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "홍",
+        "kr": "홍",
+        "kanji": "洪",
+        "kana": "홍",
+        "romaji": "Hong",
+        "meaning": "넓고 거대한 물결",
+        "strokes": 10,
+        "charStrokes": [
+          10
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "문",
+        "kr": "문",
+        "kanji": "文",
+        "kana": "문",
+        "romaji": "Moon",
+        "meaning": "빛나는 학문과 예술",
+        "strokes": 4,
+        "charStrokes": [
+          4
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "배",
+        "kr": "배",
+        "kanji": "裵",
+        "kana": "배",
+        "romaji": "Bae",
+        "meaning": "품격 있게 거니는 모습",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "심",
+        "kr": "심",
+        "kanji": "沈",
+        "kana": "심",
+        "romaji": "Sim",
+        "meaning": "깊고 고요한 물",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "common",
+        "element": "water",
+        "name": "하",
+        "kr": "하",
+        "kanji": "河",
+        "kana": "하",
+        "romaji": "Ha",
+        "meaning": "도도히 흐르는 강",
+        "strokes": 9,
+        "charStrokes": [
+          9
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "담",
+        "kr": "담",
+        "kanji": "淡",
+        "kana": "담",
+        "romaji": "Dam",
+        "meaning": "맑고 담백한 물결",
+        "strokes": 12,
+        "charStrokes": [
+          12
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "설",
+        "kr": "설",
+        "kanji": "雪",
+        "kana": "설",
+        "romaji": "Seol",
+        "meaning": "순백의 눈송이",
+        "strokes": 11,
+        "charStrokes": [
+          11
+        ],
+        "pronunciationElement": "金"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "빙",
+        "kr": "빙",
+        "kanji": "氷",
+        "kana": "빙",
+        "romaji": "Bing",
+        "meaning": "차가운 얼음 결정",
+        "strokes": 5,
+        "charStrokes": [
+          5
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "류",
+        "kr": "류",
+        "kanji": "流",
+        "kana": "류",
+        "romaji": "Ryu",
+        "meaning": "막힘없이 흐르는 물줄기",
+        "strokes": 11,
+        "charStrokes": [
+          11
+        ],
+        "pronunciationElement": "火"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "현",
+        "kr": "현",
+        "kanji": "玄",
+        "kana": "현",
+        "romaji": "Hyun",
+        "meaning": "깊고 아득한 신비의 어둠",
+        "strokes": 5,
+        "charStrokes": [
+          5
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "월",
+        "kr": "월",
+        "kanji": "月",
+        "kana": "월",
+        "romaji": "Wol",
+        "meaning": "밤하늘을 비추는 달",
+        "strokes": 4,
+        "charStrokes": [
+          4
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "야",
+        "kr": "야",
+        "kanji": "夜",
+        "kana": "야",
+        "romaji": "Ya",
+        "meaning": "신비로운 밤의 장막",
+        "strokes": 8,
+        "charStrokes": [
+          8
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "운",
+        "kr": "운",
+        "kanji": "雲",
+        "kana": "운",
+        "romaji": "Woon",
+        "meaning": "자유롭게 흐르는 구름",
+        "strokes": 12,
+        "charStrokes": [
+          12
+        ],
+        "pronunciationElement": "土"
+      },
+      {
+        "style": "korean",
+        "category": "fantasy",
+        "element": "water",
+        "name": "모용",
+        "kr": "모용",
+        "kanji": "慕容",
+        "kana": "모용",
+        "romaji": "Moyong",
+        "meaning": "별과 용을 흠모하는 귀족 가문",
+        "strokes": 25,
+        "charStrokes": [
+          15,
+          10
+        ],
+        "pronunciationElement": "水"
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "黒影",
+        "kr": "쿠로카게",
+        "kanji": "黒影",
+        "kana": "쿠로카게",
+        "romaji": "Kurokage",
+        "meaning": "검은 그림자",
+        "strokes": 27,
+        "charStrokes": [
+          12,
+          15
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "月代",
+        "kr": "츠키시로",
+        "kanji": "月代",
+        "kana": "츠키시로",
+        "romaji": "Tsukishiro",
+        "meaning": "달빛 / 달의 시대",
+        "strokes": 9,
+        "charStrokes": [
+          4,
+          5
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "天海",
+        "kr": "아마미",
+        "kanji": "天海",
+        "kana": "아마미",
+        "romaji": "Amami",
+        "meaning": "하늘과 바다",
+        "strokes": 15,
+        "charStrokes": [
+          4,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "水城",
+        "kr": "미즈키",
+        "kanji": "水城",
+        "kana": "미즈키",
+        "romaji": "Mizuki",
+        "meaning": "물의 성",
+        "strokes": 22,
+        "charStrokes": [
+          12,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "蒼井",
+        "kr": "아오이",
+        "kanji": "蒼井",
+        "kana": "아오이",
+        "romaji": "Aoi",
+        "meaning": "푸른 우물",
+        "strokes": 20,
+        "charStrokes": [
+          16,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "幻夜",
+        "kr": "겐야",
+        "kanji": "幻夜",
+        "kana": "겐야",
+        "romaji": "Genya",
+        "meaning": "환상의 밤",
+        "strokes": 12,
+        "charStrokes": [
+          4,
+          8
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "霧雨",
+        "kr": "키리사메",
+        "kanji": "霧雨",
+        "kana": "키리사메",
+        "romaji": "Kirisame",
+        "meaning": "안개비",
+        "strokes": 33,
+        "charStrokes": [
+          19,
+          14
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "氷室",
+        "kr": "히무로",
+        "kanji": "氷室",
+        "kana": "히무로",
+        "romaji": "Himuro",
+        "meaning": "얼음 방",
+        "strokes": 14,
+        "charStrokes": [
+          5,
+          9
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "冬木",
+        "kr": "후유키",
+        "kanji": "冬木",
+        "kana": "후유키",
+        "romaji": "Fuyuki",
+        "meaning": "겨울 나무",
+        "strokes": 17,
+        "charStrokes": [
+          5,
+          12
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "白雪",
+        "kr": "시라유키",
+        "kanji": "白雪",
+        "kana": "시라유키",
+        "romaji": "Shirayuki",
+        "meaning": "순백의 눈",
+        "strokes": 16,
+        "charStrokes": [
+          5,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "深海",
+        "kr": "후카미",
+        "kanji": "深海",
+        "kana": "후카미",
+        "romaji": "Fukami",
+        "meaning": "깊고 푸른 심해",
+        "strokes": 23,
+        "charStrokes": [
+          12,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "twoChar",
+        "element": "water",
+        "name": "雨宮",
+        "kr": "아마미야",
+        "kanji": "雨宮",
+        "kana": "아마미야",
+        "romaji": "Amamiya",
+        "meaning": "비가 내리는 신전",
+        "strokes": 24,
+        "charStrokes": [
+          14,
+          10
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "有栖川",
+        "kr": "아리스가와",
+        "kanji": "有栖川",
+        "kana": "아리스가와",
+        "romaji": "Arisugawa",
+        "meaning": "앨리스 강 (명문가/아가씨 속성)",
+        "strokes": 19,
+        "charStrokes": [
+          6,
+          10,
+          3
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "雪ノ下",
+        "kr": "유키노시타",
+        "kanji": "雪ノ下",
+        "kana": "유키노시타",
+        "romaji": "Yukinoshita",
+        "meaning": "눈 아래 (지적이고 차가운 느낌)",
+        "strokes": 15,
+        "charStrokes": [
+          11,
+          1,
+          3
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "飛鳥井",
+        "kr": "아스카이",
+        "kanji": "飛鳥井",
+        "kana": "아스카이",
+        "romaji": "Asukai",
+        "meaning": "나는 새의 우물 (고전적인 명문가 느낌)",
+        "strokes": 24,
+        "charStrokes": [
+          9,
+          11,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "月見里",
+        "kr": "야마나시",
+        "kanji": "月見里",
+        "kana": "야마나시",
+        "romaji": "Yamanashi",
+        "meaning": "산이 없어 달이 잘 보이는 마을",
+        "strokes": 18,
+        "charStrokes": [
+          4,
+          7,
+          7
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "波多野",
+        "kr": "하타노",
+        "kanji": "波多野",
+        "kana": "하타노",
+        "romaji": "Hatano",
+        "meaning": "잔잔한 물결이 치는 들판",
+        "strokes": 26,
+        "charStrokes": [
+          9,
+          6,
+          11
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "水無月",
+        "kr": "미나즈키",
+        "kanji": "水無月",
+        "kana": "미나즈키",
+        "romaji": "Minazuki",
+        "meaning": "신비로운 물의 달",
+        "strokes": 28,
+        "charStrokes": [
+          12,
+          12,
+          4
+        ]
+      },
+      {
+        "style": "japanese",
+        "category": "long",
+        "element": "water",
+        "name": "龍宮寺",
+        "kr": "류우구우지",
+        "kanji": "龍宮寺",
+        "kana": "류우구우지",
+        "romaji": "Ryuuguuji",
+        "meaning": "바다 밑 용궁의 신성한 사찰",
+        "strokes": 32,
+        "charStrokes": [
+          16,
+          10,
+          6
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Ravencroft",
+        "kr": "레이븐크로프트",
+        "kanji": "",
+        "kana": "레이븐크로프트",
+        "romaji": "Ravencroft",
+        "meaning": "검은 까마귀와 안개의 성",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Abyssgard",
+        "kr": "어비스가드",
+        "kanji": "",
+        "kana": "어비스가드",
+        "romaji": "Abyssgard",
+        "meaning": "심연의 바다를 지키는 수호자",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Winterbourne",
+        "kr": "윈터본",
+        "kanji": "",
+        "kana": "윈터본",
+        "romaji": "Winterbourne",
+        "meaning": "겨울 시냇물에서 태어난 자",
+        "strokes": 31,
+        "charStrokes": [
+          31
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Nightshade",
+        "kr": "나이트셰이드",
+        "kanji": "",
+        "kana": "나이트셰이드",
+        "romaji": "Nightshade",
+        "meaning": "깊은 밤의 신비로운 그림자",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Moonwater",
+        "kr": "문워터",
+        "kanji": "",
+        "kana": "문워터",
+        "romaji": "Moonwater",
+        "meaning": "달빛이 녹아든 맑은 샘",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Frostfall",
+        "kr": "프로스트폴",
+        "kanji": "",
+        "kana": "프로스트폴",
+        "romaji": "Frostfall",
+        "meaning": "서리가 내리는 고요한 영지",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Seabreeze",
+        "kr": "시브리즈",
+        "kanji": "",
+        "kana": "시브리즈",
+        "romaji": "Seabreeze",
+        "meaning": "푸른 바다를 스치는 산들바람",
+        "strokes": 28,
+        "charStrokes": [
+          28
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Blackwater",
+        "kr": "블랙워터",
+        "kanji": "",
+        "kana": "블랙워터",
+        "romaji": "Blackwater",
+        "meaning": "깊이를 알 수 없는 심해의 강",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Mistwalker",
+        "kr": "미스트워커",
+        "kanji": "",
+        "kana": "미스트워커",
+        "romaji": "Mistwalker",
+        "meaning": "안개 속을 자유로이 거니는 자",
+        "strokes": 27,
+        "charStrokes": [
+          27
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Snowdrop",
+        "kr": "스노우드롭",
+        "kanji": "",
+        "kana": "스노우드롭",
+        "romaji": "Snowdrop",
+        "meaning": "눈 속에서 피어나는 설강화",
+        "strokes": 17,
+        "charStrokes": [
+          17
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Deepwell",
+        "kr": "딥웰",
+        "kanji": "",
+        "kana": "딥웰",
+        "romaji": "Deepwell",
+        "meaning": "지혜가 담긴 깊은 우물",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Tidecaller",
+        "kr": "타이드콜러",
+        "kanji": "",
+        "kana": "타이드콜러",
+        "romaji": "Tidecaller",
+        "meaning": "파도와 해류를 부르는 자",
+        "strokes": 24,
+        "charStrokes": [
+          24
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Glacier",
+        "kr": "글레이셔",
+        "kanji": "",
+        "kana": "글레이셔",
+        "romaji": "Glacier",
+        "meaning": "만 년의 침묵을 품은 빙하",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Rainheart",
+        "kr": "레인하트",
+        "kanji": "",
+        "kana": "레인하트",
+        "romaji": "Rainheart",
+        "meaning": "촉촉한 빗소리를 닮은 마음",
+        "strokes": 25,
+        "charStrokes": [
+          25
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Shadowmere",
+        "kr": "섀도우미어",
+        "kanji": "",
+        "kana": "섀도우미어",
+        "romaji": "Shadowmere",
+        "meaning": "어두운 호수에 비친 그림자",
+        "strokes": 29,
+        "charStrokes": [
+          29
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Oceanus",
+        "kr": "오케아누스",
+        "kanji": "",
+        "kana": "오케아누스",
+        "romaji": "Oceanus",
+        "meaning": "태초의 거대한 대양",
+        "strokes": 14,
+        "charStrokes": [
+          14
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Stormborn",
+        "kr": "스톰본",
+        "kanji": "",
+        "kana": "스톰본",
+        "romaji": "Stormborn",
+        "meaning": "거센 폭풍우 속에서 태어난 자",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Mooncrest",
+        "kr": "문크레스트",
+        "kanji": "",
+        "kana": "문크레스트",
+        "romaji": "Mooncrest",
+        "meaning": "초승달 문장의 밤의 귀족",
+        "strokes": 20,
+        "charStrokes": [
+          20
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Icewind",
+        "kr": "아이스윈드",
+        "kanji": "",
+        "kana": "아이스윈드",
+        "romaji": "Icewind",
+        "meaning": "차가운 설원을 가르는 바람",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      },
+      {
+        "style": "western",
+        "category": "western",
+        "element": "water",
+        "name": "Sirenia",
+        "kr": "시레니아",
+        "kanji": "",
+        "kana": "시레니아",
+        "romaji": "Sirenia",
+        "meaning": "바다의 노래를 부르는 세이렌",
+        "strokes": 16,
+        "charStrokes": [
+          16
+        ]
+      }
+    ]
+  }
 }
