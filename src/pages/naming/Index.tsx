@@ -7,10 +7,12 @@ import {
   getAllVtuberSurnames,
   getSurnameKey,
   mbtiWeights,
-  type ElementKey,
-  type NamingGender,
-  type NamingStyle,
-  type VtuberNamingResult,
+} from '@/utils/naming';
+import type {
+  ElementKey,
+  NamingGender,
+  NamingStyle,
+  VtuberNamingResult,
 } from '@/utils/naming';
 
 const STYLE_LABELS: Record<NamingStyle, string> = {

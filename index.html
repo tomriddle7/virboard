@@ -34,9 +34,22 @@
   <meta name="twitter:image" content="https://virboard.me/OpenGraph.png">
   <meta name="twitter:description" content="V-Tuber Birthday, Spot Board." />
   <script>
-    if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      document.documentElement.classList.add("dark");
-    } else document.documentElement.classList.remove("dark");
+    (function () {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      let isDark = prefersDark;
+      try {
+        const raw = localStorage.getItem("theme");
+        if (raw !== null) {
+          let parsed = raw;
+          try {
+            parsed = JSON.parse(raw);
+          } catch (_) {}
+          if (parsed === "dark") isDark = true;
+          else if (parsed === "light") isDark = false;
+        }
+      } catch (_) {}
+      document.documentElement.classList.toggle("dark", isDark);
+    })();
   </script>
   <title>Virboard</title>
 </head>

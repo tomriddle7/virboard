@@ -1,20 +1,21 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { useAtom } from 'jotai';
 import { submitModalOpenAtom, eventsAtom, vtubersAtom, isDataLoadingAtom } from '@/store/atoms';
 import type { RawEvent, RawVTuber, VtuberEvent, VtuberProfile } from '@/types/Event';
 
-import Home from '@/pages/Home';
-import EventMap from '@/pages/EventMap';
-import Streamers from '@/pages/Streamers';
-import Labs from '@/pages/Labs';
 import LabGuard from '@/components/LabGuard';
-import Naming from '@/pages/naming/Index';
-import Appraisal from './pages/naming/Appraisal';
 import CalendarHeader from '@/components/Header';
 import Footer from '@/components/Footer';
 import SubmitPopup from '@/components/SubmitPopup';
+
+const Home = lazy(() => import('@/pages/Home'));
+const EventMap = lazy(() => import('@/pages/EventMap'));
+const Streamers = lazy(() => import('@/pages/Streamers'));
+const Labs = lazy(() => import('@/pages/Labs'));
+const Naming = lazy(() => import('@/pages/naming/Index'));
+const Appraisal = lazy(() => import('@/pages/naming/Appraisal'));
 
 function App() {
   // Jotai 상태 가져오기
@@ -129,24 +130,26 @@ function App() {
   return (
     <BrowserRouter>
       <CalendarHeader />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/map" element={<EventMap />} />
-        <Route path="/streamer" element={<Streamers />} />
-        <Route path="/appraisal" element={<Appraisal />} />
-        <Route path="/naming">
-          <Route
-            path=""
-            element={
-              <LabGuard>
-                <Naming />
-              </LabGuard>
-            }
-          />
-          <Route path="appraisal" element={<Appraisal />} />
-        </Route>
-        <Route path="/labs" element={<Labs />} />
-      </Routes>
+      <Suspense fallback={null}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/map" element={<EventMap />} />
+          <Route path="/streamer" element={<Streamers />} />
+          <Route path="/appraisal" element={<Appraisal />} />
+          <Route path="/naming">
+            <Route
+              path=""
+              element={
+                <LabGuard>
+                  <Naming />
+                </LabGuard>
+              }
+            />
+            <Route path="appraisal" element={<Appraisal />} />
+          </Route>
+          <Route path="/labs" element={<Labs />} />
+        </Routes>
+      </Suspense>
       <Footer />
       <Toaster />
       {submitOpen && <SubmitPopup closeModal={closeSubmitModal} />}

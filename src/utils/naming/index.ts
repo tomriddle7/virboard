@@ -1,6 +1,7 @@
 import { DateTime } from 'luxon';
 import { createLuxonAdapter } from '@gracefullight/saju/adapters/luxon';
-import { getSaju, type SajuResult } from '@gracefullight/saju';
+import { getSaju } from '@gracefullight/saju';
+import type { SajuResult } from '@gracefullight/saju';
 import vtuberFirstNameData from './assets/vtuber_first_name.json';
 import vtuberLastNameData from './assets/vtuber_last_name.json';
 import badNameData from './assets/name_bad_list.json';
