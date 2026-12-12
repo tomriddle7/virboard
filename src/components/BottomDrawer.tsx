@@ -1,5 +1,6 @@
 import { Drawer } from 'vaul';
 import { useTranslation } from 'react-i18next';
+import EventBadges from '@/components/EventBadges';
 import type { VtuberEvent } from '@/types/Event';
 
 export interface DrawerDataType {
@@ -87,30 +88,13 @@ function BottomDrawer({ drawerData, onClose, onEventClick }: BottomDrawerProps) 
                       )}
 
                       {/* ✨ 모금중 배지를 좌측 상단(top-2 left-2)에 띄웁니다 */}
-                      <div className="absolute top-2 left-2 z-10 flex gap-1.5">
-                        {event.type && (
-                          <span
-                            className={`inline-block px-2 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full ${event.color}`}
-                          >
-                            {t(`event_type.${event.type}`, { defaultValue: event.type })}
-                          </span>
-                        )}
-                        {event.status && (
-                          <span
-                            className={`inline-block px-2 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full
-                              ${event.status === 'funding' ? 'bg-orange-500' : ''}
-                              ${event.status === 'funded' ? 'bg-gray-500' : ''}
-                              ${event.status === 'ongoing' ? 'bg-[#43c5f5]' : ''}
-                              ${event.status === 'ended' ? 'bg-gray-700' : ''}
-                            `}
-                          >
-                            {event.status === 'funding' && t('event.funding')}
-                            {event.status === 'funded' && t('event.funded')}
-                            {event.status === 'ongoing' && t('event.ongoing')}
-                            {event.status === 'ended' && t('event.ended')}
-                          </span>
-                        )}
-                      </div>
+                      <EventBadges
+                        type={event.type}
+                        color={event.color}
+                        status={event.status}
+                        size="sm"
+                        className="absolute top-2 left-2 z-10"
+                      />
                     </div>
 
                     {/* 2. 텍스트 컨텐츠 영역 */}

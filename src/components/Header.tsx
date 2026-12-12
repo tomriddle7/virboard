@@ -2,8 +2,8 @@ import { useState, useRef, useEffect } from 'react'; // ✨ useRef, useEffect �
 import { useTranslation } from 'react-i18next'
 import { Menu } from 'lucide-react';
 import Sidebar from '@/components/Sidebar';
-import { useAtom } from 'jotai';
-import { selectedAgencyAtom, submitModalOpenAtom, agencyMap } from '@/store/atoms';
+import { useAtom, useSetAtom } from 'jotai';
+import { selectedAgencyKeyAtom, submitModalOpenAtom, agencyMap } from '@/store/atoms';
 
 function CalenderHeader() {
   const { t } = useTranslation();
@@ -28,27 +28,14 @@ function CalenderHeader() {
     };
   }, [isOpen]);
 
-  // 1. 초기 상태를 설정할 때 로컬 스토리지에서 값을 가져옵니다.
-  const [selectedKey, setSelectedKey] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('current-agency') || 'Vir';
-    }
-    return 'Vir';
-  });
+  const [selectedKey, setSelectedKey] = useAtom(selectedAgencyKeyAtom);
+  const setSubmitOpen = useSetAtom(submitModalOpenAtom);
 
-  // 2. 드롭다운의 항목을 클릭했을 때 실행되는 함수입니다.
+  // 드롭다운의 항목을 클릭했을 때 실행되는 함수입니다.
   const handleSelect = (key: string) => {
-    const value = agencyMap.get(key) || 'All VTubers';
-
     setSelectedKey(key);
-    setSelectedAgency(value);
-    localStorage.setItem('current-agency', key);
     setIsOpen(false); // 드롭다운 메뉴 닫기
   };
-
-  // Jotai 상태 연결
-  const [, setSelectedAgency] = useAtom(selectedAgencyAtom);
-  const [, setSubmitOpen] = useAtom(submitModalOpenAtom);
 
   return (
     <header className="bg-[#266ba1] px-4 flex justify-between items-center pt-[env(safe-area-inset-top)]">

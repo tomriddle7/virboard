@@ -7,32 +7,12 @@ import { X, Moon, Sun, Globe, House, Heart, Map, Pill, Loader2, GraduationCap, U
 import { useAtom, useSetAtom } from 'jotai';
 // ✨ showInactiveAtom, showGraduatedAtom 추가
 import { themeAtom, favoritesAtom, accessTokenAtom, driveFileIdAtom, userInfoAtom, showInactiveAtom, showGraduatedAtom } from '@/store/atoms';
+import { findFavoritesFileId, readFavorites } from '@/services/googleDrive';
 
 interface SidebarProps {
   isOpen: boolean;
   onClose: () => void;
 }
-
-// 구글 드라이브 API 통신 함수
-const FILE_NAME = 'virboard_favorites.json';
-
-const findFavoritesFileId = async (accessToken: string) => {
-  const query = encodeURIComponent(`name='${FILE_NAME}'`);
-  const response = await fetch(
-    `https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&q=${query}`,
-    { headers: { Authorization: `Bearer ${accessToken}` } }
-  );
-  const data = await response.json();
-  return data.files && data.files.length > 0 ? data.files[0].id : null;
-};
-
-const readFavorites = async (fileId: string, accessToken: string) => {
-  const response = await fetch(
-    `https://www.googleapis.com/drive/v3/files/${fileId}?alt=media`,
-    { headers: { Authorization: `Bearer ${accessToken}` } }
-  );
-  return await response.json();
-};
 
 export default function Sidebar({ isOpen, onClose }: SidebarProps) {
   const { t, i18n } = useTranslation();

@@ -4,6 +4,8 @@ import 'react-big-calendar/lib/css/react-big-calendar.css'
 import { Link } from 'lucide-react';
 import { useAtomValue } from 'jotai';
 import { eventsAtom, vtubersAtom } from '@/store/atoms';
+import { getPlatformLogoInfo } from '@/constants/platforms';
+import EventBadges from '@/components/EventBadges';
 
 interface DetailPopupProps {
   eventId: string; // ✨ 객체 대신 ID만 받습니다.
@@ -27,27 +29,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
 
   // 이벤트가 없으면 렌더링하지 않거나 에러 처리
   if (!selectedEvent) return null;
-
-  // ✨ 로고 이미지 경로 매핑 함수 (이미지 유효성 검사 포함)
-  const getPlatformLogoInfo = (platform: string) => {
-    const key = platform.toLowerCase();
-
-    // public 폴더 내 이미지 경로 매핑
-    const logoMap: { [key: string]: { name: string, src: string } } = {
-      youtube: { name: 'YouTube', src: '/images/platforms/youtube.svg' },
-      x: { name: 'X', src: '/images/platforms/x.svg' },
-      hololive: { name: 'Hololive', src: '/images/platforms/hololive.svg' },
-      nijisanji: { name: 'Nijisanji', src: '/images/platforms/nijisanji.svg' },
-      chzzk: { name: '치지직', src: '/images/platforms/chzzk.svg' },
-      twitch: { name: 'Twitch', src: '/images/platforms/twitch.svg' },
-      cafenaver: { name: '네이버 카페', src: '/images/platforms/cafe-naver.svg' },
-      stellive: { name: '스텔라이브', src: '/images/platforms/stellive.svg' },
-      liveruli: { name: '라이브루리', src: '/images/platforms/liveruli.webp' },
-    };
-
-    // 등록되지 않은 플랫폼이 들어올 경우를 대비한 안전장치
-    return logoMap[key] || { name: platform, src: '/images/platforms/website.svg' };
-  };
 
   const displayLocation = specificLocation
     ? specificLocation // 지도에서 특정 마커를 눌러서 열었을 때
@@ -113,26 +94,14 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
             />
 
             {/* 썸네일 위 뱃지 오버레이 */}
-            <div className="absolute top-4 left-4 z-10 flex gap-1.5">
-              {selectedEvent.type && (
-                <span className={`inline-block px-3 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full backdrop-blur-sm shadow-sm ${selectedEvent.color}`}>
-                  {t(`event_type.${selectedEvent.type}`, { defaultValue: selectedEvent.type })}
-                </span>
-              )}
-              {selectedEvent.status && (
-                <span className={`inline-block px-3 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full backdrop-blur-sm shadow-sm
-                  ${selectedEvent.status === 'funding' ? 'bg-orange-500/90' : ''}
-                  ${selectedEvent.status === 'funded' ? 'bg-gray-500/90' : ''}
-                  ${selectedEvent.status === 'ongoing' ? 'bg-[#43c5f5]/90' : ''}
-                  ${selectedEvent.status === 'ended' ? 'bg-gray-700/90' : ''}
-                `}>
-                  {selectedEvent.status === 'funding' && t('event.funding')}
-                  {selectedEvent.status === 'funded' && t('event.funded')}
-                  {selectedEvent.status === 'ongoing' && t('event.ongoing')}
-                  {selectedEvent.status === 'ended' && t('event.ended')}
-                </span>
-              )}
-            </div>
+            <EventBadges
+              type={selectedEvent.type}
+              color={selectedEvent.color}
+              status={selectedEvent.status}
+              size="md"
+              translucent
+              className="absolute top-4 left-4 z-10"
+            />
 
             {/* 썸네일 위 닫기 버튼 오버레이 */}
             <button
@@ -160,26 +129,13 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
               </button>
 
               {/* 기존 일반 배지 영역 */}
-              <div className="flex gap-1.5 mb-3">
-                {selectedEvent.type && (
-                  <span className={`inline-block px-3 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full ${selectedEvent.color}`}>
-                    {t(`event_type.${selectedEvent.type}`, { defaultValue: selectedEvent.type })}
-                  </span>
-                )}
-                {selectedEvent.status && (
-                  <span className={`inline-block px-3 py-1 text-[10px] sm:text-xs font-bold text-white rounded-full
-                    ${selectedEvent.status === 'funding' ? 'bg-orange-500' : ''}
-                    ${selectedEvent.status === 'funded' ? 'bg-gray-500' : ''}
-                    ${selectedEvent.status === 'ongoing' ? 'bg-[#43c5f5]' : ''}
-                    ${selectedEvent.status === 'ended' ? 'bg-gray-700' : ''}
-                  `}>
-                    {selectedEvent.status === 'funding' && t('event.funding')}
-                    {selectedEvent.status === 'funded' && t('event.funded')}
-                    {selectedEvent.status === 'ongoing' && t('event.ongoing')}
-                    {selectedEvent.status === 'ended' && t('event.ended')}
-                  </span>
-                )}
-              </div>
+              <EventBadges
+                type={selectedEvent.type}
+                color={selectedEvent.color}
+                status={selectedEvent.status}
+                size="md"
+                className="mb-3"
+              />
             </>
           )}
 

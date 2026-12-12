@@ -12,7 +12,7 @@ import markerShadow from "leaflet/dist/images/marker-shadow.png";
 import type { VtuberEvent } from '@/types/Event';
 
 import { useAtomValue } from "jotai";
-import { selectedAgencyAtom, eventsAtom, vtubersAtom, favoritesAtom } from '@/store/atoms';
+import { filteredEventsAtom } from '@/store/atoms';
 
 const DefaultIcon = L.icon({
   iconUrl: markerIcon,
@@ -67,10 +67,7 @@ function LocationController() {
 }
 
 export default function EventMap() {
-  const selectedAgency = useAtomValue(selectedAgencyAtom);
-  const events = useAtomValue(eventsAtom);
-  const vtubers = useAtomValue(vtubersAtom);
-  const favorites = useAtomValue(favoritesAtom);
+  const baseFilteredEvents = useAtomValue(filteredEventsAtom);
 
   const today = useMemo(() => {
     const d = new Date();
@@ -85,28 +82,14 @@ export default function EventMap() {
   const [currentSpecificLocation, setCurrentSpecificLocation] = useState<string | null>(null);
 
   const filteredEvents = useMemo(() => {
-    // 1. 기본 필터링 (기간이 지나지 않은 이벤트만 먼저 거름)
-    const activeEvents = events.filter(event => {
+    return baseFilteredEvents.filter(event => {
       if (!event.end) return true; // 종료일이 없으면 계속 노출
       const startDate = new Date(event.start);
       const endDate = new Date(event.end);
       // 오늘을 기준으로 진행중인 이벤트만 true 반환
       return startDate <= today && today <= endDate && event.status === 'ongoing';
     });
-
-    // 2. 소속사/즐겨찾기 필터링 적용 (기존 로직 활용)
-    if (selectedAgency === 'All VTubers') return activeEvents;
-
-    if (selectedAgency === 'Favorite') {
-      return activeEvents.filter(event => favorites.includes(event.vtuber_id));
-    }
-
-    const agencyVtuberIds = vtubers
-      .filter(v => v.agency === selectedAgency)
-      .map(v => v.id);
-
-    return activeEvents.filter(event => agencyVtuberIds.includes(event.vtuber_id));
-  }, [events, vtubers, selectedAgency, favorites, today]);
+  }, [baseFilteredEvents, today]);
 
   const groupedEvents = useMemo(() => {
     const groups: Record<string, { locationName: string; lat: number; lng: number; events: VtuberEvent[] }> = {};
