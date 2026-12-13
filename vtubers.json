@@ -2951,11 +2951,13 @@
   {
     "privacy": "Public",
     "activity": "Active",
-    "id": "liveruli-rosetta",
-    "name": "R로제타",
+    "id": "liveruli-prelude-rosetta",
+    "name": "로제타",
     "agency": "Liveruli",
     "nation": "KR",
-    "generation": [],
+    "generation": [
+      "PRELUDE"
+    ],
     "color": "bg-[#e06a8e]",
     "birth": "2023-11-18",
     "debut": "2023-09-28",
@@ -2972,11 +2974,13 @@
   {
     "privacy": "Public",
     "activity": "Active",
-    "id": "liveruli-renoa",
-    "name": "R리노아",
+    "id": "liveruli-prelude-renoa",
+    "name": "리노아",
     "agency": "Liveruli",
     "nation": "KR",
-    "generation": [],
+    "generation": [
+      "PRELUDE"
+    ],
     "color": "bg-[#e18ddc]",
     "birth": "2024-00-00",
     "debut": "2024-06-01",
@@ -2993,11 +2997,31 @@
   {
     "privacy": "Public",
     "activity": "Graduated",
-    "id": "liveruli-aren",
-    "name": "R아렌",
+    "id": "liveruli-prelude-hellixia",
+    "name": "헬리샤",
     "agency": "Liveruli",
     "nation": "KR",
-    "generation": [],
+    "generation": [
+      "PRELUDE"
+    ],
+    "color": "bg-[#ab45cc]",
+    "birth": "2024-06-06",
+    "debut": "2024-01-28",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "liveruli-prelude-aren",
+    "name": "아렌",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "PRELUDE"
+    ],
     "color": "bg-[#3d8d7f]",
     "birth": "2024-07-30",
     "debut": "2024-05-01",
@@ -3014,8 +3038,44 @@
   {
     "privacy": "Public",
     "activity": "Active",
+    "id": "liveruli-trouvly-paru",
+    "name": "사쿠사쿠 파루",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "TROUVLY"
+    ],
+    "color": "bg-[#f8b360]",
+    "birth": "2026-09-09",
+    "debut": "2026-12-15",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-trouvly-sua",
+    "name": "팡슈아",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "TROUVLY"
+    ],
+    "color": "bg-[#aadbd5]",
+    "birth": "2024-00-00",
+    "debut": "2026-12-22",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
     "id": "liveruli-amigyu",
-    "name": "R아미규",
+    "name": "아미규",
     "agency": "Liveruli",
     "nation": "KR",
     "generation": [],
