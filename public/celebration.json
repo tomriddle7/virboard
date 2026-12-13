@@ -2244,9 +2244,9 @@
     "link": " "
   },
   {
-    "id": "bday-liveruli-rosetta-2026",
-    "vtuber_id": "liveruli-rosetta",
-    "title": "🎂 R로제타 2026년 생일",
+    "id": "bday-liveruli-prelude-rosetta-2026",
+    "vtuber_id": "liveruli-prelude-rosetta",
+    "title": "🎂 로제타 2026년 생일",
     "event_start_at": "2026-11-18 0:00",
     "event_end_at": "2026-11-18 23:59",
     "color": "bg-[#e06a8e]",
@@ -2255,9 +2255,9 @@
     "link": " "
   },
   {
-    "id": "bday-liveruli-renoa-2026",
-    "vtuber_id": "liveruli-renoa",
-    "title": "🎂 R리노아 2026년 생일",
+    "id": "bday-liveruli-prelude-renoa-2026",
+    "vtuber_id": "liveruli-prelude-renoa",
+    "title": "🎂 리노아 2026년 생일",
     "event_start_at": "2026-00-00 0:00",
     "event_end_at": "2026-00-00 23:59",
     "color": "bg-[#e18ddc]",
@@ -2266,9 +2266,20 @@
     "link": " "
   },
   {
-    "id": "bday-liveruli-aren-2026",
-    "vtuber_id": "liveruli-aren",
-    "title": "🎂 R아렌 2026년 생일",
+    "id": "bday-liveruli-prelude-hellixia-2026",
+    "vtuber_id": "liveruli-prelude-hellixia",
+    "title": "🎂 헬리샤 2026년 생일",
+    "event_start_at": "2026-06-06 0:00",
+    "event_end_at": "2026-06-06 23:59",
+    "color": "bg-[#ab45cc]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-liveruli-prelude-aren-2026",
+    "vtuber_id": "liveruli-prelude-aren",
+    "title": "🎂 아렌 2026년 생일",
     "event_start_at": "2026-07-30 0:00",
     "event_end_at": "2026-07-30 23:59",
     "color": "bg-[#3d8d7f]",
@@ -2277,9 +2288,31 @@
     "link": " "
   },
   {
+    "id": "bday-liveruli-trouvly-paru-2026",
+    "vtuber_id": "liveruli-trouvly-paru",
+    "title": "🎂 사쿠사쿠 파루 2026년 생일",
+    "event_start_at": "2026-09-09 0:00",
+    "event_end_at": "2026-09-09 23:59",
+    "color": "bg-[#f8b360]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
+    "id": "bday-liveruli-trouvly-sua-2026",
+    "vtuber_id": "liveruli-trouvly-sua",
+    "title": "🎂 팡슈아 2026년 생일",
+    "event_start_at": "2026-00-00 0:00",
+    "event_end_at": "2026-00-00 23:59",
+    "color": "bg-[#aadbd5]",
+    "type": "생일",
+    "location": "",
+    "link": " "
+  },
+  {
     "id": "bday-liveruli-amigyu-2026",
     "vtuber_id": "liveruli-amigyu",
-    "title": "🎂 R아미규 2026년 생일",
+    "title": "🎂 아미규 2026년 생일",
     "event_start_at": "2026-00-00 0:00",
     "event_end_at": "2026-00-00 23:59",
     "color": "bg-[#87a1bc]",
@@ -3663,9 +3696,9 @@
     "link": ""
   },
   {
-    "id": "anniv-liveruli-rosetta-2026",
-    "vtuber_id": "liveruli-rosetta",
-    "title": "🎉 R로제타 데뷔 3주년",
+    "id": "anniv-liveruli-prelude-rosetta-2026",
+    "vtuber_id": "liveruli-prelude-rosetta",
+    "title": "🎉 로제타 데뷔 3주년",
     "event_start_at": "2026-09-28 0:00",
     "event_end_at": "2026-09-28 23:59",
     "color": "bg-[#e06a8e]",
@@ -3674,9 +3707,9 @@
     "link": ""
   },
   {
-    "id": "anniv-liveruli-renoa-2026",
-    "vtuber_id": "liveruli-renoa",
-    "title": "🎉 R리노아 데뷔 2주년",
+    "id": "anniv-liveruli-prelude-renoa-2026",
+    "vtuber_id": "liveruli-prelude-renoa",
+    "title": "🎉 리노아 데뷔 2주년",
     "event_start_at": "2026-06-01 0:00",
     "event_end_at": "2026-06-01 23:59",
     "color": "bg-[#e18ddc]",
@@ -3685,9 +3718,20 @@
     "link": ""
   },
   {
-    "id": "anniv-liveruli-aren-2026",
-    "vtuber_id": "liveruli-aren",
-    "title": "🎉 R아렌 데뷔 2주년",
+    "id": "anniv-liveruli-prelude-hellixia-2026",
+    "vtuber_id": "liveruli-prelude-hellixia",
+    "title": "🎉 헬리샤 데뷔 2주년",
+    "event_start_at": "2026-01-28 0:00",
+    "event_end_at": "2026-01-28 23:59",
+    "color": "bg-[#ab45cc]",
+    "type": "주년",
+    "location": "",
+    "link": ""
+  },
+  {
+    "id": "anniv-liveruli-prelude-aren-2026",
+    "vtuber_id": "liveruli-prelude-aren",
+    "title": "🎉 아렌 데뷔 2주년",
     "event_start_at": "2026-05-01 0:00",
     "event_end_at": "2026-05-01 23:59",
     "color": "bg-[#3d8d7f]",
@@ -3698,7 +3742,7 @@
   {
     "id": "anniv-liveruli-amigyu-2026",
     "vtuber_id": "liveruli-amigyu",
-    "title": "🎉 R아미규 데뷔 3주년",
+    "title": "🎉 아미규 데뷔 3주년",
     "event_start_at": "2026-11-26 0:00",
     "event_end_at": "2026-11-26 23:59",
     "color": "bg-[#87a1bc]",
