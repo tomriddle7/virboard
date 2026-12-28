@@ -1,7 +1,9 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/no-unused-vars */
 import React, { useState } from 'react';
+import { useAtomValue } from 'jotai';
 import { ShieldCheck, AlertCircle, Zap, Lock, BarChart3, Loader2, Info, Share2 } from 'lucide-react';
+import { themeAtom } from '@/store/atoms';
 import { DateTime } from "luxon";
 import { createLuxonAdapter } from "@gracefullight/saju/adapters/luxon";
 import { getSaju } from "@gracefullight/saju";
@@ -35,8 +37,8 @@ export default function Appraisal() {
   const [nameLanguage, setNameLanguage] = useState<'korean' | 'english' | 'japanese' | 'mixed' | 'empty'>('empty');
   const [isCapturing, setIsCapturing] = useState(false);
 
-  // 다크모드 여부 확인 (Tailwind 기본 속성 활용)
-  const isDarkMode = document.documentElement.classList.contains('dark');
+  const theme = useAtomValue(themeAtom);
+  const isDarkMode = theme === 'dark';
 
   // 💡 점수에 따른 원형 그래프 색상 지정 함수
   const getScoreColor = (score: number) => {
@@ -55,9 +57,11 @@ export default function Appraisal() {
       return;
     }
 
+    setIsCapturing(true);
+    // 💡 1. 원본 스타일(모바일 상태) 백업
+    const originalStyle = captureElement.style.cssText;
+
     try {
-      // 💡 1. 원본 스타일(모바일 상태) 백업
-      const originalStyle = captureElement.style.cssText;
 
       // 💡 2. 캡처 요소를 데스크탑 규격(512px)으로 강제 변환
       // 모바일의 max-width 제한을 풀고 너비를 고정합니다.
@@ -120,6 +124,7 @@ export default function Appraisal() {
       console.error('이미지 캡처 중 오류:', error);
       alert('이미지 생성에 실패했습니다. 다시 시도해 주세요.');
     } finally {
+      captureElement.style.cssText = originalStyle;
       setIsCapturing(false);
     }
   };
