@@ -34,6 +34,9 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
     ? specificLocation // 지도에서 특정 마커를 눌러서 열었을 때
     : selectedEvent.location?.split('|').join(', ');
 
+  const hasValidStart = !Number.isNaN(selectedEvent.start.getTime());
+  const hasValidEnd = !Number.isNaN(selectedEvent.end.getTime());
+
   // ✨ 다이렉트 랜딩용 공유 URL 생성
   const shareUrl = `${window.location.origin}/?eventId=${eventId}`;
 
@@ -143,10 +146,12 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
           <h3 className="text-2xl font-bold text-gray-800 dark:text-white mb-2 transition-colors">
             {selectedEvent.title}
           </h3>
-          <p className="text-sm text-gray-500 mb-6 dark:text-gray-400 transition-colors">
-            🗓️ {format(selectedEvent.start, "yyyy.MM.dd")}
-            {!['생일', '주년'].includes(selectedEvent.type!) && ` ~ ${format(selectedEvent.end, "yyyy.MM.dd")}`}
-          </p>
+          {hasValidStart && (
+            <p className="text-sm text-gray-500 mb-6 dark:text-gray-400 transition-colors">
+              🗓️ {format(selectedEvent.start, "yyyy.MM.dd")}
+              {!['생일', '주년'].includes(selectedEvent.type!) && hasValidEnd && ` ~ ${format(selectedEvent.end, "yyyy.MM.dd")}`}
+            </p>
+          )}
 
           {/* 상세 정보 리스트 */}
           <div className="space-y-4 bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border dark:border-gray-800 transition-colors">
