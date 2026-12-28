@@ -18,7 +18,12 @@
         "sign_out": "로그아웃",
         "favorite_saving": "변경사항을 저장하는 중...",
         "favorite_saved": "즐겨찾기가 성공적으로 저장되었습니다!",
-        "favorite_failed": "저장에 실패했습니다. 나중에 다시 시도해 주세요."
+        "favorite_failed": "저장에 실패했습니다. 나중에 다시 시도해 주세요.",
+        "loading": "데이터를 불러오는 중입니다...",
+        "no_results": "검색 결과가 없습니다. 😢",
+        "independent": "개인세",
+        "visit_platform_channel": "{{name}} 채널로 이동",
+        "platform_logo_alt": "{{name}} 로고"
     },
     "calendar": {
         "today": "오늘",
@@ -33,14 +38,33 @@
     },
     "drawer": {
         "title": "{{month}}월 {{day}}일 일정",
-        "desc": "선택하신 날짜의 버튜버 일정 목록입니다."
+        "desc": "선택하신 날짜의 버튜버 일정 목록입니다.",
+        "preparing_thumbnail": "썸네일 준비 중"
     },
     "popup": {
         "location": "위치",
         "visit_channel": "공식 채널 방문하기",
         "source": "출처",
         "shortcut": "바로가기",
-        "memo": "참고"
+        "memo": "참고",
+        "share_title": "Virboard - 행사 일정",
+        "share_text": "🎉 [{{title}}] 일정 확인하기!",
+        "share_copied": "광고 다이렉트 링크가 클립보드에 복사되었습니다! ✨",
+        "share_copy_failed": "링크 복사에 실패했습니다."
+    },
+    "streamers": {
+        "search_placeholder": "이름이나 소속으로 검색해보세요..."
+    },
+    "footer": {
+        "description": "버튜버 생일 및 기념일, 오프라인 광고 일정 모아보기",
+        "github_title": "GitHub 리포지토리 방문",
+        "x_title": "X(트위터) 방문",
+        "ctee_title": "CTEE 후원하기"
+    },
+    "map": {
+        "find_my_location": "내 위치 찾기",
+        "my_location": "현재 내 위치",
+        "no_address": "상세 주소 없음"
     },
     "submit": {
         "title": "📅 일정 제보하기",
@@ -64,9 +88,13 @@
     },
     "event_type": {
         "생일": "생일",
+        "주년": "주년",
         "전광판": "전광판",
         "카페": "콜라보 카페",
         "팝업": "팝업스토어",
-        "지하철": "지하철 광고"
+        "지하철": "지하철 광고",
+        "지하철 광고": "지하철 광고",
+        "화환": "화환",
+        "전시회": "전시회"
     }
 }

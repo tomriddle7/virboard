@@ -18,7 +18,12 @@
         "sign_out": "ログアウト",
         "favorite_saving": "変更を保存中···",
         "favorite_saved": "ブックマークが正常に保存されました！",
-        "favorite_failed": "保存に失敗しました。 後ほどもう一度お試しください。"
+        "favorite_failed": "保存に失敗しました。 後ほどもう一度お試しください。",
+        "loading": "データを読み込み中です...",
+        "no_results": "検索結果がありません。😢",
+        "independent": "個人勢",
+        "visit_platform_channel": "{{name}}チャンネルへ移動",
+        "platform_logo_alt": "{{name}}ロゴ"
     },
     "calendar": {
         "today": "今日",
@@ -33,14 +38,33 @@
     },
     "drawer": {
         "title": "{{month}}月{{day}}日の予定",
-        "desc": "選択した日付のVTuberスケジュール一覧です。"
+        "desc": "選択した日付のVTuberスケジュール一覧です。",
+        "preparing_thumbnail": "サムネイル準備中"
     },
     "popup": {
         "location": "場所",
         "visit_channel": "公式チャンネルへ",
         "source": "出典",
         "shortcut": "リンクへ",
-        "memo": "備考"
+        "memo": "備考",
+        "share_title": "Virboard - イベント予定",
+        "share_text": "🎉 [{{title}}] の予定をチェック！",
+        "share_copied": "イベントのリンクをクリップボードにコピーしました！✨",
+        "share_copy_failed": "リンクのコピーに失敗しました。"
+    },
+    "streamers": {
+        "search_placeholder": "名前や所属で検索..."
+    },
+    "footer": {
+        "description": "VTuberの誕生日・記念日・オフライン広告スケジュールまとめ",
+        "github_title": "GitHubリポジトリへ",
+        "x_title": "X（Twitter）へ",
+        "ctee_title": "CTEEで支援する"
+    },
+    "map": {
+        "find_my_location": "現在地を表示",
+        "my_location": "現在地",
+        "no_address": "詳細住所なし"
     },
     "submit": {
         "title": "📅 スケジュールを報告",
@@ -64,9 +88,13 @@
     },
     "event_type": {
         "생일": "誕生日",
+        "주년": "周年",
         "전광판": "ビジョン広告",
         "카페": "コラボカフェ",
         "팝업": "ポップアップ",
-        "지하철": "駅広告"
+        "지하철": "駅広告",
+        "지하철 광고": "駅広告",
+        "화환": "フラワースタンド",
+        "전시회": "展示会"
     }
 }

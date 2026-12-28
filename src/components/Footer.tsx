@@ -1,4 +1,8 @@
+import { useTranslation } from 'react-i18next';
+
 function Footer() {
+  const { t } = useTranslation();
+
   return (
     <footer className="w-full bg-white dark:bg-black border-t border-gray-200 dark:border-gray-900 py-4 pb-[env(safe-area-inset-bottom)]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-row justify-between items-center gap-6">
@@ -8,7 +12,7 @@ function Footer() {
             <span className="text-[#43c5f5]">Vir</span>board
           </h2>
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
-            버튜버 생일 및 기념일, 오프라인 광고 일정 모아보기
+            {t('footer.description')}
           </p>
           <p className="text-xs text-gray-400 dark:text-gray-500 mt-2">
             © 2026 Virboard. All rights reserved.
@@ -22,7 +26,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-2 py-2.5 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#266ba1] dark:text-[#43c5f5] text-sm font-semibold rounded-xl shadow-sm hover:shadow-md hover:text-[#1e5480] dark:hover:text-blue-300 transition-all transform hover:-translate-y-0.5"
-            title="Github 리포지토리 방문"
+            title={t('footer.github_title')}
           >
             <svg
               viewBox="0 0 24 24"
@@ -37,7 +41,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-2 py-2.5 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#266ba1] dark:text-[#43c5f5] text-sm font-semibold rounded-xl shadow-sm hover:shadow-md hover:text-[#1e5480] dark:hover:text-blue-300 transition-all transform hover:-translate-y-0.5"
-            title="X(트위터) 방문"
+            title={t('footer.x_title')}
           >
             <svg
               viewBox="0 0 24 24"
@@ -52,7 +56,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-2 py-2.5 bg-gradient-to-r from-[#266ba1] to-[#43c5f5] text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg hover:from-[#1e5480] hover:to-[#266ba1] transition-all transform hover:-translate-y-0.5"
-            title="CTEE 후원하기"
+            title={t('footer.ctee_title')}
           >
             <span>☕</span>
           </a>

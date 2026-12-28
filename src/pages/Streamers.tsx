@@ -110,7 +110,7 @@ export default function Streamers() {
           </div>
           <input
             type="text"
-            placeholder={t('streamers.search_placeholder', { defaultValue: '이름이나 소속으로 검색해보세요...' })}
+            placeholder={t('streamers.search_placeholder')}
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="block w-full pl-10 pr-3 py-3 border border-gray-200 dark:border-gray-700 rounded-2xl leading-5 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors shadow-sm"
@@ -120,7 +120,7 @@ export default function Streamers() {
         {/* 로딩 상태 표시 */}
         {isLoading ? (
           <div className="text-center py-12 text-gray-500 dark:text-gray-400">
-            {t('common.loading', { defaultValue: '데이터를 불러오는 중입니다...' })}
+            {t('common.loading')}
           </div>
         ) : (
           <>
@@ -172,7 +172,7 @@ export default function Streamers() {
                       {displayName}
                     </h3>
                     <span className="text-xs font-medium text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded-md mb-2">
-                      {vtuber.agency || '개인세'}
+                      {vtuber.agency || t('common.independent')}
                     </span>
 
                     {/* ✨ SVG 로고를 사용한 SNS 링크 영역 */}
@@ -188,11 +188,11 @@ export default function Streamers() {
                               rel="noopener noreferrer"
                               onClick={(e) => e.stopPropagation()} // 카드 전체 클릭 이벤트 방지
                               className="block hover:opacity-70 transition-opacity transform hover:scale-110 duration-200"
-                              title={`${logoInfo.name} 채널로 이동`}
+                              title={t('common.visit_platform_channel', { name: logoInfo.name })}
                             >
                               <img
                                 src={logoInfo.src}
-                                alt={`${logoInfo.name} 로고`}
+                                alt={t('common.platform_logo_alt', { name: logoInfo.name })}
                                 className="w-[18px] h-[18px] object-contain dark:brightness-110"
                                 onError={(e) => {
                                   (e.target as HTMLImageElement).style.display = 'none';
@@ -210,7 +210,7 @@ export default function Streamers() {
 
             {filteredVtubers.length === 0 && (
               <div className="text-center py-12 text-gray-500 dark:text-gray-400">
-                {t('common.no_results', { defaultValue: '검색 결과가 없습니다. 😢' })}
+                {t('common.no_results')}
               </div>
             )}
           </>

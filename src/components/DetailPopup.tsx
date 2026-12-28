@@ -45,8 +45,8 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'Virboard - 행사 일정',
-          text: `🎉 [${selectedEvent.title}] 일정 확인하기!`,
+          title: t('popup.share_title'),
+          text: t('popup.share_text', { title: selectedEvent.title }),
           url: shareUrl,
         });
       } catch (err) {
@@ -55,9 +55,9 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
     } else {
       try {
         await navigator.clipboard.writeText(shareUrl);
-        alert('광고 다이렉트 링크가 클립보드에 복사되었습니다! ✨');
+        alert(t('popup.share_copied'));
       } catch {
-        alert('링크 복사에 실패했습니다.');
+        alert(t('popup.share_copy_failed'));
       }
     }
   };
@@ -172,11 +172,11 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
                           target="_blank"
                           rel="noreferrer"
                           className="block"
-                          title={`${logoInfo.name} 채널로 이동`}
+                          title={t('common.visit_platform_channel', { name: logoInfo.name })}
                         >
                           <img
                             src={logoInfo.src}
-                            alt={`${logoInfo.name} 로고`}
+                            alt={t('common.platform_logo_alt', { name: logoInfo.name })}
                             className="size-6 object-contain dark:brightness-110"
                             onError={(e) => {
                               (e.target as HTMLImageElement).style.display = 'none';

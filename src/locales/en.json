@@ -18,8 +18,12 @@
         "sign_out": "Sign Out",
         "favorite_saving": "Saving changes...",
         "favorite_saved": "Your favorites have been\nsuccessfully saved!",
-        "favorite_failed": "Failed to save. Please try again later."
-
+        "favorite_failed": "Failed to save. Please try again later.",
+        "loading": "Loading data...",
+        "no_results": "No results found. 😢",
+        "independent": "Independent",
+        "visit_platform_channel": "Visit {{name}} channel",
+        "platform_logo_alt": "{{name}} logo"
     },
     "calendar": {
         "today": "Today",
@@ -28,20 +32,39 @@
     "event": {
         "birthday": "Birthday",
         "funding": "Funding",
-        "funded": "Funding Compldted",
+        "funded": "Funding Completed",
         "ongoing": "Ongoing",
         "ended": "Ended"
     },
     "drawer": {
         "title": "Schedule for {{month}}/{{day}}",
-        "desc": "List of VTuber schedules for the selected date."
+        "desc": "List of VTuber schedules for the selected date.",
+        "preparing_thumbnail": "Preparing Thumbnail"
     },
     "popup": {
         "location": "Location",
         "visit_channel": "Visit Official Channel",
         "source": "Source",
         "shortcut": "Go to Link",
-        "memo": "Note"
+        "memo": "Note",
+        "share_title": "Virboard - Event Schedule",
+        "share_text": "🎉 Check out [{{title}}]!",
+        "share_copied": "Direct link copied to clipboard! ✨",
+        "share_copy_failed": "Failed to copy link."
+    },
+    "streamers": {
+        "search_placeholder": "Search by name or agency..."
+    },
+    "footer": {
+        "description": "VTuber birthdays, anniversaries, and offline ad schedules",
+        "github_title": "Visit GitHub repository",
+        "x_title": "Visit X (Twitter)",
+        "ctee_title": "Support on CTEE"
+    },
+    "map": {
+        "find_my_location": "Find my location",
+        "my_location": "My current location",
+        "no_address": "No detailed address"
     },
     "submit": {
         "title": "📅 Submit Schedule",
@@ -65,9 +88,13 @@
     },
     "event_type": {
         "생일": "Birthday",
+        "주년": "Anniversary",
         "전광판": "Billboard",
         "카페": "Collab Cafe",
         "팝업": "Pop-up Store",
-        "지하철": "Subway Ad"
+        "지하철": "Subway Ad",
+        "지하철 광고": "Subway Ad",
+        "화환": "Flower Stand",
+        "전시회": "Exhibition"
     }
 }

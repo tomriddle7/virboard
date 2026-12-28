@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
@@ -23,6 +24,7 @@ const DefaultIcon = L.icon({
 L.Marker.prototype.options.icon = DefaultIcon;
 
 function LocateButton() {
+  const { t } = useTranslation();
   const map = useMap();
 
   return (
@@ -32,7 +34,7 @@ function LocateButton() {
       <button
         onClick={() => map.locate({ setView: false })}
         className="box-content w-[30px] h-[30px] flex items-center justify-center bg-white bg-clip-padding rounded border-2 border-black/20! hover:bg-gray-100 transition-colors focus:outline-none group cursor-pointer"
-        title="내 위치 찾기"
+        title={t('map.find_my_location')}
       >
         <Navigation
           className="w-[18px] h-[18px] text-black fill-blue-500/10 group-hover:fill-blue-500/30"
@@ -43,6 +45,7 @@ function LocateButton() {
 }
 
 function LocationController() {
+  const { t } = useTranslation();
   const map = useMap();
   const [position, setPosition] = useState<L.LatLng | null>(null);
 
@@ -60,13 +63,14 @@ function LocationController() {
   return position === null ? null : (
     <Marker position={position}>
       <Popup>
-        <span className="font-bold text-blue-600">현재 내 위치</span>
+        <span className="font-bold text-blue-600">{t('map.my_location')}</span>
       </Popup>
     </Marker>
   );
 }
 
 export default function EventMap() {
+  const { t } = useTranslation();
   const baseFilteredEvents = useAtomValue(filteredEventsAtom);
 
   const today = useMemo(() => {
@@ -118,7 +122,7 @@ export default function EventMap() {
         if (!groups[key]) {
           groups[key] = {
             // 장소명이 누락되었을 경우 첫 번째 장소명으로 폴백(Fallback) 처리
-            locationName: locArray[i] || locArray[0] || '상세 주소 없음',
+            locationName: locArray[i] || locArray[0] || t('map.no_address'),
             lat: lat,
             lng: lng,
             events: []
@@ -130,7 +134,7 @@ export default function EventMap() {
     });
 
     return Object.values(groups);
-  }, [filteredEvents]);
+  }, [filteredEvents, t]);
   // 기본 위치는 서울로 설정하되, 국외 이벤트도 모두 한 지도에 나옵니다.
   const position: [number, number] = [37.5665, 126.978];
 
@@ -180,7 +184,7 @@ export default function EventMap() {
           onEventClick={(id) => {
             // 서랍 안의 행사 카드를 누르면 상세 팝업을 띄웁니다!
             setSelectedEventId(id);
-            setCurrentSpecificLocation(drawerData?.location || '상세 주소 없음');
+            setCurrentSpecificLocation(drawerData?.location || t('map.no_address'));
           }}
         />
 

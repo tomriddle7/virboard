@@ -83,7 +83,7 @@ function BottomDrawer({ drawerData, onClose, onEventClick }: BottomDrawerProps) 
                       ) : (
                         // 대체 텍스트 영역도 똑같이 꽉 채워줍니다
                         <div className="absolute inset-0 flex items-center justify-center text-gray-400 text-sm">
-                          Preparing Thumbnail
+                          {t('drawer.preparing_thumbnail')}
                         </div>
                       )}
 
