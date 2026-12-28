@@ -1,15 +1,10 @@
-// ✨ 위치 정보를 담는 개별 타입 생성
-export interface EventLocation {
-  name: string;
-  lat: number;
-  lng: number;
-}
+export type VtuberActivity = 'Active' | 'Graduated' | 'Inactive' | 'Terminated';
 
 // 팬 광고 이벤트 인터페이스
 export interface VtuberEvent {
   id: string;
   vtuber_id: string;
-  thumbnail: string;
+  thumbnail?: string;
   status?: string;
   title: string;
   start: Date;
@@ -34,29 +29,24 @@ export type RawEvent = Omit<VtuberEvent, "start" | "end"> & {
 
 export interface VtuberProfile {
   privacy: "Public" | "Private";
-  activity: string;
+  activity: VtuberActivity;
   id: string;
-  vtuber_id: string;
   name: string;
   name_en?: string;
   name_ja?: string;
   agency: string;
+  nation?: string;
   generation: string[];
   color: string;
   birth: Date;
   debut: Date;
+  link?: string;
   unit: string[];
   thumbnail: string;
-  platforms: {
-    [label: string]: string;
-  };
+  platforms: Record<string, string>;
 }
 
-export type RawVTuber = Omit<VtuberProfile, "generation" | "birth" | "debut" | "unit"> & {
-  generation: string;
+export type RawVTuber = Omit<VtuberProfile, "birth" | "debut"> & {
   birth: string;
   debut: string;
-  unit: string;
 };
-
-export type Gender = 'male' | 'female';

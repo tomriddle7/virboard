@@ -299,7 +299,7 @@ function Home() {
               events={filteredEvents}
               date={date}
               onNavigate={(newDate) => setDate(newDate)}
-              onSelectEvent={(event) => setSelectedEventId(event.vtuber_id)}
+              onSelectEvent={(event) => setSelectedEventId(event.id)}
               culture={currentLang}
               views={["month"]}
               popup={true}

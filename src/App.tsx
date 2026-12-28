@@ -71,10 +71,10 @@ function App() {
     (async () => {
       try {
         const timestamp = new Date().getTime();
-        const [eventList, vtuberList] = await Promise.all([
+        const [eventList, vtuberList] = (await Promise.all([
           fetch(`/celebration.json?t=${timestamp}`).then(res => res.json()),
           fetch(`/vtubers.json?t=${timestamp}`).then(res => res.json())
-        ]);
+        ])) as [RawEvent[], RawVTuber[]];
 
         // 이벤트 데이터 가공
         const parsedEvents: VtuberEvent[] = eventList.map((event: RawEvent) => {

@@ -40,14 +40,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
   // ✨ 다이렉트 랜딩용 공유 URL 생성
   const shareUrl = `${window.location.origin}/?eventId=${eventId}`;
 
-  // 𝕏 (트위터) 전용 공유 함수
-  const handleShareToX = () => {
-    const text = `🎉 [${selectedEvent.title}] 일정 확인하기!\n\n오프라인 광고 지도는 Virboard에서 🗺️✨\n`;
-    const twitterIntent = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(shareUrl)}`;
-
-    window.open(twitterIntent, '_blank', 'width=600,height=400');
-  };
-
   // 모바일 기본 공유 & PC 클립보드 복사 함수
   const handleShareLink = async () => {
     if (navigator.share) {
@@ -64,7 +56,7 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
       try {
         await navigator.clipboard.writeText(shareUrl);
         alert('광고 다이렉트 링크가 클립보드에 복사되었습니다! ✨');
-      } catch (err) {
+      } catch {
         alert('링크 복사에 실패했습니다.');
       }
     }
@@ -230,12 +222,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
             >
               {t('common.confirm')}
             </button>
-            {/* <button
-              onClick={handleShareToX}
-              className="flex-1 py-3 bg-black text-white text-sm font-semibold rounded-xl hover:bg-gray-800 transition-colors flex items-center justify-center gap-1.5"
-            >
-              <span className="text-lg">𝕏</span>
-            </button> */}
             <button
               onClick={handleShareLink}
               className="vir-secondary-btn !w-12 !shrink-0 !px-0 !bg-indigo-50 !dark:bg-indigo-900/30 !text-indigo-600 !dark:text-indigo-400"
