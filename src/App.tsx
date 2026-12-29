@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { useAtom } from 'jotai';
 import { submitModalOpenAtom, eventsAtom, vtubersAtom, isDataLoadingAtom } from '@/store/atoms';
+import { DATA_BASE_URL } from '@/constants/env';
 import type { RawEvent, RawVTuber, VtuberEvent, VtuberProfile } from '@/types/Event';
 
 import LabGuard from '@/components/LabGuard';
@@ -72,8 +73,8 @@ function App() {
       try {
         const timestamp = new Date().getTime();
         const [eventList, vtuberList] = (await Promise.all([
-          fetch(`/celebration.json?t=${timestamp}`).then(res => res.json()),
-          fetch(`/vtubers.json?t=${timestamp}`).then(res => res.json())
+          fetch(`${DATA_BASE_URL}/celebration.json?t=${timestamp}`).then(res => res.json()),
+          fetch(`${DATA_BASE_URL}/vtubers.json?t=${timestamp}`).then(res => res.json())
         ])) as [RawEvent[], RawVTuber[]];
 
         // 이벤트 데이터 가공

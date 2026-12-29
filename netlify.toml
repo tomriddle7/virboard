@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+  VITE_DATA_BASE_URL = "https://tomriddle7.github.io/virboard"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

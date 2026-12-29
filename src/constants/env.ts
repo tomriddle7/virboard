@@ -1,3 +1,5 @@
+export const DATA_BASE_URL = (import.meta.env.VITE_DATA_BASE_URL ?? '').replace(/\/+$/, '');
+
 export const GAS_SUBMIT_URL = import.meta.env.VITE_GAS_URL ?? '';
 
 export const GOOGLE_OAUTH_CLIENT_ID =
