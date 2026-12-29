@@ -1,0 +1,3279 @@
+[
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-zero-sora",
+    "name": "토키노 소라",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "0기생"
+    ],
+    "color": "bg-[#324ab2]",
+    "birth": "2017-05-15",
+    "debut": "2017-09-07",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kT9PiLS8BWANuBdGG_-GHsNZxFqmF0YjMnzK55jISdca4=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TokinoSora",
+      "x": "https://x.com/tokino_sora",
+      "hololive": "https://hololive.hololivepro.com/talents/tokino-sora/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-zero-roboco",
+    "name": "로보코 씨",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "0기생"
+    ],
+    "color": "bg-[#e8b2bf]",
+    "birth": "2016-05-23",
+    "debut": "2018-03-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/H8pRHxQm4-FjRl9XUFn9UQbJhVcj5PIvwDW6o7ZlBTRj2bgVP5xonQEl36H-O6NHaWmbP1zaxg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Robocosan",
+      "x": "https://x.com/robocosan",
+      "hololive": "https://hololive.hololivepro.com/talents/roboco-san/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-zero-suisei",
+    "name": "호시마치 스이세이",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "0기생"
+    ],
+    "color": "bg-[#91b7ea]",
+    "birth": "2018-03-22",
+    "debut": "2018-03-22",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kLDBK5ksSvk5-XJ6S8e0kWfjy7mVl3jyUkgDeMQ7rlCpU=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HoshimachiSuisei",
+      "x": "https://x.com/suisei_hosimati",
+      "hololive": "https://hololive.hololivepro.com/talents/hoshimachi-suisei/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-zero-miko",
+    "name": "사쿠라 미코",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "0기생"
+    ],
+    "color": "bg-[#ff85c2]",
+    "birth": "2018-03-05",
+    "debut": "2018-08-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/b8EKl_i-e2dinoparyhUJEaRhInlSWwm-dZX0oIq-x1mUvQga530G_PIdutlSNkGKEAyX9aaBQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SakuraMiko",
+      "x": "https://x.com/sakuramiko35",
+      "hololive": "https://hololive.hololivepro.com/talents/sakuramiko/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-zero-azki",
+    "name": "AZKi",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "0기생"
+    ],
+    "color": "bg-[#f689cd]",
+    "birth": "2018-07-01",
+    "debut": "2018-11-15",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/tRZGMhn8vSvYE0_15SjaE_3dTH5JTZzjdnb5gs1StecT1tKn1gQ2tVkRfi_n42Q5fYz13ewdayo=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AZKi",
+      "x": "https://x.com/AZKi_VDiVA",
+      "hololive": "https://hololive.hololivepro.com/talents/azki/"
+    }
+  },
+  {
+    "privacy": "Private",
+    "activity": "Terminated",
+    "id": "hololive-first-mel",
+    "name": "요조라 멜",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#f8e378]",
+    "birth": "2018-10-31",
+    "debut": "2018-05-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/K0uzXAcc6uVhP4bzBKk3XwyFAKbc88tQHrftOjjJjGxMw7Ek-hapOlYnuI0VFAu9rmN6VkV81ZA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@YozoraMel",
+      "x": "https://x.com/yozoramel",
+      "hololive": "https://hololive.hololivepro.com/talents/yozora-mel/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-first-akirose",
+    "name": "아키 로젠탈",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#5161c1]",
+    "birth": "2018-02-17",
+    "debut": "2018-06-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/0Nx9jWdjiUrkizCVCDZg_MasdF6b85DAsQATmAkNC2A8b3Y89vXlnSDZ_v1fM_X4w3088sJnmA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AkiRosenthal",
+      "x": "https://x.com/akirosenthal",
+      "hololive": "https://hololive.hololivepro.com/talents/aki-rosenthal/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-first-fubuki",
+    "name": "시라카미 후부키",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "1기생",
+      "GAMERS"
+    ],
+    "color": "bg-white !text-black",
+    "birth": "2018-10-05",
+    "debut": "2018-06-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mGXEeXXCCPh-sl2jKYbYpLBuCsjEGDgJaL5RQziYhyugQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShirakamiFubuki",
+      "x": "https://x.com/shirakamifubuki",
+      "hololive": "https://hololive.hololivepro.com/talents/shirakami-fubuki/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-first-maturi",
+    "name": "나츠이로 마츠리",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#febd59]",
+    "birth": "2018-07-22",
+    "debut": "2018-06-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/LZBvU0s_S-xi7fHmeab_iA8ztfGimxzisUBMODGKaIEx3r3R-tIDReiX3SlmbH2showigElJ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NatsuiroMatsuri",
+      "x": "https://x.com/natsuiromatsuri",
+      "hololive": "https://hololive.hololivepro.com/talents/natsuiro-matsuri/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-first-haato",
+    "name": "아카이 하아토",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#990000]",
+    "birth": "2001-08-10",
+    "debut": "2018-06-02",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/jxI6FmNKDpYKXB0puyLhB5gq4JgWFvRT9Rr2C_d3hFT1q0SSOHh3QIUfvSxfTHupTXFnleqI=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AkaiHaato",
+      "x": "https://x.com/akaihaato",
+      "hololive": "https://hololive.hololivepro.com/talents/akai-haato/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-second-aqua",
+    "name": "미나토 아쿠아",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#ed83b1]",
+    "birth": "2018-12-01",
+    "debut": "2018-08-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kaZLtKaya9TSJr3M4lpzV95R2rWdQtGk67fwedroUfSnE=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MinatoAqua",
+      "x": "https://x.com/minatoaqua",
+      "hololive": "https://hololive.hololivepro.com/talents/minato-aqua/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-second-shion",
+    "name": "무라사키 시온",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#8041d9]",
+    "birth": "2018-12-08",
+    "debut": "2018-08-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/K91NQLuy_JMQ65n-Opf0Q2FZBO3yOURnMRusO7o5DTjaJ1QVtP-ANN4lehK57X4KXpcI2MiRig=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MurasakiShion",
+      "x": "https://x.com/murasakishionch",
+      "hololive": "https://hololive.hololivepro.com/talents/murasaki-shion/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-second-ayame",
+    "name": "나키리 아야메",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#bb0000]",
+    "birth": "2018-12-13",
+    "debut": "2018-09-03",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/3CeLWGYb6cLUywTJzNt-UpITviNxeGNvtjhIqbV-AIybCqCoFw9onWtg91bjwpqvfEP9mfqIR4Q=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NakiriAyame",
+      "x": "https://x.com/nakiriayame",
+      "hololive": "https://hololive.hololivepro.com/talents/nakiri-ayame/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-second-choco",
+    "name": "유즈키 초코",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#f1c1d1]",
+    "birth": "2018-02-14",
+    "debut": "2018-09-04",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/gv-5tmPSiFipkP01atgnCS6WwdxzUxfermmqGw_UhuDNtRFmbdb2NALcL6rR0LxaM5JX9JhE9g=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@YuzukiChoco",
+      "x": "https://x.com/yuzukichococh",
+      "hololive": "https://hololive.hololivepro.com/talents/yuzuki-choco/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-second-subaru",
+    "name": "오오조라 스바루",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#e2f558]",
+    "birth": "2018-07-02",
+    "debut": "2018-09-16",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k5mjdt1wcbaYCXKwmDpVXmSGtOc-LH3WjIyUHVC4soP28=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@OozoraSubaru",
+      "x": "https://x.com/oozorasubaru",
+      "hololive": "https://hololive.hololivepro.com/talents/oozora-subaru/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-gamers-mio",
+    "name": "오오카미 미오",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "GAMERS"
+    ],
+    "color": "bg-[#00012e]",
+    "birth": "2018-08-20",
+    "debut": "2018-12-07",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/JV8VdQFA7eZk5H1cRxHyIdLKQ5wD6EBywjxLzrne2EpY9LSiVgtapvh0iQA6plVNxdIKNxK0NRU=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@OokamiMio",
+      "x": "https://x.com/ookamimio",
+      "hololive": "https://hololive.hololivepro.com/talents/ookami-mio/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-gamers-okayu",
+    "name": "네코마타 오카유",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "GAMERS"
+    ],
+    "color": "bg-[#ae9bc8]",
+    "birth": "2019-02-22",
+    "debut": "2019-04-06",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/oD8ISaA35737mg-lt5mYSfOIXmjCeHYcSFFpTQn4AVMkqiyzrMle_THvX6NdfSxbjUO6fQ6_wg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NekomataOkayu",
+      "x": "https://x.com/nekomataokayu",
+      "hololive": "https://hololive.hololivepro.com/talents/nekomata-okayu/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-gamers-korone",
+    "name": "이누가미 코로네",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "GAMERS"
+    ],
+    "color": "bg-[#aa544d]",
+    "birth": "2019-10-01",
+    "debut": "2019-04-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nrS6tFctvjyWv1mKzKBIetHJBfpqwHOpvRFc3KU2P_5yc=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@InugamiKorone",
+      "x": "https://x.com/inugamikorone",
+      "hololive": "https://hololive.hololivepro.com/talents/inugami-korone/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-fantasy-pekora",
+    "name": "우사다 페코라",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "Fantasy"
+    ],
+    "color": "bg-[#039be5]",
+    "birth": "2019-01-12",
+    "debut": "2019-07-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/B-5Iau5CJVDiUOeCvCzHiwdkUijqoi2n0tNwfgIv_yDAvMbLHS4vq1IvK2RxL8y69BxTwmPhow=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@UsadaPekora",
+      "x": "https://x.com/usadapekora",
+      "hololive": "https://hololive.hololivepro.com/talents/usada-pekora/"
+    }
+  },
+  {
+    "privacy": "Private",
+    "activity": "Terminated",
+    "id": "hololive-fantasy-rushia",
+    "name": "우루하 루시아",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "Fantasy"
+    ],
+    "color": "bg-[#40e0d0]",
+    "birth": "2019-01-22",
+    "debut": "2019-07-18",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AMLnZu9cOjR_bgBuDzX45gUUMHCDo1HLLiecGY-Y1yPCDg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@UruhaRushia",
+      "x": "https://x.com/uruharushia",
+      "hololive": "https://hololive.hololivepro.com/talents/uruha-rushia/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-fantasy-flare",
+    "name": "시라누이 후레아",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "Fantasy"
+    ],
+    "color": "bg-[#0e4c6e]",
+    "birth": "2019-04-02",
+    "debut": "2019-08-07",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/XGJE8dQHKGyKma2oLZM-oZxF2c5OnQsjQx68tTowiPfh7gI2cHhP8REzXC7exvw2ri5QxFxEA-4=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShiranuiFlare",
+      "x": "https://x.com/shiranuiflare",
+      "hololive": "https://hololive.hololivepro.com/talents/shiranui-flare/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-fantasy-noel",
+    "name": "시로가네 노엘",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "Fantasy"
+    ],
+    "color": "bg-[#f5f5f5] !text-black",
+    "birth": "2019-11-24",
+    "debut": "2019-08-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kIKJPVEqJLs9FNMgdti5WWHtc1t0MwihOlW-ZK90nGUdk=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShiroganeNoel",
+      "x": "https://x.com/shiroganenoel",
+      "hololive": "https://hololive.hololivepro.com/talents/shirogane-noel/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-fantasy-marine",
+    "name": "호쇼 마린",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "Fantasy"
+    ],
+    "color": "bg-[#bb0000]",
+    "birth": "2019-07-30",
+    "debut": "2019-08-11",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/RnFYoR_VkEZZ4OGRJz2cPXem1iRqMNzcGVp5LIxTRqhDu4vqckc83DBrVi2uwxiCPWEmmH6vSJk=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HoushouMarine",
+      "x": "https://x.com/houshoumarine",
+      "hololive": "https://hololive.hololivepro.com/talents/houshou-marine/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-force-kanata",
+    "name": "아마네 카나타",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoForce"
+    ],
+    "color": "bg-[#87cefa]",
+    "birth": "2019-04-22",
+    "debut": "2019-12-27",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/KjtzUgvj7v4socyPBkwZVlRJC9YU7Seka_a2lYf-LuBgc_YXXknzaR--5rbtYR46Q-JAWcR-=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AmaneKanata",
+      "x": "https://x.com/amanekanatach",
+      "hololive": "https://hololive.hololivepro.com/talents/amane-kanata/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-force-coco",
+    "name": "키류 코코",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoForce"
+    ],
+    "color": "bg-[#fd915d]",
+    "birth": "2019-06-17",
+    "debut": "2019-12-28",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AMLnZu8xM8iFAtHMoKUPqKh-0NT7QL6zU06fEgwkIB0D0A=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KiryuCoco",
+      "x": "https://x.com/kiryucoco",
+      "hololive": "https://hololive.hololivepro.com/talents/kiryu-coco/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-force-watame",
+    "name": "츠노마키 와타메",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoForce"
+    ],
+    "color": "bg-[#fef09d]",
+    "birth": "2019-06-06",
+    "debut": "2019-12-29",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/XJYar8ZAQ59ce0nFlf-Dl6V16Dwznu5xfh3XnMW_JE-nCVLHLiRTS-x1gB_eR4_CJY3KDfKxsVo=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TsunomakiWatame",
+      "x": "https://x.com/tsunomakiwatame",
+      "hololive": "https://hololive.hololivepro.com/talents/tsunomaki-watame/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-force-towa",
+    "name": "토코야미 토와",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoForce"
+    ],
+    "color": "bg-[#d63ea7]",
+    "birth": "2020-08-08",
+    "debut": "2020-01-03",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/kF39-I4IfZJOWuGiciawwB-v4M_X9u6_-jxCvAiYSHSRuUS-LdpeWWRHO7c4Pk8sXROBaPl9iMQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TokoyamiTowa",
+      "x": "https://x.com/tokoyamitowa",
+      "hololive": "https://hololive.hololivepro.com/talents/tokoyami-towa/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-force-luna",
+    "name": "히메모리 루나",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoForce"
+    ],
+    "color": "bg-[#fbb0d9]",
+    "birth": "2020-10-10",
+    "debut": "2020-01-04",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/05zupy7ai3DW0mEmY3tSgkb4CGjHadAXG0bs_PSzg09l0_5MInPrG4Bh-ZRlAWcPncOe9cnQkQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HimemoriLuna",
+      "x": "https://x.com/himemoriluna",
+      "hololive": "https://hololive.hololivepro.com/talents/himemori-luna/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-five-lamy",
+    "name": "유키하나 라미",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoFive"
+    ],
+    "color": "bg-[#6bcdf8]",
+    "birth": "2020-11-15",
+    "debut": "2020-08-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nHPsjV8KMncrIzZh7NPGaG8xzAgzN8Vf9YAj12dRN7sCc=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@YukihanaLamy",
+      "x": "https://x.com/yukihanalamy",
+      "hololive": "https://hololive.hololivepro.com/talents/yukihana-lamy/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-five-nene",
+    "name": "모모스즈 네네",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoFive"
+    ],
+    "color": "bg-[#ffb65d]",
+    "birth": "2020-03-02",
+    "debut": "2020-08-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/yQDRxiMIkbHsn7e4s6BCIBCNb3WmiV1myrpo6Lq2-dfCmAn1N47y12mhZg0NOfQMWQMYW4Qm=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MomosuzuNene",
+      "x": "https://x.com/momosuzunene",
+      "hololive": "https://hololive.hololivepro.com/talents/momosuzu-nene/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-five-botan",
+    "name": "시시로 보탄",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoFive"
+    ],
+    "color": "bg-[#e4dedc]",
+    "birth": "2020-09-08",
+    "debut": "2020-08-14",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/WSOgf5zOOFKQN8pQB8VL8R6OSO0j81oGQSSzN22m8mts4VWZSPHDou7II8Lk4JA3OlQL-Iuu=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShishiroBotan",
+      "x": "https://x.com/shishirobotan",
+      "hololive": "https://hololive.hololivepro.com/talents/shishiro-botan/"
+    }
+  },
+  {
+    "privacy": "Private",
+    "activity": "Graduated",
+    "id": "hololive-five-aloe",
+    "name": "마노 알로에",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoFive"
+    ],
+    "color": "bg-[#f38cc4]",
+    "birth": "2020-10-28",
+    "debut": "2020-08-15",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kn-ZxyVgeog23hDauQiCmDNJNtvjGhz-6C_BlU8GasUg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ManoAloe",
+      "x": "https://x.com/manoaloe",
+      "hololive": "https://hololive.hololivepro.com/talents/mano-aloe/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-five-polka",
+    "name": "오마루 폴카",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoFive"
+    ],
+    "color": "bg-[#f8e9cb]",
+    "birth": "2020-01-30",
+    "debut": "2020-08-16",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/42QEdu1EEbblI1N1nLIghEHb38jSbUCLBbSKBcjRf9_uPwN77Md5_iTXsCDkFU480_QEfTHJnQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@OmaruPolka",
+      "x": "https://x.com/omarupolka",
+      "hololive": "https://hololive.hololivepro.com/talents/omaru-polka/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holox-dark",
+    "name": "라플라스 다크니스",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoX"
+    ],
+    "color": "bg-[#936cc6]",
+    "birth": "2021-05-25",
+    "debut": "2021-11-26",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/6Y5lj4DhikLBo0UqIZ1dT3-D3aYXVPbxUgNTyYiyE_Se8AVxkGAn05D3oc1y3whpzDu-CzEQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@LaplusDarknesss",
+      "x": "https://x.com/LaplusDarknesss",
+      "hololive": "https://hololive.hololivepro.com/talents/la-darknesss/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holox-lui",
+    "name": "타카네 루이",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoX"
+    ],
+    "color": "bg-[#7f104c]",
+    "birth": "2021-06-11",
+    "debut": "2021-11-27",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/hoR2TgfGwUZ4mbNY07Ygu88wPLY0JcArmFKZDTwaPOtJmK78gdIg3dmp87NZM8SRBCpxlv02hg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TakaneLui",
+      "x": "https://x.com/takanelui",
+      "hololive": "https://hololive.hololivepro.com/talents/takane-lui/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holox-koyori",
+    "name": "하쿠이 코요리",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoX"
+    ],
+    "color": "bg-[#ffacd3]",
+    "birth": "2021-03-15",
+    "debut": "2021-11-28",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/2PoZqbHNPXXxjPRgtAuDGY_p6use0QRNk2rN0oXPeE9NtrQGuTuD1psw6sCFDGy8fO_3JwjQPxw=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HakuiKoyori",
+      "x": "https://x.com/hakuikoyori",
+      "hololive": "https://hololive.hololivepro.com/talents/hakui-koyori/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Inactive",
+    "id": "hololive-holox-chloe",
+    "name": "사카마타 클로에",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoX"
+    ],
+    "color": "bg-[#f4f4f0] !text-black",
+    "birth": "2021-05-18",
+    "debut": "2021-11-29",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/laCUmozlesp2wZd9k_DCDG_AYgQRGJm0yiL5pigqWAJE1TzYaOXQ6VcfEGacl8L-gpgR07I7HA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SakamataChloe",
+      "x": "https://x.com/sakamatachloe",
+      "hololive": "https://hololive.hololivepro.com/talents/sakamata-chloe/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holox-iroha",
+    "name": "카자마 이로하",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "holoX"
+    ],
+    "color": "bg-[#faefe4]",
+    "birth": "2021-06-18",
+    "debut": "2021-11-30",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/gq-oA6rRB25b8hLDHhsLqcU1ZSmuuEtIDQabDoaZV1NS-rwAzOit4RdQHz5Afh3mN4FwYnPIPg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@kazamairoha",
+      "x": "https://x.com/kazamairohach",
+      "hololive": "https://hololive.hololivepro.com/talents/kazama-iroha/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-area15-risu",
+    "name": "아윤다 리스",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "AREA15"
+    ],
+    "color": "bg-[#b7886f]",
+    "birth": "2020-01-15",
+    "debut": "2020-04-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/8dYniYG0Fm49TBxwOW39wDzM25P3aAU7r-wecNaOz5a3I1t8dsYbS5OPZXFeHYQpmVRrY9KrSg=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AyundaRisu",
+      "x": "https://x.com/ayunda_risu",
+      "hololive": "https://hololive.hololivepro.com/talents/ayunda-risu/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-area15-moona",
+    "name": "무나 호시노바",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "AREA15"
+    ],
+    "color": "bg-[#7c1bde]",
+    "birth": "2020-02-15",
+    "debut": "2020-04-11",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ArbwGFqxm01MKe6qhEnAqIQCro0MUSyI8BVIu-7Ijr3OBw5z86Y1348DTTDFDstWD-uwpIO3=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MoonaHoshinova",
+      "x": "https://x.com/moonahoshinova",
+      "hololive": "https://hololive.hololivepro.com/talents/moona-hoshinova/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-area15-iofi",
+    "name": "아이라니 이오피프틴",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "AREA15"
+    ],
+    "color": "bg-[#f6e9e6]",
+    "birth": "2020-07-15",
+    "debut": "2020-04-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ghhBoD-8O908tlUkF45A49D5jbEOkzYR7dgxweO-sOdtlOvE21BLtVSpn6w4sapj4YEtAVoc=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AiraniIofifteen",
+      "x": "https://x.com/airaniiofifteen",
+      "hololive": "https://hololive.hololivepro.com/talents/airani-iofifteen/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoro-ollie",
+    "name": "쿠레이지 올리",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoro"
+    ],
+    "color": "bg-[#d2042d]",
+    "birth": "2020-10-13",
+    "debut": "2020-12-04",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/fCQ1LUhWHfIGkCLeZl2BG_uQhQ6IqxJ3AJJxFbG6uEpLJ1hlJ2JOoBG7FJiAREeDeEVtwJoZKA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KureijiOllie",
+      "x": "https://x.com/kureijiollie",
+      "hololive": "https://hololive.hololivepro.com/talents/kureiji-ollie/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoro-anya",
+    "name": "아냐 멜핏사",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoro"
+    ],
+    "color": "bg-[#a07e7e]",
+    "birth": "2021-03-12",
+    "debut": "2021-12-05",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/I1hkzp7Vty4M-KkSccRORE32t4cFq2HI2uAB1t4BPlwej6_XJ4eRlpy7NNZ9x4JBnqlkOnGz=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AnyaMelfissa",
+      "x": "https://x.com/anyamelfissa",
+      "hololive": "https://hololive.hololivepro.com/talents/anya-melfissa/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoro-reine",
+    "name": "파볼리아 레이네",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoro"
+    ],
+    "color": "bg-[#efe2e9]",
+    "birth": "2020-09-09",
+    "debut": "2020-12-06",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/gV1Zr_UQCBsmfyqaJhgj46qud_7HkvdqDNobqz-GSY7cQ4GNSltNxAyc1Y1-9HXXvSoORbzc=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@PavoliaReine",
+      "x": "https://x.com/pavoliareine",
+      "hololive": "https://hololive.hololivepro.com/talents/pavolia-reine/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoh3ro-zeta",
+    "name": "베스티아 제타",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoh3ro"
+    ],
+    "color": "bg-[#4e65b1]",
+    "birth": "2022-11-07",
+    "debut": "2022-03-25",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/0pxwGbJZbeMVkF9wGW4FNE2vJERPo0zUkzSEFWj6IHio-uiLWMSJKdjhkqwRkWwDHNu0dXiynw=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@VestiaZeta",
+      "x": "https://x.com/vestiazeta",
+      "hololive": "https://hololive.hololivepro.com/talents/vestia-zeta/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoh3ro-kaela",
+    "name": "카엘라 코발스키아",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoh3ro"
+    ],
+    "color": "bg-[#ec9948]",
+    "birth": "2022-08-30",
+    "debut": "2022-03-26",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/2jGAglj5aTcUWO7WRNfq54KV3ipKblUzxI6fAKSjAfMw6J9Qqb6NbzbJA2i0t4cKgUR7SPdWC_w=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KaelaKovalskia",
+      "x": "https://x.com/kaelakovalskia",
+      "hololive": "https://hololive.hololivepro.com/talents/kaela-kovalskia/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-holoh3ro-kobo",
+    "name": "코보 카나에루",
+    "agency": "Hololive",
+    "nation": "ID",
+    "generation": [
+      "holoh3ro"
+    ],
+    "color": "bg-[#00add0]",
+    "birth": "2022-12-12",
+    "debut": "2022-03-27",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/XRCP2PC-lvvielp04Eq8KyBzgd3_bFc_DNfptN5s-ftd1v6SadGuMChY6Jm3elaqaK7xwE1B=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KoboKanaeru",
+      "x": "https://x.com/kobokanaeru",
+      "hololive": "https://hololive.hololivepro.com/talents/kobo-kanaeru/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-myth-calli",
+    "name": "모리 칼리오페",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Myth"
+    ],
+    "color": "bg-[#f090a6]",
+    "birth": "2020-04-04",
+    "debut": "2020-09-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ZZuzZBS3JHrZz49K3ApCYQo1NQLhN3ApfW0R9hAaIfCLMfx5YTL51bOgJv0zk6Ikdngmmn0G=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MoriCalliope",
+      "x": "https://x.com/moricalliope",
+      "hololive": "https://hololive.hololivepro.com/talents/mori-calliope/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-myth-kiara",
+    "name": "타카나시 키아라",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Myth"
+    ],
+    "color": "bg-[#ff7f00]",
+    "birth": "2020-07-06",
+    "debut": "2020-09-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/vnzn_RiKneABPPnp1-0SO4IAZQRXqVsL5RNDQYGR9GhT-Flm47vM4UJeyGfn4U_gteKqJMBwNA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TakanashiKiara",
+      "x": "https://x.com/takanashikiara",
+      "hololive": "https://hololive.hololivepro.com/talents/takanashi-kiara/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Inactive",
+    "id": "hololive-myth-ame",
+    "name": "왓슨 아멜리아",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Myth"
+    ],
+    "color": "bg-[#f9db92]",
+    "birth": "2020-01-06",
+    "debut": "2020-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/WrANARkFwg4mlLa7SonZpwhS9_wiepSBhVGH90pIaXQsKCoBNiu3zyWVqW3nfBlbLTgOiOFO=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@WatsonAmelia",
+      "x": "https://x.com/watsonameliaen",
+      "hololive": "https://hololive.hololivepro.com/talents/watson-amelia/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-myth-ina",
+    "name": "니노마에 이나니스",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Myth"
+    ],
+    "color": "bg-[#695882]",
+    "birth": "2020-05-20",
+    "debut": "2020-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/hJ45UDEa_rKtqxjNcIcYYJ_3eBvl9Jj2H-gXHBwNDwKOcSvDLjSwgOVbU9tEbUQmpGnyGwQFLQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NinomaeInanis",
+      "x": "https://x.com/ninomaeinanis",
+      "hololive": "https://hololive.hololivepro.com/talents/ninomae-inanis/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-myth-gura",
+    "name": "가우르 구라",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Myth"
+    ],
+    "color": "bg-[#0097ff]",
+    "birth": "2020-06-20",
+    "debut": "2020-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/6BCfAqi9yIpZbHLbw9BAWySvB3XZf9r8jFqudO5nSOsHoGzLhlKrm1M1uuMCRabi_pXGDzl7=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@GawrGura",
+      "x": "https://x.com/gawrgura",
+      "hololive": "https://hololive.hololivepro.com/talents/gawr-gura/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-promise-irys",
+    "name": "IRyS",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#8f00ff]",
+    "birth": "2021-03-07",
+    "debut": "2021-07-11",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/zztv3u0fMtIbGu5nLjKPTwR_8-U0nSq80kmWW0xBpc42tA6dFHlDb_TG3VjSPLNFBuAIZtaFrw=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@IRyS",
+      "x": "https://x.com/irys_en",
+      "hololive": "https://hololive.hololivepro.com/talents/irys/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-promise-baelz",
+    "name": "하코스 벨즈",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#e5443c]",
+    "birth": "2021-02-29",
+    "debut": "2021-08-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/sFBVGkudEnu_MCH23nJdS2oTnOzd9M7e6Mgki5JBhbj4PnjWGgG2hNmW2Vozw5rr8-K0s-DpaPs=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HakosBaelz",
+      "x": "https://x.com/hakosbaelz",
+      "hololive": "https://hololive.hololivepro.com/talents/hakos-baelz/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-promise-kronii",
+    "name": "오로 크로니",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#515671]",
+    "birth": "2021-03-14",
+    "debut": "2021-08-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/XxF6c2VtpdbRdLcldz5jp05FQY_JTfOXeVd8osfAZsxODIanpt0ymcn_6nitwydHNGek46cfZ04=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@OuroKronii",
+      "x": "https://x.com/ourokronii",
+      "hololive": "https://hololive.hololivepro.com/talents/ouro-kronii/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-promise-fauna",
+    "name": "세레스 파우나",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#84b48a]",
+    "birth": "2021-03-21",
+    "debut": "2021-08-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.googleusercontent.com/TxZ0xm54BKwYJGEoMPda7gK5iPu7Eh0CxLPM4EU9blg4m6ATy5d8NtwBVSOOZFbRdB67PtUf=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@CeresFauna",
+      "x": "https://x.com/ceresfauna",
+      "hololive": "https://hololive.hololivepro.com/talents/ceres-fauna/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-promise-mumei",
+    "name": "나나시 무메이",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#bfad9d]",
+    "birth": "2021-08-04",
+    "debut": "2021-08-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ufO7pGRu0vUfA2FLPz7yN517i8wOYxAdcxB9nSTKKfiKhjec0ulSmwWmRA00KqVpOTIesgXhMA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NanashiMumei",
+      "x": "https://x.com/nanashimumei_en",
+      "hololive": "https://hololive.hololivepro.com/talents/nanashi-mumei/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-council-sana",
+    "name": "츠쿠모 사나",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Promise"
+    ],
+    "color": "bg-[#cf946b]",
+    "birth": "2021-06-10",
+    "debut": "2021-08-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/bQ_VNhq6yY4PuswimicflR3TqdKul27xxDwLpf-dLuSBX77R2bjmw2XWfJnZo0ShOLaylHHZybw=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TsukumoSana",
+      "x": "https://x.com/tsukumosana",
+      "hololive": "https://hololive.hololivepro.com/talents/tsukumo-sana/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-advent-shiori",
+    "name": "시오리 노벨라",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Advent"
+    ],
+    "color": "bg-[#624e74]",
+    "birth": "2023-05-02",
+    "debut": "2023-07-30",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/q23ZTL-eIurUV4sMNtq5pJpFXWKI7dr-XuScFGVtSiDhTR_jrs4v1BpsWX1WP51sP4jjlmA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShioriNovella",
+      "x": "https://x.com/shiorinovella",
+      "hololive": "https://hololive.hololivepro.com/talents/shiori-novella/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-advent-bijou",
+    "name": "코세키 비쥬",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Advent"
+    ],
+    "color": "bg-[#9e74e0]",
+    "birth": "2023-04-14",
+    "debut": "2023-07-30",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/Wk5Mbh-5z_dbHTp7Hyz7OSd70Cz4GknlZOqiI2J_sIsnbm_YjWN2vb39XyrXBYj-uiMsOi-95w=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KosekiBijou",
+      "x": "https://x.com/kosekibijou",
+      "hololive": "https://hololive.hololivepro.com/talents/koseki-bijou/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-advent-nerisa",
+    "name": "네리사 레이븐크로프트",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Advent"
+    ],
+    "color": "bg-[#423e3f]",
+    "birth": "2023-11-21",
+    "debut": "2023-07-31",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/V1Ow-KEzUUTOpE6dp3oQzxRAH1t-zwkfnlG8lGG6TbJ5SLPyfNXCSH3xAGVmaDEZfNA4xe4kJQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@NerissaRavencroft",
+      "x": "https://x.com/nerissa_en",
+      "hololive": "https://hololive.hololivepro.com/talents/nerissa-ravencroft/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-advent-fuwawa",
+    "name": "후와와 어비스가드",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Advent"
+    ],
+    "color": "bg-[#f19bc0]",
+    "birth": "2023-02-01",
+    "debut": "2023-07-31",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/eC6k63zvyZma-t4NwtxhKXaP7smdQuXM6KA9r8i-ZLxnfSh5ngfAPibEAwtbFy4QEGnt_lY6lA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@FUWAMOCOch",
+      "x": "https://x.com/fuwamoco_en",
+      "hololive": "https://hololive.hololivepro.com/talents/fuwamoco/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-advent-mococo",
+    "name": "모코코 어비스가드",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Advent"
+    ],
+    "color": "bg-[#c9ddff]",
+    "birth": "2023-02-02",
+    "debut": "2023-07-31",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/eC6k63zvyZma-t4NwtxhKXaP7smdQuXM6KA9r8i-ZLxnfSh5ngfAPibEAwtbFy4QEGnt_lY6lA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@FUWAMOCOch",
+      "x": "https://x.com/fuwamoco_en",
+      "hololive": "https://hololive.hololivepro.com/talents/fuwamoco/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-justice-liz",
+    "name": "엘리자베스 로즈 블러드플레임",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Justice"
+    ],
+    "color": "bg-[#efafa9]",
+    "birth": "2024-04-25",
+    "debut": "2024-06-22",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/1aoKeoCGzuD7XK2U8nUIHfpynIOLecHxF7Adh09XshlrL9kne2uKGOllFcoA2iXBVVe51_V6E48=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@holoen_erbloodflame",
+      "x": "https://x.com/ERBloodflame",
+      "hololive": "https://hololive.hololivepro.com/talents/elizabeth-rose-bloodflame/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-justice-gigi",
+    "name": "지지 무린",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Justice"
+    ],
+    "color": "bg-[#fff2ea] !text-black",
+    "birth": "2024-10-18",
+    "debut": "2024-06-22",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/diUmYP_TigPwQp73EBiH5OsynlqbortkAHwOGOELhw66WiivSI5YHJHpNH7vO7nFPe8K0nh8OzA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@holoen_gigimurin",
+      "x": "https://x.com/gigimurin",
+      "hololive": "https://hololive.hololivepro.com/talents/gigi-murin/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-justice-cece",
+    "name": "세실리아 이머그린",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Justice"
+    ],
+    "color": "bg-[#9bfda8]",
+    "birth": "2024-11-11",
+    "debut": "2024-06-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/sSuJylnDA4Si69bKWVzwUhrOhgIkBCzGE6DHgDyHCJux8TKi7WU8GyKaKZHEN0a3QG7s2yJ399g=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@holoen_ceciliaimmergreen",
+      "x": "https://x.com/ceciliaimgreen",
+      "hololive": "https://hololive.hololivepro.com/talents/cecilia-immergreen/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-justice-raora",
+    "name": "라오라 판테라",
+    "agency": "Hololive",
+    "nation": "EN",
+    "generation": [
+      "Justice"
+    ],
+    "color": "bg-[#ffdaf1]",
+    "birth": "2024-05-11",
+    "debut": "2024-06-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/HKYI1ENbRIVyDgLVtpxOKyLAOEdOHWH__-JQu6Kj2dq0S9U-wTccKoZT0-4DBd21O0Cpo6NnlA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@holoen_raorapanthera",
+      "x": "https://x.com/raorapanthera",
+      "hololive": "https://hololive.hololivepro.com/talents/raora-panthera/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "hololive-regloss-ao",
+    "name": "히오도시 아오",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "ReGLOSS"
+    ],
+    "color": "bg-[#1d3466]",
+    "birth": "2023-02-27",
+    "debut": "2023-09-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/nVC4JesCnpLsaI14cM-c3PSecCq9MvnSiLk4V-MuLrY_OL9UYRXnXFUUUy-bCn4iub7j4V0ZOA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HiodoshiAo",
+      "x": "https://x.com/hiodoshiao",
+      "hololive": "https://hololive.hololivepro.com/talents/hiodoshi-ao/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-regloss-kanade",
+    "name": "오토노세 카나데",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "ReGLOSS"
+    ],
+    "color": "bg-[#fee7b5]",
+    "birth": "2023-04-20",
+    "debut": "2023-09-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/3Naw3X40CVtAsDMP8SFCPIpsfVjP2iUID4oAF8PJgA1ob4akPZ_SQC3LlWAya_kE2INeaLtHUQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@OtonoseKanade",
+      "x": "https://x.com/otonosekanade",
+      "hololive": "https://hololive.hololivepro.com/talents/otonose-kanade/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-regloss-ririka",
+    "name": "이치조 리리카",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "ReGLOSS"
+    ],
+    "color": "bg-[#f47daa]",
+    "birth": "2023-05-12",
+    "debut": "2023-09-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/JhTtQGtkAfXG5XwH3Adzu9Kl8DBTRElKxHFvWop0Z6J2ndAEJfXfDaU1mLUaBsiAjW_RnXBkOQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@IchijouRirika",
+      "x": "https://x.com/ichijouririka",
+      "hololive": "https://hololive.hololivepro.com/talents/ichijou-ririka/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-regloss-raden",
+    "name": "주우후테이 라덴",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "ReGLOSS"
+    ],
+    "color": "bg-[#3b7c72]",
+    "birth": "2023-02-04",
+    "debut": "2023-09-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/I3u3NWX2xNjmhVDFm7K8oLn1vZKgzZyyZ2X4_ADINsyLLXv-a2VKLXHO_uHYCKXgVSJdkazjbw=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@JuufuuteiRaden",
+      "x": "https://x.com/juufuuteiraden",
+      "hololive": "https://hololive.hololivepro.com/talents/juufuutei-raden/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-regloss-hajime",
+    "name": "토도로키 하지메",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "ReGLOSS"
+    ],
+    "color": "bg-[#b6b5ff]",
+    "birth": "2023-06-07",
+    "debut": "2023-09-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/6vJDLc-py0cRcuDAgukgsE0SXbuia7AupgIuofdQCAidvdT_fcoy0ib6ssKI7rQO_iZO0Tb40Q=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TodorokiHajime",
+      "x": "https://x.com/todoroki_hajime",
+      "hololive": "https://hololive.hololivepro.com/talents/todoroki-hajime/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-flowglow-riona",
+    "name": "이사키 리오나",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "FLOW GLOW"
+    ],
+    "color": "bg-[#fe3480]",
+    "birth": "2024-05-29",
+    "debut": "2024-11-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/Nd6K_cman-Bdkl_pv4_3UNpijyb7t5RXjhsso5IreKu0pwigFrc2f5KIM9aGrciqYeHZoJwVUDE=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@IsakiRiona",
+      "x": "https://x.com/isakiriona",
+      "hololive": "https://hololive.hololivepro.com/talents/isaki-riona/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-flowglow-niko",
+    "name": "코가네이 니코",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "FLOW GLOW"
+    ],
+    "color": "bg-[#f58017]",
+    "birth": "2024-07-25",
+    "debut": "2024-11-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/bEDo7y7rywqDZpSqS7StN3vxPg4YPEfh_faAf2CENKsk4L9SgrsU0UeClvH-nsPq1i5xNFM89Q=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KoganeiNiko",
+      "x": "https://x.com/koganeiniko",
+      "hololive": "https://hololive.hololivepro.com/talents/koganei-niko/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-flowglow-su",
+    "name": "미즈미야 스우",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "FLOW GLOW"
+    ],
+    "color": "bg-[#71e5ff]",
+    "birth": "2024-06-16",
+    "debut": "2024-11-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/iATADgRHFUjwjw_IBRN_G_MN4zsQ6UEHHibOroZhTKQuxj6So1oFIm4EthlZF_Iv73UnkGm4ZuY=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MizumiyaSu",
+      "x": "https://x.com/mizumiya_su",
+      "hololive": "https://hololive.hololivepro.com/talents/mizumiya-su/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-flowglow-chiha",
+    "name": "린도 치하야",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "FLOW GLOW"
+    ],
+    "color": "bg-[#37baba]",
+    "birth": "2024-07-08",
+    "debut": "2024-11-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/VW2sZveoSaP-ZrCVPqNdM57LyRWIaTAVpSeWjcWScm3v1lqHqgNL2_bKZSX1jvuKBDehi0fFPQ=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@RindoChihaya",
+      "x": "https://x.com/rindochihaya",
+      "hololive": "https://hololive.hololivepro.com/talents/rindo-chihaya/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-flowglow-vivi",
+    "name": "키키라라 비비",
+    "agency": "Hololive",
+    "nation": "DEV_IS",
+    "generation": [
+      "FLOW GLOW"
+    ],
+    "color": "bg-[#ff90cc]",
+    "birth": "2024-08-27",
+    "debut": "2024-11-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/1gNTfXSUE6ua7RJw0F-zV9kzFiSfQG4F2Nuj4_zUFfbDEXfbZUxki8kmOfZagS9n4EdxAZ9_-A=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KikiraraVivi",
+      "x": "https://x.com/kikiraravivi",
+      "hololive": "https://hololive.hololivepro.com/talents/kikirara-vivi/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-asobi-mela",
+    "name": "아치치 메라",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "ASOBI★MAWARITAI!"
+    ],
+    "color": "bg-gradient-to-br from-[#939dff] to-[#9defed]",
+    "birth": "2026-04-16",
+    "debut": "2026-09-24",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AchichiMela",
+      "x": "https://x.com/achichi_mela",
+      "hololive": "https://hololive.hololivepro.com/talents/achichi-mela/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-asobi-sopia",
+    "name": "소라시나 소피아",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "ASOBI★MAWARITAI!"
+    ],
+    "color": "bg-gradient-to-br from-[#7b85ff] to-[#fffe03]",
+    "birth": "2026-06-13",
+    "debut": "2026-09-24",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SorashinaSopia",
+      "x": "https://x.com/sorashina_sopia",
+      "hololive": "https://hololive.hololivepro.com/talents/sorashina-sopia/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-asobi-tsuzuri",
+    "name": "스즈나 츠즈리",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "ASOBI★MAWARITAI!"
+    ],
+    "color": "bg-gradient-to-br from-[#bb1f25] to-[#ffeecf]",
+    "birth": "2026-06-28",
+    "debut": "2026-09-25",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SuzunaTsuzuri",
+      "x": "https://x.com/suzuna_tsuzuri",
+      "hololive": "https://hololive.hololivepro.com/talents/suzuna-tsuzuri/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "hololive-asobi-kyoko",
+    "name": "하쿠토 쿄코",
+    "agency": "Hololive",
+    "nation": "JP",
+    "generation": [
+      "ASOBI★MAWARITAI!"
+    ],
+    "color": "bg-[#ff862e]",
+    "birth": "2026-05-08",
+    "debut": "2026-09-25",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HyakutoKyoko",
+      "x": "https://x.com/hyakuto_kyoko",
+      "hololive": "https://hololive.hololivepro.com/talents/hyakuto-kyoko/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-mito",
+    "name": "츠키노 미토",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#E43F3B]",
+    "birth": "2018-09-24",
+    "debut": "2018-02-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/hxux-a8Xfr0O0_Age9LPgRfnVwsXD1SRT-zmNIyr_0ked6CWIKPKxvKzyOfH0tLKPUEPpL-MvA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@TsukinoMito",
+      "x": "https://twitter.com/MitoTsukino",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/mito-tsukino"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-kaede",
+    "name": "히구치 카에데",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#FBAF71]",
+    "birth": "2018-00-00",
+    "debut": "2018-02-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@HiguchiKaede",
+      "x": "https://twitter.com/HiguchiKaede",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/kaede-higuchi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-rin",
+    "name": "시즈카 린",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#745399]",
+    "birth": "2018-08-28",
+    "debut": "2018-02-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShizukaRin",
+      "x": "https://twitter.com/ShizuRin23",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/rin-shizuka"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-elu",
+    "name": "에루",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#E2364F]",
+    "birth": "2018-01-24",
+    "debut": "2018-02-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Elu",
+      "x": "https://twitter.com/Elu_World",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/elu"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-hajime",
+    "name": "시부야 하지메",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#D7FAD7]",
+    "birth": "2018-05-05",
+    "debut": "2018-02-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@ShibuyaHajime",
+      "x": "https://twitter.com/sibuya_hajime",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/hajime-shibuya"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-first-moira",
+    "name": "모이라",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#91ABD0]",
+    "birth": "2018-02-10",
+    "debut": "2018-02-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Moira",
+      "x": "https://twitter.com/Moiramoimoimoi",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/moira"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "nijisanji-first-aki",
+    "name": "스즈야 아키",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#F2F9C3]",
+    "birth": "2018-11-28",
+    "debut": "2018-02-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SuzuyaAki",
+      "x": "https://twitter.com/aki_suzuya",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/aki-suzuya"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "nijisanji-first-chihiro",
+    "name": "유우키 치히로",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "1기생"
+    ],
+    "color": "bg-[#7BB3EE]",
+    "birth": "2018-07-16",
+    "debut": "2018-02-09",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Yuki_Chihi",
+      "x": "https://twitter.com/Chihiro_yuki23",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/chihiro-yuki"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-gilzaren",
+    "name": "길자렌 3세",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#002FA7]",
+    "birth": "2018-06-06",
+    "debut": "2018-03-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Gilzaren_III",
+      "x": "https://twitter.com/Gilzaren_III",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/gilzaren-iii"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-mugi",
+    "name": "이에나가 무기",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#FF899D]",
+    "birth": "2003-11-07",
+    "debut": "2018-03-12",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@IenagaMugi",
+      "x": "https://twitter.com/mugimugi_23",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/mugi-ienaga"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "nijisanji-second-utako",
+    "name": "스즈카 우타코",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#FA4F62]",
+    "birth": "2018-02-24",
+    "debut": "2018-03-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@SuzukaUtako",
+      "x": "https://twitter.com/suzukautako",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/utako-suzuka"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-gaku",
+    "name": "후시미 가쿠",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#FFCB5B]",
+    "birth": "1999-10-05",
+    "debut": "2018-03-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@FushimiGaku",
+      "x": "https://twitter.com/gaku_fushimi",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/gaku-fushimi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-ichigo",
+    "name": "우시미 이치고",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#FFCACE]",
+    "birth": "2018-04-15",
+    "debut": "2018-03-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@UsamiIchigo",
+      "x": "https://twitter.com/usuigo2525",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/ichigo-usami"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-alice",
+    "name": "모노노베 아리스",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#81D4E2]",
+    "birth": "2018-11-16",
+    "debut": "2018-03-14",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MononobeAlice",
+      "x": "https://twitter.com/AliceMononobe",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/alice-mononobe"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-toya",
+    "name": "켄모치 토우야",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#A590AF]",
+    "birth": "2018-08-22",
+    "debut": "2018-03-14",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@KenmochiToya",
+      "x": "https://twitter.com/rei_Toya_rei",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/toya-kenmochi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-kazaki",
+    "name": "모리나카 카자키",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#C8F39A]",
+    "birth": "2018-05-23",
+    "debut": "2018-03-15",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@MorinakaKazaki",
+      "x": "https://twitter.com/KazakiMorinaka",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/kazaki-morinaka"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-tamaki",
+    "name": "후미노 타마키",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#EBDDB4]",
+    "birth": "2018-00-00",
+    "debut": "2018-03-16",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@FuminoTamaki",
+      "x": "https://twitter.com/nekokan_chu",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/tamaki-fumino"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-second-riri",
+    "name": "유우히 리리",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "2기생"
+    ],
+    "color": "bg-[#BFFFFF]",
+    "birth": "2018-01-21",
+    "debut": "2018-03-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@YuuhiRiri",
+      "x": "https://twitter.com/Yuuhi_Riri",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/riri-yuuhi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-sanbaka-lize",
+    "name": "리제 헬레스타",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "산바카"
+    ],
+    "color": "bg-[#42FFFF]",
+    "birth": "2019-05-25",
+    "debut": "2019-03-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/4l4itq_UUNzlOrU1ZYvi9HtvgGooUD4ez9G_HV9dVo-igpzXjv0RqZIFEIRbFY8s9uq4CAIY=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@LizeHelesta",
+      "x": "https://twitter.com/Lize_Helesta",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/lize-helesta"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-sanbaka-amge",
+    "name": "안쥬 카트리나",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "산바카"
+    ],
+    "color": "bg-[#C83C35]",
+    "birth": "2019-09-30",
+    "debut": "2019-03-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_liDbr1ofzknDCW8S3ChEFTci-PGATj8zCJ1pRWlomUCWo=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AngeKatrina",
+      "x": "https://twitter.com/Ange_Katrina_",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/ange-katrina"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "nijisanji-sanbaka-toko",
+    "name": "이누이 토코",
+    "agency": "Nijisanji",
+    "nation": "JP",
+    "generation": [
+      "산바카"
+    ],
+    "color": "bg-[#92F3A4]",
+    "birth": "2019-09-09",
+    "debut": "2019-03-23",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/mAVvYycYugOwsRena2BMCbGTYN7Saf3gv5Q9t38eqv_abA7djd-0WEPfRlqrzl8T4QWduoWtgA=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@InuiToko",
+      "x": "https://twitter.com/inui_toko",
+      "nijisanji": "https://www.nijisanji.jp/talents/l/toko-inui"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "stelive-mystic-kanna",
+    "name": "아이리 칸나",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Mystic"
+    ],
+    "color": "bg-[#373584]",
+    "birth": "2022-12-02",
+    "debut": "2022-08-20",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/f722959d1b8e651bd56209b343932c01",
+      "youtube": "https://www.youtube.com/@AiriKanna",
+      "x": "https://x.com/airikannaKR",
+      "cafeNaver": "https://cafe.naver.com/stellive"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-everys-yuni",
+    "name": "아야츠노 유니",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Everys"
+    ],
+    "color": "bg-[#857fd8]",
+    "birth": "2022-05-21",
+    "debut": "2022-08-20",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/45e71a76e949e16a34764deb962f9d9f",
+      "youtube": "https://www.youtube.com/@AyatsunoYuni",
+      "x": "https://x.com/AyatsunoYuni",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/yuni"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-everys-huya",
+    "name": "사키하네 후야",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Everys"
+    ],
+    "color": "bg-[#8166a1]",
+    "birth": "2025-07-07",
+    "debut": "2025-09-20",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/36ddb9bb4f17593b60f1b63cec86611d",
+      "youtube": "https://www.youtube.com/@Sakihanechannel",
+      "x": "https://x.com/SakihaneHuya",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/huya"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-universe-lize",
+    "name": "아카네 리제",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Universe"
+    ],
+    "color": "bg-[#971b2f]",
+    "birth": "2023-10-01",
+    "debut": "2023-06-11",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/4325b1d5bbc321fad3042306646e2e50",
+      "youtube": "https://www.youtube.com/@AkaneLize",
+      "x": "https://x.com/AkaneLize",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/lize"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-universe-hina",
+    "name": "시라유키 히나",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Universe"
+    ],
+    "color": "bg-[#f2dcbf]",
+    "birth": "2023-01-05",
+    "debut": "2023-06-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/b044e3a3b9259246bc92e863e7d3f3b8",
+      "youtube": "https://www.youtube.com/@ShirayukiHina",
+      "x": "https://x.com/ShirayukiHina_",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/hina"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-universe-mashiro",
+    "name": "네네코 마시로",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Universe"
+    ],
+    "color": "bg-[#25282a]",
+    "birth": "2023-02-22",
+    "debut": "2023-06-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/4515b179f86b67b4981e16190817c580",
+      "youtube": "https://www.youtube.com/@neneko_mashiro",
+      "x": "https://x.com/NenekoMashiro",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/mashiro"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-universe-tabi",
+    "name": "아라하시 타비",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Universe"
+    ],
+    "color": "bg-[#9adaff]",
+    "birth": "2023-09-07",
+    "debut": "2023-06-11",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/a6c4ddb09cdb160478996007bff35296",
+      "youtube": "https://www.youtube.com/@arahashitabi",
+      "x": "https://x.com/ArahashiTabi",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/tabi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-cliche-rin",
+    "name": "아오쿠모 린",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Cliché"
+    ],
+    "color": "bg-[#2b66c0]",
+    "birth": "2024-05-03",
+    "debut": "2024-05-18",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/516937b5f85cbf2249ce31b0ad046b0f",
+      "youtube": "https://www.youtube.com/@AokumoRin",
+      "x": "https://x.com/AokumoRin",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/rin"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-cliche-shibuki",
+    "name": "텐코 시부키",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Cliché"
+    ],
+    "color": "bg-[#f1e4ff] !text-black",
+    "birth": "2024-03-21",
+    "debut": "2024-05-18",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/64d76089fba26b180d9c9e48a32600d9",
+      "youtube": "https://www.youtube.com/@TenkoShibuki",
+      "x": "https://x.com/TenkoShibuki",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/shibuki"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-cliche-riko",
+    "name": "유즈하 리코",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Cliché"
+    ],
+    "color": "bg-[#a6d0a6]",
+    "birth": "2024-04-13",
+    "debut": "2024-05-19",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/8fd39bb8de623317de90654718638b10",
+      "youtube": "https://www.youtube.com/@YuzuhaRiko",
+      "x": "https://x.com/YuzuhaRiko",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/riko"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-cliche-nana",
+    "name": "하나코 나나",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "Cliché"
+    ],
+    "color": "bg-[#df7685]",
+    "birth": "2024-08-07",
+    "debut": "2024-05-19",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/4d812b586ff63f8a2946e64fa860bbf5",
+      "youtube": "https://www.youtube.com/@HanakoNana",
+      "x": "https://x.com/HanakoNana_",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/nana"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-abyss-toa",
+    "name": "시즈키 토아",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "ABYSS"
+    ],
+    "color": "bg-[#513661]",
+    "birth": "2026-11-22",
+    "debut": "2026-10-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/2299fad4bebb504b0978e1ec08b2f7d3",
+      "youtube": "https://www.youtube.com/@ShizukiToa",
+      "x": "https://x.com/ShizukiToa_",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/toa"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-abyss-rang",
+    "name": "코가네 랑",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "ABYSS"
+    ],
+    "color": "bg-[#c29730]",
+    "birth": "2026-08-22",
+    "debut": "2026-10-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/c657aa3592260a2b59669a72ec151936",
+      "youtube": "https://www.youtube.com/@coganerang",
+      "x": "https://x.com/CoganeRang",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/rang"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-abyss-hiyori",
+    "name": "하나요 히요리",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "ABYSS"
+    ],
+    "color": "bg-[#f99abd]",
+    "birth": "2026-03-31",
+    "debut": "2026-10-18",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/49d2c3cf8f0b2843d934ec15e82bb54c",
+      "youtube": "https://www.youtube.com/@HanayoHiyori",
+      "x": "https://x.com/HanayoHiyori",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/hiyori"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "stelive-abyss-mary",
+    "name": "토키노 메리",
+    "agency": "Stelive",
+    "nation": "KR",
+    "generation": [
+      "ABYSS"
+    ],
+    "color": "bg-[#eed06f]",
+    "birth": "2026-06-13",
+    "debut": "2026-10-18",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/792acf9ca28b42918710327e14b06b68",
+      "youtube": "https://www.youtube.com/@TokinoMaryChannel",
+      "x": "https://x.com/TokinoMary",
+      "cafeNaver": "https://cafe.naver.com/stellive",
+      "stellive": "https://stellive.me/mary"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-honeyz-churros",
+    "name": "허니츄러스",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#ffd8d9]",
+    "birth": "2000-03-04",
+    "debut": "2023-01-07",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/c0d9723cbb75dc223c6aa8a9d4f56002",
+      "youtube": "https://www.youtube.com/@Honey__Churros",
+      "x": "https://x.com/honeychurros1",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-honeyz-aya",
+    "name": "아야",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#d1afe3]",
+    "birth": "2003-04-13",
+    "debut": "2024-01-21",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/abe8aa82baf3d3ef54ad8468ee73e7fc",
+      "youtube": "https://www.youtube.com/@AyaUke_Projecti",
+      "x": "https://x.com/AyaUke_V",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-honeyz-yui",
+    "name": "담유이",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#b7e8ff]",
+    "birth": "2001-09-21",
+    "debut": "2024-01-20",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/b82e8bc2505e37156b2d1140ba1fc05c",
+      "youtube": "https://www.youtube.com/@DamYui_Projecti",
+      "x": "https://x.com/damyui_",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-honeyz-dddd",
+    "name": "디디디용",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#ffbf00]",
+    "birth": "2002-06-09",
+    "debut": "2024-01-21",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/798e100206987b59805cfb75f927e965",
+      "youtube": "https://www.youtube.com/@DDDDragon_Projecti",
+      "x": "https://x.com/DDDDragon_",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-honeyz-ohwayo",
+    "name": "오화요",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#8c8c8c]",
+    "birth": "2024-12-02",
+    "debut": "2024-01-20",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/65a53076fe1a39636082dd6dba8b8a4b",
+      "youtube": "https://www.youtube.com/@Ohwayo_Projecti",
+      "x": "https://x.com/oi52ohighyo",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Private",
+    "activity": "Terminated",
+    "id": "projecti-honeyz-mangnae",
+    "name": "망내",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "HONEYZ"
+    ],
+    "color": "bg-[#1f1e24]",
+    "birth": "2003-07-25",
+    "debut": "2024-01-21",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/bd07973b6021d72512240c01a386d5c9",
+      "youtube": "https://www.youtube.com/@MangNae_Projecti",
+      "x": "https://x.com/Mang_nae_",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-acaxia-popopopo",
+    "name": "포포포포",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "ACAXIA"
+    ],
+    "color": "bg-[#afcdf9]",
+    "birth": "2004-04-04",
+    "debut": "2025-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/3e3781d3bd20dadc2f6f6d5d30091195",
+      "youtube": "https://www.youtube.com/@POPOPOPO_Projecti",
+      "x": "https://x.com/POx4_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-acaxia-mone",
+    "name": "비올레타 모네",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "ACAXIA"
+    ],
+    "color": "bg-[#f0abf8]",
+    "birth": "2004-11-18",
+    "debut": "2025-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/5c897b3e639045ca6e314bbaff991f73",
+      "youtube": "https://www.youtube.com/@VioletaMone_Projecti",
+      "x": "https://x.com/Mone_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-acaxia-rose",
+    "name": "블레어 로즈",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "ACAXIA"
+    ],
+    "color": "bg-[#da1017]",
+    "birth": "2005-12-29",
+    "debut": "2025-09-13",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/dae2de8eaa005a59163f2e4c045e1aa1",
+      "youtube": "https://www.youtube.com/@BlaireRose_Projecti",
+      "x": "https://x.com/Rose_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-acaxia-hasiyo",
+    "name": "하시요",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "ACAXIA"
+    ],
+    "color": "bg-[#c4c1d4]",
+    "birth": "2000-05-03",
+    "debut": "2025-09-14",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/b33c957eac9335d38e4043c3dca97675",
+      "youtube": "https://www.youtube.com/@HaSiyo_Projecti",
+      "x": "https://x.com/HaSiyo_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-acaxia-ryusiho",
+    "name": "류시호",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "ACAXIA"
+    ],
+    "color": "bg-[#ffe1a9]",
+    "birth": "2002-05-25",
+    "debut": "2025-09-14",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/f36320c432d9f06095ce2cfbbf681c26",
+      "youtube": "https://www.youtube.com/@RyuSiho_Projecti",
+      "x": "https://x.com/Siho_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-lymslt-ziyu",
+    "name": "지유",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "LYMSLT"
+    ],
+    "color": "bg-[#3c8355]",
+    "birth": "2026-06-16",
+    "debut": "2026-12-05",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/d49ea46669f01de0bad6dbeb197c14fd",
+      "youtube": "https://www.youtube.com/@Ziyu_Projecti",
+      "x": "https://x.com/Ziyu_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-lymslt-rin",
+    "name": "채린",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "LYMSLT"
+    ],
+    "color": "bg-[#fec3c9]",
+    "birth": "2026-08-18",
+    "debut": "2026-12-05",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/10c977b83435df8a3f216b4f81e6bf13",
+      "youtube": "https://www.youtube.com/@Chaerin_Projecti",
+      "x": "https://x.com/Rin_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-lymslt-kaya",
+    "name": "카야",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "LYMSLT"
+    ],
+    "color": "bg-[#4266c6]",
+    "birth": "2026-07-17",
+    "debut": "2026-12-05",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/ddcb26d75f28402d77bfc943c4aed575",
+      "youtube": "https://www.youtube.com/@Kaya_Projecti",
+      "x": "https://x.com/kaya_projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "projecti-lymslt-oo",
+    "name": "영영",
+    "agency": "ProjectI",
+    "nation": "KR",
+    "generation": [
+      "LYMSLT"
+    ],
+    "color": "bg-[#fdf2b4]",
+    "birth": "2026-10-10",
+    "debut": "2026-12-05",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/933988403fe8a6b724920aee3e190dfe",
+      "youtube": "https://www.youtube.com/@YOUNGYOUNG_Projecti",
+      "x": "https://x.com/Young_Projecti",
+      "cafeNaver": "https://cafe.naver.com/projectiofficial"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-prelude-rosetta",
+    "name": "로제타",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "PRELUDE"
+    ],
+    "color": "bg-[#e06a8e]",
+    "birth": "2023-11-18",
+    "debut": "2023-09-28",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/faf9cdd37e2ce5e2af6944dbf42739a9",
+      "youtube": "https://www.youtube.com/@R.Rosetta",
+      "x": "https://x.com/R_Rosetta_",
+      "liveruli": "https://liveruli.com/members/viewer.php?id=rosetta"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-prelude-renoa",
+    "name": "리노아",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "PRELUDE"
+    ],
+    "color": "bg-[#e18ddc]",
+    "birth": "2024-00-00",
+    "debut": "2024-06-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/2f1107218a8e549f7b9ec5a53c488d33",
+      "youtube": "https://www.youtube.com/@Re_noa",
+      "x": "https://x.com/r_linoa",
+      "liveruli": "https://liveruli.com/members/viewer.php?id=linoa"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "liveruli-prelude-hellixia",
+    "name": "헬리샤",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "PRELUDE"
+    ],
+    "color": "bg-[#ab45cc]",
+    "birth": "2024-06-06",
+    "debut": "2024-01-28",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Graduated",
+    "id": "liveruli-prelude-aren",
+    "name": "아렌",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "PRELUDE"
+    ],
+    "color": "bg-[#3d8d7f]",
+    "birth": "2024-07-30",
+    "debut": "2024-05-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/29573c033c726c2e8aeda78e3a8882a6",
+      "youtube": "https://www.youtube.com/@aren_clip",
+      "x": "https://x.com/r_aren_",
+      "liveruli": "https://liveruli.com/members/viewer.php?id=aren"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-trouvly-paru",
+    "name": "사쿠사쿠 파루",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "TROUVLY"
+    ],
+    "color": "bg-[#f8b360]",
+    "birth": "2026-09-09",
+    "debut": "2026-12-15",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-trouvly-sua",
+    "name": "팡슈아",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [
+      "TROUVLY"
+    ],
+    "color": "bg-[#aadbd5]",
+    "birth": "2024-00-00",
+    "debut": "2026-12-22",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {}
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "liveruli-amigyu",
+    "name": "아미규",
+    "agency": "Liveruli",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-[#87a1bc]",
+    "birth": "2023-00-00",
+    "debut": "2023-11-26",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/5a11e1cd1e5f2ec76a538555f4ecfaa8",
+      "x": "https://x.com/ami9yu",
+      "liveruli": "https://liveruli.com/members/viewer.php?id=amigyu"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-sayu",
+    "name": "서사유",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-gradient-to-br from-[#804d34] to-[#12c8cb]",
+    "birth": "2026-04-01",
+    "debut": "2026-01-24",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/36456402c5de56290706cab427698f85",
+      "youtube": "https://www.youtube.com/@%EC%84%9C%EC%82%AC%EC%9C%A0",
+      "x": "https://x.com/seosayu",
+      "cafeNaver": "https://cafe.naver.com/seosayu"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-soya",
+    "name": "윤소야",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-gradient-to-br from-[#cd6cb2] to-[#88d9e4]",
+    "birth": "2025-11-22",
+    "debut": "2025-09-17",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/f966fa6decfa7bbb5c60accf817dd9bf",
+      "youtube": "https://www.youtube.com/@yunsoyabok",
+      "x": "https://x.com/yunsoyabok",
+      "cafeNaver": "https://cafe.naver.com/soyabok"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-baejjal",
+    "name": "배쨜이",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-gradient-to-br from-black to-white",
+    "birth": "2025-02-11",
+    "debut": "2025-04-19",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/6f377acaaaacc0b5e9bebc70e45eef4f",
+      "youtube": "https://www.youtube.com/@Baejjal0_0",
+      "x": "https://x.com/BAEJJAL0_0",
+      "cafeNaver": "https://cafe.naver.com/baejjal00"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-lepi",
+    "name": "레피 돌 라이트",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-olive-300",
+    "birth": "2025-08-14",
+    "debut": "2025-03-04",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/c4a867051fca980c13961bb6d88b1b2d",
+      "youtube": "https://www.youtube.com/@%EB%A0%88%ED%94%BC%EB%8F%8C",
+      "x": "https://x.com/AT_Lepidolite",
+      "cafeNaver": "https://cafe.naver.com/lepi"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-tsubasa",
+    "name": "하야부사 츠바사",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-olive-300",
+    "birth": "2024-05-11",
+    "debut": "2024-12-21",
+    "link": "",
+    "unit": [],
+    "thumbnail": "",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/e7104b41f018bb2db3dca526d9f00e53",
+      "youtube": "https://www.youtube.com/@hayabusa_tsubasa",
+      "x": "https://x.com/S2_tsubasa",
+      "cafeNaver": "https://cafe.naver.com/tsubasaplace"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-dokibird",
+    "name": "도키버드",
+    "agency": "Independents",
+    "nation": "EN",
+    "generation": [],
+    "color": "bg-[#eebc5b]",
+    "birth": "2024-07-04",
+    "debut": "2024-02-08",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/3H2nFlB-HSID7--rYQVirRxMZW1Ld3BxDuH8g8ObAcRQSlNuR_JKkO6Wn9bjkLEcN-BB31x6lI8=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@Dokibird",
+      "twitch": "https://www.twitch.tv/dokibird",
+      "x": "https://x.com/dokibird"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-shylily",
+    "name": "샤이릴리",
+    "agency": "Independents",
+    "nation": "EN",
+    "generation": [],
+    "color": "bg-[#474b7b]",
+    "birth": "2022-08-05",
+    "debut": "2022-01-10",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/LjD4QdFDyCPW_8ge1ypmmjUzHh-9POjO-TtdYuQrNCZFg80Ri-OIDRsTJMKCyl_FxZuybT-P96o=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "twitch": "https://www.twitch.tv/shylily",
+      "x": "https://x.com/shylilytwitch"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "kizuna-ai",
+    "name": "키즈나 아이",
+    "agency": "Independents",
+    "nation": "JP",
+    "generation": [],
+    "color": "bg-[#FF9CC2]",
+    "birth": "2016-06-30",
+    "debut": "2016-12-01",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/LjD4QdFDyCPW_8ge1ypmmjUzHh-9POjO-TtdYuQrNCZFg80Ri-OIDRsTJMKCyl_FxZuybT-P96o=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "youtube": "https://www.youtube.com/@AIChannel",
+      "x": "https://x.com/aichan_nel",
+      "kizunaai": "https://kizunaai.com/"
+    }
+  },
+  {
+    "privacy": "Public",
+    "activity": "Active",
+    "id": "indie-penyo",
+    "name": "히나리 페뇨",
+    "agency": "Independents",
+    "nation": "KR",
+    "generation": [],
+    "color": "bg-[#FF91AF]",
+    "birth": "1993-09-23",
+    "debut": "2017-12-07",
+    "link": "",
+    "unit": [],
+    "thumbnail": "https://yt3.ggpht.com/LjD4QdFDyCPW_8ge1ypmmjUzHh-9POjO-TtdYuQrNCZFg80Ri-OIDRsTJMKCyl_FxZuybT-P96o=s800-c-k-c0x00ffffff-no-rj",
+    "platforms": {
+      "chzzk": "https://chzzk.naver.com/f2607c885c65b6776b9cf5bfb473753c",
+      "youtube": "https://www.youtube.com/@HinariPenyo",
+      "x": "https://x.com/HinariPenyo",
+      "cafeNaver": "https://cafe.naver.com/penyo"
+    }
+  }
+]
