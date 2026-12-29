@@ -1,4 +1,3 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 import { atom } from 'jotai';
 import { atomWithStorage, createJSONStorage } from 'jotai/utils';
 import type { VtuberEvent, VtuberProfile } from '@/types/Event';
@@ -81,20 +80,35 @@ export const isDataLoadingAtom = atom<boolean>(true);
 // ✨ 3. 즐겨찾기 전역 상태 생성
 export const favoritesAtom = atomWithStorage<string[]>('my-favorites', []);
 
-// ✨ 세션 스토리지를 사용하기 위한 설정
-const sessionStorageConfig = createJSONStorage<any>(() => sessionStorage);
+// ✨ SSR 안전 세션 스토리지 설정
+const noopStringStorage = {
+  getItem: () => null,
+  setItem: () => {},
+  removeItem: () => {},
+};
+
+const getSessionStringStorage = () => {
+  if (typeof window === 'undefined') return noopStringStorage;
+  try {
+    return window.sessionStorage;
+  } catch {
+    return noopStringStorage;
+  }
+};
+
+const createSessionStorage = <T>() => createJSONStorage<T>(getSessionStringStorage);
 
 // ✨ 일반 atom에서 atomWithStorage로 변경 (sessionStorage 사용)
 export const accessTokenAtom = atomWithStorage<string | null>(
   'google-access-token',
   null,
-  sessionStorageConfig
+  createSessionStorage<string | null>()
 );
 
 export const driveFileIdAtom = atomWithStorage<string | null>(
   'google-drive-file-id',
   null,
-  sessionStorageConfig
+  createSessionStorage<string | null>()
 );
 
 export const userInfoAtom = atomWithStorage<{
@@ -103,7 +117,7 @@ export const userInfoAtom = atomWithStorage<{
 } | null>(
   'user-info',
   null,
-  sessionStorageConfig
+  createSessionStorage<{ name: string; picture: string } | null>()
 );
 
 export const showInactiveAtom = atomWithStorage('show-inactive', false); // 기본값: 숨김

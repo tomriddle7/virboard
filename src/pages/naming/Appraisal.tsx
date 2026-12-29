@@ -1,21 +1,14 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
-/* eslint-disable @typescript-eslint/no-unused-vars */
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useAtomValue } from 'jotai';
-import { ShieldCheck, AlertCircle, Zap, Lock, BarChart3, Loader2, Info, Share2 } from 'lucide-react';
+import { ShieldCheck, AlertCircle, BarChart3, Loader2, Info, Share2 } from 'lucide-react';
 import { themeAtom } from '@/store/atoms';
-import { DateTime } from "luxon";
-import { createLuxonAdapter } from "@gracefullight/saju/adapters/luxon";
-import { getSaju } from "@gracefullight/saju";
 import {
-  luckyNumbers,
-  halfLuckyNumbers,
+  appraiseVtuberName,
+  detectLanguage,
   mbtiWeights,
-  mapSajuElement,
-  isGenerating,
-  getStrokeCount,
-  detectLanguage
+  reportMissingKanji,
 } from '@/utils/naming';
+import type { AppraisalGender, AppraisalResult, NameLanguage } from '@/utils/naming';
 import { toBlob } from 'html-to-image';
 
 // 💡 새롭게 추가된 원형 그래프 라이브러리 및 스타일
@@ -25,16 +18,22 @@ import 'react-circular-progressbar/dist/styles.css';
 export default function Appraisal() {
   const [appraisalStep, setAppraisalStep] = useState<'input' | 'loading' | 'result'>('input');
 
-  const [formData, setFormData] = useState({
+  const [formData, setFormData] = useState<{
+    customName: string;
+    nameTheme: string;
+    birthDate: string;
+    mbti: string;
+    gender: AppraisalGender;
+  }>({
     customName: '',
     nameTheme: 'earth',
     birthDate: '2000-01-01',
     mbti: '',
-    gender: 'female'
+    gender: 'female',
   });
 
-  const [appraisalResult, setAppraisalResult] = useState<any>(null);
-  const [nameLanguage, setNameLanguage] = useState<'korean' | 'english' | 'japanese' | 'mixed' | 'empty'>('empty');
+  const [appraisalResult, setAppraisalResult] = useState<AppraisalResult | null>(null);
+  const [nameLanguage, setNameLanguage] = useState<NameLanguage>('empty');
   const [isCapturing, setIsCapturing] = useState(false);
 
   const theme = useAtomValue(themeAtom);
@@ -96,15 +95,15 @@ export default function Appraisal() {
       const fileName = `${formData.customName}_감정결과.png`;
       const file = new File([blob], fileName, { type: 'image/png' });
 
-      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      if (navigator.canShare && navigator.canShare({ files: [file] }) && appraisalResult) {
         try {
           await navigator.share({
             files: [file],
             title: `Virboard - "${formData.customName}" 감정 결과`,
             text: `데뷔 성공운 ${appraisalResult.totalScore}점! Virboard에서 운명적인 이름을 감정받아 보세요.`
           });
-        } catch (shareError: any) {
-          if (shareError.name !== 'AbortError') {
+        } catch (shareError: unknown) {
+          if (shareError instanceof Error && shareError.name !== 'AbortError') {
             console.error("공유 실패:", shareError);
           }
         }
@@ -142,7 +141,7 @@ export default function Appraisal() {
     const detectedLang = detectLanguage(formData.customName);
     setNameLanguage(detectedLang);
 
-    if (detectedLang === 'mixed') {
+    if (detectedLang === 'mixed' || detectedLang === 'empty') {
       alert("정확한 감정을 위해 단일 언어(한글, 영문, 일어 중 택 1)로 이름을 입력해 주세요.");
       return;
     }
@@ -150,103 +149,17 @@ export default function Appraisal() {
     setAppraisalStep('loading');
 
     try {
-      const adapter = await createLuxonAdapter();
-      let totalScore = 30;
-      let sajuBalance = "C";
-      let mbtiSynergy = "-";
-      let strokesLuck = "평(平)";
-      let comment = "";
+      const result = await appraiseVtuberName({
+        ...formData,
+        detectedLang,
+      });
 
-      let strokes = 0;
-      let missingKanjiList: string[] = [];
-
-      const strokeData = await getStrokeCount(formData.customName, detectedLang);
-
-      strokes = strokeData.strokes;
-      missingKanjiList = strokeData.missingChars;
-
-      if (missingKanjiList.length > 0) {
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzP0LWNGwl54_INV8k_QNB8ktK1gyqyIk0Luwx0uerfl2kf9YL5ZjXzqy_Y5peeMuE/exec';
-        fetch(GOOGLE_SCRIPT_URL, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            customName: formData.customName,
-            missingKanji: missingKanjiList.join(', ')
-          })
-        }).catch(err => console.error("구글 시트 전송 실패:", err));
-      }
-
-      const isLucky = luckyNumbers.includes(strokes);
-      const isHalfLucky = halfLuckyNumbers.includes(strokes);
-
-      if (isLucky) {
-        strokesLuck = "대길(大吉)";
-        totalScore += 30;
-      } else if (isHalfLucky) {
-        strokesLuck = "소길(小吉)";
-        totalScore += 20;
-      } else {
-        totalScore += 10;
-      }
-
-      const [year, month, day] = formData.birthDate.split('-');
-      const birthDt = DateTime.fromObject({
-        year: Number(year),
-        month: Number(month),
-        day: Number(day),
-        hour: 12,
-        minute: 0
-      }, { zone: "Asia/Seoul" });
-
-      if (birthDt.isValid) {
-        const calcGender = (formData.gender === 'none' ? 'female' : formData.gender) as 'male' | 'female';
-        const saju = getSaju(birthDt, { adapter, gender: calcGender });
-
-        // 💡 주의: saju 라이브러리 버전에 따라 element 또는 elementLabel을 사용합니다.
-        const neededElement = mapSajuElement((saju.yongShen.primary as any).elementLabel || (saju.yongShen.primary as any).element);
-
-        if (neededElement === formData.nameTheme) {
-          sajuBalance = "S";
-          totalScore += 25;
-        } else if (isGenerating(neededElement, formData.nameTheme)) {
-          sajuBalance = "A";
-          totalScore += 20;
-        } else {
-          sajuBalance = "B";
-          totalScore += 10;
-        }
-      }
-
-      if (formData.mbti && mbtiWeights[formData.mbti as keyof typeof mbtiWeights]) {
-        const weight = mbtiWeights[formData.mbti as keyof typeof mbtiWeights][formData.nameTheme as keyof (typeof mbtiWeights)['INTJ']];
-        if (weight >= 2.0) { mbtiSynergy = "S"; totalScore += 15; }
-        else if (weight >= 1.5) { mbtiSynergy = "A"; totalScore += 10; }
-        else { mbtiSynergy = "B"; totalScore += 5; }
-      } else {
-        totalScore += 10;
-      }
-
-      if (totalScore >= 85 && isLucky) {
-        comment = `사주의 부족한 기운을 완벽히 채워주며 81수리까지 대길(${strokes}획)인 훌륭한 이름입니다. 하지만 데뷔일의 흥행운까지 고려한 '진짜 운명적 이름'을 만나신다면 폭발적인 성장을 하실 수 있습니다.`;
-      } else if (!isLucky) {
-        comment = `오행과 캐릭터의 밸런스는 나쁘지 않지만, '수리성명학' 관점에서 획수(${strokes}획)가 아쉽습니다. 방송 초기 성장이 더딜 수 있는 기운이 보여요.`;
-      } else if (sajuBalance === "B" || sajuBalance === "C") {
-        comment = `이름의 획수는 좋으나, 사주에서 간절히 필요로 하는 용신(부족한 오행)을 충분히 보완해주지 못하고 있습니다. 롱런을 위해서는 오행 밸런스가 중요합니다.`;
-      } else {
-        comment = `전체적으로 무난한 이름입니다. 다만 시청자들의 뇌리에 단번에 박히고 알고리즘의 선택을 받을 '폭발적인 기운'은 다소 부족합니다.`;
+      if (result.missingKanjiList.length > 0) {
+        reportMissingKanji(formData.customName, result.missingKanjiList);
       }
 
       setTimeout(() => {
-        setAppraisalResult({
-          totalScore: Math.min(totalScore, 100),
-          sajuBalance,
-          mbtiSynergy,
-          strokesLuck,
-          comment,
-          missingKanjiList
-        });
+        setAppraisalResult(result);
         setAppraisalStep('result');
       }, 1500);
 
@@ -363,7 +276,7 @@ export default function Appraisal() {
                       name="gender"
                       value="female"
                       checked={formData.gender === 'female'}
-                      onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
+                      onChange={(e) => setFormData({ ...formData, gender: e.target.value as AppraisalGender })}
                       className="w-4 h-4 text-blue-600 focus:ring-blue-500"
                     />
                     <span className="text-slate-700 dark:text-slate-300 font-medium whitespace-nowrap">여성</span>
@@ -374,7 +287,7 @@ export default function Appraisal() {
                       name="gender"
                       value="male"
                       checked={formData.gender === 'male'}
-                      onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
+                      onChange={(e) => setFormData({ ...formData, gender: e.target.value as AppraisalGender })}
                       className="w-4 h-4 text-blue-600 focus:ring-blue-500"
                     />
                     <span className="text-slate-700 dark:text-slate-300 font-medium whitespace-nowrap">남성</span>
@@ -385,7 +298,7 @@ export default function Appraisal() {
                       name="gender"
                       value="none"
                       checked={formData.gender === 'none'}
-                      onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
+                      onChange={(e) => setFormData({ ...formData, gender: e.target.value as AppraisalGender })}
                       className="w-4 h-4 text-blue-600 focus:ring-blue-500"
                     />
                     <span className="text-slate-700 dark:text-slate-300 font-medium whitespace-nowrap">없음/비밀</span>

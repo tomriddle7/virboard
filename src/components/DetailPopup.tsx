@@ -37,11 +37,11 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
   const hasValidStart = !Number.isNaN(selectedEvent.start.getTime());
   const hasValidEnd = !Number.isNaN(selectedEvent.end.getTime());
 
-  // ✨ 다이렉트 랜딩용 공유 URL 생성
-  const shareUrl = `${window.location.origin}/?eventId=${eventId}`;
-
   // 모바일 기본 공유 & PC 클립보드 복사 함수
   const handleShareLink = async () => {
+    // ✨ 다이렉트 랜딩용 공유 URL 생성 (SSR 안전을 위해 클릭 시점에 참조)
+    const shareUrl = `${window.location.origin}/?eventId=${eventId}`;
+
     if (navigator.share) {
       try {
         await navigator.share({

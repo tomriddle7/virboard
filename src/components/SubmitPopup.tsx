@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-
-const SCRIPT_URL = import.meta.env.VITE_GAS_URL;
+import { GAS_SUBMIT_URL } from '@/constants/env';
 
 export default function SubmitPopup({ closeModal }: { closeModal: () => void }) {
   const { t } = useTranslation();
@@ -33,7 +32,7 @@ export default function SubmitPopup({ closeModal }: { closeModal: () => void }) 
         submitType: activeTab
       };
 
-      const response = await fetch(SCRIPT_URL, {
+      const response = await fetch(GAS_SUBMIT_URL, {
         method: "POST",
         // GAS는 text/plain으로 보내야 CORS 에러를 우회하기 쉽습니다.
         headers: { "Content-Type": "text/plain;charset=utf-8" },
