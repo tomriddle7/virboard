@@ -192,7 +192,7 @@ export default function SubmitPopup({ closeModal }: { closeModal: () => void }) 
 
           <div className="pt-2 sticky bottom-0 bg-white dark:bg-gray-800 pb-2">
             <button type="submit" disabled={isSubmitting}
-              className="vir-primary-btn !w-full !font-bold !text-base">
+              className="vir-primary-btn w-full font-bold text-base">
               {isSubmitting ? t('submit.submitting') : t('submit.submit_btn')}
             </button>
           </div>

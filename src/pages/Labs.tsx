@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 
 // 실험 중인 기능 리스트 데이터
@@ -28,61 +27,33 @@ const labItems = [
 
 const Labs = () => {
     return (
-        <div style={styles.container}>
-            <header style={styles.header}>
-                <h1 style={styles.title}>🧪 Experimental Labs</h1>
-                <p style={styles.subtitle}>준비 중이거나 실험 중인 기능들을 미리 체험해 보세요.</p>
-            </header>
+        <main className="flex-1 bg-gray-50 dark:bg-gray-950 transition-colors">
+            <div className="max-w-5xl mx-auto px-5 py-10">
+                <header className="mb-10 text-center">
+                    <h1 className="text-4xl font-bold text-slate-900 dark:text-slate-100">🧪 Experimental Labs</h1>
+                    <p className="mt-2.5 text-slate-600 dark:text-slate-400">준비 중이거나 실험 중인 기능들을 미리 체험해 보세요.</p>
+                </header>
 
-            <div style={styles.grid}>
-                {labItems.map((item) => (
-                    <Link to={item.path} key={item.id} style={styles.card} state={{ fromLab: true }}>
-                        <div style={styles.statusBadge}>{item.status}</div>
-                        <h2 style={styles.cardTitle}>{item.title}</h2>
-                        <p style={styles.cardDescription}>{item.description}</p>
-                        <span style={styles.linkText}>자세히 보기 →</span>
-                    </Link>
-                ))}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    {labItems.map((item) => (
+                        <Link
+                            to={item.path}
+                            key={item.id}
+                            state={{ fromLab: true }}
+                            className="flex flex-col p-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-inherit no-underline transition-all hover:-translate-y-0.5 hover:shadow-md cursor-pointer"
+                        >
+                            <div className="w-fit text-xs font-bold px-2 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-3">
+                                {item.status}
+                            </div>
+                            <h2 className="text-xl font-semibold text-slate-900 dark:text-slate-100 mb-2.5">{item.title}</h2>
+                            <p className="text-sm text-slate-600 dark:text-slate-400 flex-grow mb-5">{item.description}</p>
+                            <span className="text-blue-600 dark:text-blue-400 font-medium">자세히 보기 →</span>
+                        </Link>
+                    ))}
+                </div>
             </div>
-        </div>
+        </main>
     );
-};
-
-// 간단한 인라인 스타일 (Tailwind나 CSS Modules로 대체 가능합니다)
-const styles = {
-    container: { padding: '40px 20px', maxWidth: '1000px', margin: '0 auto' } as const,
-    header: { marginBottom: '40px', textAlign: 'center' } as const,
-    title: { fontSize: '2.5rem', fontWeight: 'bold', color: '#333' },
-    subtitle: { color: '#666', marginTop: '10px' },
-    grid: {
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
-        gap: '20px'
-    },
-    card: {
-        padding: '24px',
-        borderRadius: '12px',
-        border: '1px solid #eaeaea',
-        textDecoration: 'none',
-        color: 'inherit',
-        transition: 'transform 0.2s, box-shadow 0.2s',
-        display: 'flex',
-        flexDirection: 'column',
-        backgroundColor: '#fff',
-        cursor: 'pointer'
-    } as const,
-    statusBadge: {
-        fontSize: '0.75rem',
-        backgroundColor: '#f0f0f0',
-        padding: '4px 8px',
-        borderRadius: '4px',
-        width: 'fit-content',
-        marginBottom: '12px',
-        fontWeight: 'bold'
-    },
-    cardTitle: { fontSize: '1.25rem', marginBottom: '10px' },
-    cardDescription: { color: '#555', fontSize: '0.95rem', flexGrow: 1, marginBottom: '20px' },
-    linkText: { color: '#0070f3', fontWeight: '500' }
 };
 
 export default Labs;

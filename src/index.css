@@ -77,48 +77,49 @@
 .dark .rbc-off-range-bg {
   @apply bg-gray-900/50; /* 이번 달이 아닌 날짜 배경색 */
 }
-.dark button {
+.dark .rbc-toolbar button {
   @apply text-gray-300 border-gray-700;
 }
 
 /* --- 스타일 재사용을 위한 커스텀 스타일 --- */
-.vir-primary-label {
+@layer components {
+  .vir-primary-label {
     @apply text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1;
-}
-.vir-primary-input {
+  }
+
+  .vir-primary-input {
     @apply w-full px-4 py-3 rounded-xl bg-white dark:bg-[#151b2b] border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 
     placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500
     dark:focus:ring-blue-400/50 dark:focus:border-blue-400 transition-all;
-}
+  }
 
-.vir-primary-btn {
-  @apply flex items-center justify-center gap-2
-        px-6 py-3
-        rounded-lg
-        font-medium text-sm
-        bg-indigo-600
-        text-white
-        shadow-md shadow-indigo-500/20
-        /* focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:focus:ring-offset-indigo-900 */
-        transition-all duration-200
-        active:scale-[0.98]
-        disabled:opacity-50 disabled:pointer-events-none;
-}
+  .vir-primary-btn {
+    @apply flex items-center justify-center gap-2
+          px-6 py-3
+          rounded-lg
+          font-medium text-sm
+          bg-indigo-600
+          text-white
+          shadow-md shadow-indigo-500/20
+          transition-all duration-200
+          active:scale-[0.98]
+          disabled:opacity-50 disabled:pointer-events-none;
+  }
 
-.vir-secondary-btn {
-  @apply flex items-center justify-center gap-2 
-        px-6 py-3
-        rounded-lg
-        font-medium text-sm
-        border border-gray-200
-        text-gray-700
-        shadow-md shadow-indigo-500/20
-        /* focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:focus:ring-offset-indigo-900 */
-        transition-all duration-200
-        active:scale-[0.98]
-        disabled:opacity-50 disabled:pointer-events-none;
-}
+  .vir-secondary-btn {
+    @apply flex items-center justify-center gap-2 
+          px-6 py-3
+          rounded-lg
+          font-medium text-sm
+          border border-gray-200 dark:border-gray-700
+          text-gray-700 dark:text-gray-300
+          shadow-md shadow-indigo-500/20
+          transition-all duration-200
+          active:scale-[0.98]
+          disabled:opacity-50 disabled:pointer-events-none;
+  }
 
-.vir-small-btn {
-  @apply !px-4 !py-2;
+  .vir-small-btn {
+    @apply px-4 py-2;
+  }
 }

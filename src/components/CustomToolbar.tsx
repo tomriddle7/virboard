@@ -24,20 +24,20 @@ export const CustomToolbar: React.FC<ToolbarProps<VtuberEvent, object>> = (
       <div className="flex space-x-2">
         <button
           onClick={goToCurrent}
-          className="px-4 py-2 text-sm font-medium text-gray-700 border border-gray-300 rounded-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
+          className="px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-700 rounded-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
         >
           {t('calendar.today')}
         </button>
         <div className="flex rounded-md shadow-sm">
           <button
             onClick={goToBack}
-            className="px-3 py-2 text-sm font-medium text-gray-700 border border-gray-300 rounded-l-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
+            className="px-3 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-700 rounded-l-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
           >
             &lt;
           </button>
           <button
             onClick={goToNext}
-            className="px-3 py-2 text-sm font-medium text-gray-700 border border-gray-300 rounded-r-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
+            className="px-3 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 border border-gray-300 dark:border-gray-700 rounded-r-md hover:bg-gray-50 dark:hover:bg-gray-800 transition"
           >
             &gt;
           </button>

@@ -114,7 +114,7 @@ export default function Sidebar({ isOpen, onClose }: SidebarProps) {
                 )}
               </div>
             </div>
-            <button onClick={onClose} className="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800"><X /></button>
+            <button onClick={onClose} className="p-2 rounded-full text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"><X /></button>
           </div>
 
           {/* 메뉴(즐겨찾기 등) 영역 */}

@@ -218,13 +218,13 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
           <div className="flex gap-2 mt-6">
             <button
               onClick={closeModal}
-              className="vir-primary-btn !w-full !font-bold !text-base"
+              className="vir-primary-btn w-full font-bold text-base"
             >
               {t('common.confirm')}
             </button>
             <button
               onClick={handleShareLink}
-              className="vir-secondary-btn !w-12 !shrink-0 !px-0 !bg-indigo-50 !dark:bg-indigo-900/30 !text-indigo-600 !dark:text-indigo-400"
+              className="vir-secondary-btn w-12 shrink-0 px-0 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400"
             >
               <Link className="w-[18px] h-[18px]" />
             </button>

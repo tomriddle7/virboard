@@ -396,7 +396,7 @@ export default function Appraisal() {
 
             <button
               onClick={handleAppraise}
-              className="vir-primary-btn !w-full !font-bold !text-base mt-4"
+              className="vir-primary-btn w-full font-bold text-base mt-4"
             >
               <BarChart3 className="w-5 h-5" /> 무료 감정 리포트 보기
             </button>
@@ -525,14 +525,14 @@ export default function Appraisal() {
           <div className="mt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <button
               onClick={() => setAppraisalStep('input')}
-              className="vir-secondary-btn w-full md:w-auto !text-base"
+              className="vir-secondary-btn w-full md:w-auto text-base"
             >
               다른 이름 감정하기
             </button>
             <button
               onClick={handleShareAsImage}
               disabled={isCapturing}
-              className="vir-primary-btn w-full md:w-auto !font-bold !text-base"
+              className="vir-primary-btn w-full md:w-auto font-bold text-base"
             >
               {isCapturing ? (
                 <Loader2 className="w-5 h-5 animate-spin" />
