@@ -162,7 +162,7 @@ export default function Streamers() {
                       ) : null}
                       <div
                         className={`w-16 h-16 rounded-full shadow-inner flex items-center justify-center text-white font-bold text-2xl absolute top-0 left-0 ${youtube_handle ? 'hidden' : ''}`}
-                        style={{ backgroundColor: vtuber.color || '#cccccc' }}
+                        style={{ backgroundColor: '#cccccc' }}
                       >
                         {initial}
                       </div>
