@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { GAS_SUBMIT_URL } from '@/constants/env';
 
 export default function SubmitPopup({ closeModal }: { closeModal: () => void }) {
   const { t } = useTranslation();
@@ -32,14 +31,18 @@ export default function SubmitPopup({ closeModal }: { closeModal: () => void }) 
         submitType: activeTab,
       };
 
-      const response = await fetch(GAS_SUBMIT_URL, {
+      const response = await fetch('/api/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
 
-      const result = await response.json();
-      if (result.result === 'success') {
+      const result = (await response.json().catch(() => null)) as {
+        result?: string;
+        message?: string;
+      } | null;
+
+      if (response.ok && result?.result === 'success') {
         alert(t('submit.success_alert'));
         setFormData({
           title: '',
@@ -52,6 +55,9 @@ export default function SubmitPopup({ closeModal }: { closeModal: () => void }) 
           link: '',
           memo: '',
         });
+      } else {
+        console.error('제보 실패:', response.status, result);
+        alert(t('submit.error_alert'));
       }
     } catch (error) {
       console.error('제보 실패:', error);
