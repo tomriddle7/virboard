@@ -1,22 +1,21 @@
-import { useState, useMemo, createContext, useContext, useCallback, memo } from 'react'
-import { useSearchParams } from 'react-router-dom'
-import { Calendar, dateFnsLocalizer } from 'react-big-calendar'
-import type { Components, DateHeaderProps } from 'react-big-calendar'
-import { useTranslation } from 'react-i18next'
-import { format, parse, startOfWeek, getDay } from 'date-fns'
-import { ko } from 'date-fns/locale/ko'
-import { ja } from 'date-fns/locale/ja'
-import { enUS } from 'date-fns/locale/en-US'
-import { CustomToolbar, CustomEvent } from '@/components/CustomToolbar'
-import DetailPopup from '@/components/DetailPopup'
-import BottomDrawer from '@/components/BottomDrawer'
-import 'react-big-calendar/lib/css/react-big-calendar.css'
-import type { VtuberEvent } from '@/types/Event'
+'use client';
+
+import { useState, useMemo, createContext, useContext, useCallback, memo, Suspense, useEffect } from 'react';
+import { useSearchParams, useRouter, usePathname } from 'next/navigation';
+import { Calendar, dateFnsLocalizer } from 'react-big-calendar';
+import type { Components, DateHeaderProps } from 'react-big-calendar';
+import { useTranslation } from 'react-i18next';
+import { format, parse, startOfWeek, getDay } from 'date-fns';
+import { ko } from 'date-fns/locale/ko';
+import { ja } from 'date-fns/locale/ja';
+import { enUS } from 'date-fns/locale/en-US';
+import { CustomToolbar, CustomEvent } from '@/components/CustomToolbar';
+import DetailPopup from '@/components/DetailPopup';
+import BottomDrawer from '@/components/BottomDrawer';
+import 'react-big-calendar/lib/css/react-big-calendar.css';
+import type { VtuberEvent } from '@/types/Event';
 import { useAtomValue } from 'jotai';
-import {
-  eventsAtom,
-  filteredEventsAtom,
-} from '@/store/atoms';
+import { eventsAtom, filteredEventsAtom } from '@/store/atoms';
 
 const locales = { ko, en: enUS, ja };
 
@@ -58,8 +57,8 @@ const compareOtherEvents = (a: VtuberEvent, b: VtuberEvent) => {
     return weightA - weightB;
   }
 
-  const hasThumbA = a.thumbnail && a.thumbnail.trim() !== "" ? 1 : 0;
-  const hasThumbB = b.thumbnail && b.thumbnail.trim() !== "" ? 1 : 0;
+  const hasThumbA = a.thumbnail && a.thumbnail.trim() !== '' ? 1 : 0;
+  const hasThumbB = b.thumbnail && b.thumbnail.trim() !== '' ? 1 : 0;
 
   if (hasThumbA !== hasThumbB) {
     return hasThumbB - hasThumbA;
@@ -85,32 +84,34 @@ const CalendarDateHeader = memo(({ label, date: headerDate }: DateHeaderProps) =
   const dayOfWeek = headerDate.getDay();
   const isCurrentMonth = headerDate.getMonth() === currentMonth;
 
-  let textColorClass = "text-black dark:text-gray-300";
-  if (dayOfWeek === 0) textColorClass = "text-red-500";
-  if (dayOfWeek === 6) textColorClass = "text-blue-500";
+  let textColorClass = 'text-black dark:text-gray-300';
+  if (dayOfWeek === 0) textColorClass = 'text-red-500';
+  if (dayOfWeek === 6) textColorClass = 'text-blue-500';
 
-  if (!isCurrentMonth) textColorClass += " opacity-40";
+  if (!isCurrentMonth) textColorClass += ' opacity-40';
 
   const { birthdays, annivdays, otherEvents } =
     eventsByDate.get(getDateKey(headerDate)) ?? EMPTY_BUCKET;
 
   return (
     <div>
-      <span className={`w-full text-right font-medium ${textColorClass}`}>
-        {label}
-      </span>
+      <span className={`w-full text-right font-medium ${textColorClass}`}>{label}</span>
 
-      {/* 나머지 이벤트(광고 등) 점 렌더링 */}
       {otherEvents.length > 0 && (
         <div
           className={`bg-gray-50 text-white text-[10px] sm:text-xs font-semibold px-0.5 py-1.5 ml-1 rounded-md truncate shadow-sm ${!isCurrentMonth && 'opacity-40'}`}
         >
-          <button className="flex flex-row flex-wrap justify-center w-full gap-1" onClick={(e) => {
-            e.stopPropagation();
-            onOpenDrawer({ date: headerDate, events: otherEvents });
-          }}>
+          <button
+            className="flex flex-row flex-wrap justify-center w-full gap-1"
+            onClick={(e) => {
+              e.stopPropagation();
+              onOpenDrawer({ date: headerDate, events: otherEvents });
+            }}
+          >
             {otherEvents.map((event, i) => {
-              const isFunding = !['생일', '주년'].includes(event.type!) && (event.status === 'funding' || event.status === 'funded');
+              const isFunding =
+                !['생일', '주년'].includes(event.type!) &&
+                (event.status === 'funding' || event.status === 'funded');
               const opacityClass = !isCurrentMonth ? 'opacity-40' : '';
 
               return isFunding ? (
@@ -131,7 +132,6 @@ const CalendarDateHeader = memo(({ label, date: headerDate }: DateHeaderProps) =
         </div>
       )}
 
-      {/* 생일 이벤트 버튼 렌더링 */}
       <div className="flex flex-col gap-1 mt-1 w-full">
         {birthdays.map((event) => (
           <button
@@ -162,6 +162,8 @@ const CalendarDateHeader = memo(({ label, date: headerDate }: DateHeaderProps) =
   );
 });
 
+CalendarDateHeader.displayName = 'CalendarDateHeader';
+
 const CALENDAR_COMPONENTS: Components<VtuberEvent, object> = {
   toolbar: CustomToolbar,
   event: CustomEvent,
@@ -171,42 +173,52 @@ const CALENDAR_COMPONENTS: Components<VtuberEvent, object> = {
 };
 
 const eventPropGetter = () => ({
-  style: { backgroundColor: "transparent" },
+  style: { backgroundColor: 'transparent' },
 });
 
-function Home() {
+function UrlEventIdSync({ onUrlEventIdChange }: { onUrlEventIdChange: (id: string | null) => void }) {
+  const searchParams = useSearchParams();
+  const eventId = searchParams.get('eventId');
+
+  useEffect(() => {
+    onUrlEventIdChange(eventId);
+  }, [eventId, onUrlEventIdChange]);
+
+  return null;
+}
+
+export default function HomeView() {
   const { i18n } = useTranslation();
   const currentLang = i18n.language.split('-')[0];
-  const [searchParams, setSearchParams] = useSearchParams();
+  const router = useRouter();
+  const pathname = usePathname();
 
-  // 전역 상태 (Jotai)
   const events = useAtomValue(eventsAtom);
   const filteredEvents = useAtomValue(filteredEventsAtom);
 
-  // 로컬 상태
-  const [date, setDate] = useState<Date>(new Date());
+  const [date, setDate] = useState<Date>(() => new Date());
   const [selectedEventId, setSelectedEventId] = useState<string | null>(null);
-  const [drawerData, setDrawerData] = useState<{ date: Date, events: VtuberEvent[] } | null>(null);
+  const [urlEventId, setUrlEventId] = useState<string | null>(null);
+  const [drawerData, setDrawerData] = useState<{ date: Date; events: VtuberEvent[] } | null>(null);
 
-  const eventIdFromUrl = searchParams.get('eventId');
   const validUrlEventId = useMemo(
     () =>
-      eventIdFromUrl && events.some((e) => String(e.id) === String(eventIdFromUrl))
-        ? eventIdFromUrl
-        : null,
-    [eventIdFromUrl, events]
+      urlEventId && events.some((e) => String(e.id) === String(urlEventId)) ? urlEventId : null,
+    [urlEventId, events]
   );
   const activeEventId = selectedEventId ?? validUrlEventId;
 
-  // 2. 팝업을 닫을 때 주소창의 쿼리 스트링도 함께 제거 (UX 관리)
   const closeDetailModal = () => {
     setSelectedEventId(null);
+    setUrlEventId(null);
 
-    if (searchParams.has('eventId')) {
-      // 주소창에서 eventId 파라미터만 쏙 빼고 나머지 주소는 유지합니다.
-      const newParams = new URLSearchParams(searchParams);
-      newParams.delete('eventId');
-      setSearchParams(newParams, { replace: true }); // 뒤로가기 기록이 남지 않도록 replace 사용
+    if (typeof window !== 'undefined') {
+      const newParams = new URLSearchParams(window.location.search);
+      if (newParams.has('eventId')) {
+        newParams.delete('eventId');
+        const qs = newParams.toString();
+        router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+      }
     }
   };
 
@@ -291,6 +303,9 @@ function Home() {
 
   return (
     <main className="bg-gray-50 dark:bg-gray-950 h-[100dvh] flex flex-col">
+      <Suspense fallback={null}>
+        <UrlEventIdSync onUrlEventIdChange={setUrlEventId} />
+      </Suspense>
       <section className="w-full max-w-6xl mx-auto pt-4 px-0 sm:px-6 flex-1 flex flex-col min-h-0 overflow-y-auto custom-scrollbar">
         <div className="flex-1 min-h-[700px] sm:min-h-0 bg-white dark:bg-black p-2 sm:p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-900 flex flex-col">
           <CalendarCellContext.Provider value={calendarContextValue}>
@@ -301,7 +316,7 @@ function Home() {
               onNavigate={(newDate) => setDate(newDate)}
               onSelectEvent={(event) => setSelectedEventId(event.id)}
               culture={currentLang}
-              views={["month"]}
+              views={['month']}
               popup={true}
               formats={calendarFormats}
               components={CALENDAR_COMPONENTS}
@@ -310,13 +325,7 @@ function Home() {
           </CalendarCellContext.Provider>
         </div>
 
-        {/* 모달 및 서랍 */}
-        {activeEventId && (
-          <DetailPopup
-            eventId={activeEventId}
-            closeModal={closeDetailModal}
-          />
-        )}
+        {activeEventId && <DetailPopup eventId={activeEventId} closeModal={closeDetailModal} />}
 
         <BottomDrawer
           drawerData={drawerData}
@@ -325,7 +334,5 @@ function Home() {
         />
       </section>
     </main>
-  )
+  );
 }
-
-export default Home

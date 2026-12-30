@@ -1,16 +1,19 @@
 @import "tailwindcss";
-@source not "../archive";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-#root {
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
-.rbc-show-more, .rbc-event {
-  display: none !important
+.rbc-show-more,
+.rbc-event {
+  display: none !important;
 }
 
 .rbc-month-row {
@@ -39,12 +42,12 @@
   top: 50% !important;
   left: 50% !important;
   transform: translate(-50%, -50%) !important;
-  
+
   width: 90vw !important;
   max-width: 350px !important;
-  
+
   /* 혹시 모를 여백 충돌 방지 */
-  margin: 0 !important; 
+  margin: 0 !important;
   box-sizing: border-box;
 }
 
@@ -66,16 +69,16 @@
   @apply border-gray-700;
 }
 .dark .rbc-day-bg:hover {
-  @apply bg-gray-800/50; /* 다크 모드에서의 마우스 호버 효과 */
+  @apply bg-gray-800/50;
 }
 .dark .rbc-today {
-  @apply bg-gray-800; /* 오늘 날짜 배경색 */
+  @apply bg-gray-800;
 }
 .dark .rbc-date-cell {
   @apply text-gray-300;
 }
 .dark .rbc-off-range-bg {
-  @apply bg-gray-900/50; /* 이번 달이 아닌 날짜 배경색 */
+  @apply bg-gray-900/50;
 }
 .dark .rbc-toolbar button {
   @apply text-gray-300 border-gray-700;
@@ -88,7 +91,7 @@
   }
 
   .vir-primary-input {
-    @apply w-full px-4 py-3 rounded-xl bg-white dark:bg-[#151b2b] border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 
+    @apply w-full px-4 py-3 rounded-xl bg-white dark:bg-[#151b2b] border-2 border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100
     placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500
     dark:focus:ring-blue-400/50 dark:focus:border-blue-400 transition-all;
   }
@@ -107,7 +110,7 @@
   }
 
   .vir-secondary-btn {
-    @apply flex items-center justify-center gap-2 
+    @apply flex items-center justify-center gap-2
           px-6 py-3
           rounded-lg
           font-medium text-sm

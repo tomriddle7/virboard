@@ -1,16 +1,26 @@
-import type { ReactNode } from 'react';
-import { Navigate, useLocation } from 'react-router-dom';
+'use client';
+
+import { useEffect, type ReactNode } from 'react';
+import { useRouter } from 'next/navigation';
+import { useAtomValue } from 'jotai';
+import { labAccessAtom } from '@/store/atoms';
 
 interface LabGuardProps {
   children: ReactNode;
 }
 
 export default function LabGuard({ children }: LabGuardProps) {
-  const location = useLocation();
-  const state = location.state as { fromLab?: boolean } | null;
+  const router = useRouter();
+  const hasLabAccess = useAtomValue(labAccessAtom);
 
-  if (!state?.fromLab) {
-    return <Navigate to="/labs" replace />;
+  useEffect(() => {
+    if (!hasLabAccess) {
+      router.replace('/labs');
+    }
+  }, [hasLabAccess, router]);
+
+  if (!hasLabAccess) {
+    return null;
   }
 
   return <>{children}</>;

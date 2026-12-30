@@ -1,28 +1,32 @@
+'use client';
+
 import { useState, useMemo, useEffect, useRef } from 'react';
 import toast from 'react-hot-toast';
 import { Search, Star } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useAtom, useAtomValue } from 'jotai';
-import { filteredVtubersAtom, isDataLoadingAtom, favoritesAtom, accessTokenAtom, driveFileIdAtom } from '@/store/atoms';
+import {
+  filteredVtubersAtom,
+  isDataLoadingAtom,
+  favoritesAtom,
+  accessTokenAtom,
+  driveFileIdAtom,
+} from '@/store/atoms';
 import { saveFavorites } from '@/services/googleDrive';
 import { getPlatformLogoInfo } from '@/constants/platforms';
-import type { VtuberProfile } from '@/types/Event'
+import type { VtuberProfile } from '@/types/Event';
 
-export default function Streamers() {
+export default function StreamersView() {
   const { t, i18n } = useTranslation();
 
-  // ✨ Jotai에서 전역 데이터와 필터 상태를 가져옵니다.
   const agencyFilteredVtubers = useAtomValue(filteredVtubersAtom);
   const isLoading = useAtomValue(isDataLoadingAtom);
 
   const [searchQuery, setSearchQuery] = useState('');
-
-  // 즐겨찾기 상태 (차후 로컬 스토리지/Jotai 연동 예정)
   const [favorites, setFavorites] = useAtom(favoritesAtom);
 
-  // ✨ 추가: 로그인/동기화를 위한 상태 (추후 atoms.ts에서 전역 관리하는 것을 권장합니다)
-  const accessToken = useAtomValue(accessTokenAtom); // 구글 로그인 시 발급받은 토큰
-  const [driveFileId, setDriveFileId] = useAtom(driveFileIdAtom); // 드라이브 파일 ID
+  const accessToken = useAtomValue(accessTokenAtom);
+  const [driveFileId, setDriveFileId] = useAtom(driveFileIdAtom);
 
   const [isDirty, setIsDirty] = useState(false);
   const saveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -32,15 +36,11 @@ export default function Streamers() {
     latestFavoritesRef.current = favorites;
   }, [favorites]);
 
-  // 즐겨찾기 토글 및 동기화 함수
   const toggleFavorite = (id: string) => {
     const isFav = favorites.includes(id);
-    const newFavorites = isFav
-      ? favorites.filter((favId) => favId !== id)
-      : [...favorites, id];
+    const newFavorites = isFav ? favorites.filter((favId) => favId !== id) : [...favorites, id];
 
     setFavorites(newFavorites);
-    // ✨ 별을 누르는 순간 즉시 '변경됨' 상태로 전환
     setIsDirty(true);
   };
 
@@ -50,27 +50,21 @@ export default function Streamers() {
     if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
 
     saveTimerRef.current = setTimeout(async () => {
-      // ✨ 클로저(Closure)에 의해 이 타이머가 만들어질 당시의 favorites가 캡처됨
       const favoritesToSave = favorites;
-
       const toastId = toast.loading(t('common.favorite_saving'));
 
       try {
         const newFileId = await saveFavorites(accessToken, favoritesToSave, driveFileId);
         if (!driveFileId && newFileId) setDriveFileId(newFileId);
 
-        // ✨ 핵심 2: 저장이 끝난 후, 유저가 그사이 딴짓(추가 클릭)을 안 했는지 검사!
         if (latestFavoritesRef.current === favoritesToSave) {
           setIsDirty(false);
           toast.success(t('common.favorite_saved'), { id: toastId });
         } else {
-          // 유저가 그사이 별을 또 눌렀다면?
-          // isDirty를 풀지 않고, 토스트만 살짝 닫아줍니다. (새로운 타이머가 돌고 있을 테니까요)
           toast.dismiss(toastId);
         }
-
       } catch (error) {
-        console.error("구글 드라이브 저장 실패:", error);
+        console.error('구글 드라이브 저장 실패:', error);
         toast.error(t('common.favorite_failed'), { id: toastId });
       }
     }, 1200);
@@ -80,7 +74,6 @@ export default function Streamers() {
     };
   }, [favorites, isDirty, accessToken, driveFileId, setDriveFileId, t]);
 
-  // 현재 언어 설정에 맞춰 이름을 반환하는 헬퍼 함수
   const getLocalizedName = (v: VtuberProfile) => {
     const lang = i18n.language.split('-')[0];
     if (lang === 'en' && v.name_en) return v.name_en;
@@ -88,7 +81,6 @@ export default function Streamers() {
     return v.name;
   };
 
-  // ✨ 핵심: 공통 필터 목록에 검색 필터를 결합하여 목록을 계산합니다.
   const filteredVtubers = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     if (!query) return agencyFilteredVtubers;
@@ -102,8 +94,6 @@ export default function Streamers() {
   return (
     <main className="flex-1 flex flex-col bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
       <section className="flex-1 flex flex-col min-h-0 max-w-4xl mx-auto p-4 sm:p-6">
-
-        {/* 검색창 영역 */}
         <div className="relative mb-8 pt-4">
           <div className="absolute inset-y-0 left-0 pl-3 pt-4 flex items-center pointer-events-none">
             <Search className="h-5 w-5 text-gray-400" />
@@ -117,7 +107,6 @@ export default function Streamers() {
           />
         </div>
 
-        {/* 로딩 상태 표시 */}
         {isLoading ? (
           <div className="text-center py-12 text-gray-500 dark:text-gray-400">
             {t('common.loading')}
@@ -129,7 +118,10 @@ export default function Streamers() {
                 const isFav = favorites.includes(vtuber.id);
                 const displayName = getLocalizedName(vtuber);
                 const initial = displayName.charAt(0).toUpperCase();
-                const youtube_handle = vtuber.platforms.youtube?.replace('https://www.youtube.com/', '');
+                const youtubeHandle = vtuber.platforms.youtube?.replace(
+                  'https://www.youtube.com/',
+                  ''
+                );
 
                 return (
                   <div
@@ -141,17 +133,18 @@ export default function Streamers() {
                       className="absolute top-2 right-2 p-2 rounded-full hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors z-10"
                     >
                       <Star
-                        className={`w-5 h-5 transition-colors ${isFav
-                          ? 'text-yellow-400 fill-yellow-400'
-                          : 'text-gray-300 dark:text-gray-600 hover:text-yellow-400'
-                          }`}
+                        className={`w-5 h-5 transition-colors ${
+                          isFav
+                            ? 'text-yellow-400 fill-yellow-400'
+                            : 'text-gray-300 dark:text-gray-600 hover:text-yellow-400'
+                        }`}
                       />
                     </button>
 
                     <div className="relative w-16 h-16 mb-3">
-                      {youtube_handle ? (
+                      {youtubeHandle ? (
                         <img
-                          src={`https://unavatar.io/youtube/${youtube_handle}`}
+                          src={`https://unavatar.io/youtube/${youtubeHandle}`}
                           alt={displayName}
                           className="w-16 h-16 rounded-full shadow-sm object-cover bg-gray-100 dark:bg-gray-700"
                           onError={(e) => {
@@ -161,7 +154,7 @@ export default function Streamers() {
                         />
                       ) : null}
                       <div
-                        className={`w-16 h-16 rounded-full shadow-inner flex items-center justify-center text-white font-bold text-2xl absolute top-0 left-0 ${youtube_handle ? 'hidden' : ''}`}
+                        className={`w-16 h-16 rounded-full shadow-inner flex items-center justify-center text-white font-bold text-2xl absolute top-0 left-0 ${youtubeHandle ? 'hidden' : ''}`}
                         style={{ backgroundColor: '#cccccc' }}
                       >
                         {initial}
@@ -175,7 +168,6 @@ export default function Streamers() {
                       {vtuber.agency || t('common.independent')}
                     </span>
 
-                    {/* ✨ SVG 로고를 사용한 SNS 링크 영역 */}
                     {vtuber.platforms && Object.keys(vtuber.platforms).length > 0 && (
                       <div className="flex flex-wrap items-center justify-center gap-2.5 w-full">
                         {Object.entries(vtuber.platforms).map(([platform, url]) => {
@@ -186,7 +178,7 @@ export default function Streamers() {
                               href={url as string}
                               target="_blank"
                               rel="noopener noreferrer"
-                              onClick={(e) => e.stopPropagation()} // 카드 전체 클릭 이벤트 방지
+                              onClick={(e) => e.stopPropagation()}
                               className="block hover:opacity-70 transition-opacity transform hover:scale-110 duration-200"
                               title={t('common.visit_platform_channel', { name: logoInfo.name })}
                             >

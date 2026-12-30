@@ -13,18 +13,9 @@ export const agencyMap = new Map([
   ['Indie', 'Independents'],
 ]);
 
-const getSystemTheme = (): 'light' | 'dark' => {
-  // 브라우저 환경이 아닐 경우(안전장치) 기본값 'light' 반환
-  if (typeof window === 'undefined') return 'light';
-
-  // OS/브라우저가 다크 모드인지 확인
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-};
-
-// ✨ 기본값 자리에 getSystemTheme() 호출 결과를 넣어줍니다.
-// 사용자가 이미 사이트에서 테마를 수동으로 바꾼 적이 있다면(로컬 스토리지에 값이 있다면) 그 값을 우선하고,
-// 처음 접속한 사용자라면 기기 설정값을 따라갑니다.
-export const themeAtom = atomWithStorage<'light' | 'dark'>('theme', getSystemTheme());
+// SSR/클라이언트 첫 렌더 하이드레이션 불일치를 방지하기 위해 기본값은 'light'로 고정하고,
+// AppProviders 마운트 시 localStorage 및 시스템 테마 설정을 안전하게 동기화합니다.
+export const themeAtom = atomWithStorage<'light' | 'dark'>('theme', 'light');
 
 const agencyKeyStorage = {
   getItem: (key: string, initialValue: string): string => {
@@ -64,8 +55,7 @@ const agencyKeyStorage = {
 export const selectedAgencyKeyAtom = atomWithStorage<string>(
   'current-agency',
   'Vir',
-  agencyKeyStorage,
-  { getOnInit: true }
+  agencyKeyStorage
 );
 
 export const selectedAgencyAtom = atom<string>(
@@ -73,14 +63,16 @@ export const selectedAgencyAtom = atom<string>(
 );
 export const submitModalOpenAtom = atom<boolean>(false);
 
+// React Router location.state.fromLab 대체용 인메모리 상태
+export const labAccessAtom = atom<boolean>(false);
+
 export const eventsAtom = atom<VtuberEvent[]>([]);
 export const vtubersAtom = atom<VtuberProfile[]>([]);
 export const isDataLoadingAtom = atom<boolean>(true);
 
-// ✨ 3. 즐겨찾기 전역 상태 생성
 export const favoritesAtom = atomWithStorage<string[]>('my-favorites', []);
 
-// ✨ SSR 안전 세션 스토리지 설정
+// SSR 안전 세션 스토리지 설정
 const noopStringStorage = {
   getItem: () => null,
   setItem: () => {},
@@ -98,7 +90,6 @@ const getSessionStringStorage = () => {
 
 const createSessionStorage = <T>() => createJSONStorage<T>(getSessionStringStorage);
 
-// ✨ 일반 atom에서 atomWithStorage로 변경 (sessionStorage 사용)
 export const accessTokenAtom = atomWithStorage<string | null>(
   'google-access-token',
   null,
@@ -120,8 +111,8 @@ export const userInfoAtom = atomWithStorage<{
   createSessionStorage<{ name: string; picture: string } | null>()
 );
 
-export const showInactiveAtom = atomWithStorage('show-inactive', false); // 기본값: 숨김
-export const showGraduatedAtom = atomWithStorage('show-graduated', false); // 기본값: 숨김
+export const showInactiveAtom = atomWithStorage('show-inactive', false);
+export const showGraduatedAtom = atomWithStorage('show-graduated', false);
 
 const matchesAgencyFilter = (
   vtuber: VtuberProfile,

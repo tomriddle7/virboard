@@ -1,6 +1,8 @@
-import { format } from 'date-fns'
-import { useTranslation } from 'react-i18next'
-import 'react-big-calendar/lib/css/react-big-calendar.css'
+'use client';
+
+import { format } from 'date-fns';
+import { useTranslation } from 'react-i18next';
+import 'react-big-calendar/lib/css/react-big-calendar.css';
 import { Link } from 'lucide-react';
 import { useAtomValue } from 'jotai';
 import { eventsAtom, vtubersAtom } from '@/store/atoms';
@@ -8,7 +10,7 @@ import { getPlatformLogoInfo } from '@/constants/platforms';
 import EventBadges from '@/components/EventBadges';
 
 interface DetailPopupProps {
-  eventId: string; // ✨ 객체 대신 ID만 받습니다.
+  eventId: string;
   closeModal: () => void;
   specificLocation?: string;
 }
@@ -16,30 +18,24 @@ interface DetailPopupProps {
 function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps) {
   const { t } = useTranslation();
 
-  // ✨ 모달 내부에서 전역 상태를 직접 참조하여 데이터를 찾습니다.
   const events = useAtomValue(eventsAtom);
   const vtubers = useAtomValue(vtubersAtom);
 
-  const selectedEvent = events.find(e => {
-    // 🚨 타입 캐스팅을 통해 비교가 잘 되는지 확인 (숫자/문자열 차이 무시)
-    return String(e.id) === String(eventId);
-  });
+  const selectedEvent = events.find((e) => String(e.id) === String(eventId));
+  const vtuberInfo = selectedEvent
+    ? vtubers.find((v) => v.id === selectedEvent.vtuber_id)
+    : null;
 
-  const vtuberInfo = selectedEvent ? vtubers.find(v => v.id === selectedEvent.vtuber_id) : null;
-
-  // 이벤트가 없으면 렌더링하지 않거나 에러 처리
   if (!selectedEvent) return null;
 
   const displayLocation = specificLocation
-    ? specificLocation // 지도에서 특정 마커를 눌러서 열었을 때
+    ? specificLocation
     : selectedEvent.location?.split('|').join(', ');
 
   const hasValidStart = !Number.isNaN(selectedEvent.start.getTime());
   const hasValidEnd = !Number.isNaN(selectedEvent.end.getTime());
 
-  // 모바일 기본 공유 & PC 클립보드 복사 함수
   const handleShareLink = async () => {
-    // ✨ 다이렉트 랜딩용 공유 URL 생성 (SSR 안전을 위해 클릭 시점에 참조)
     const shareUrl = `${window.location.origin}/?eventId=${eventId}`;
 
     if (navigator.share) {
@@ -68,9 +64,11 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
       onMouseDown={(e) => e.stopPropagation()}
       onPointerDown={(e) => e.stopPropagation()}
       onTouchStart={(e) => e.stopPropagation()}
-      onClick={(e) => { e.stopPropagation(); closeModal(); }}
+      onClick={(e) => {
+        e.stopPropagation();
+        closeModal();
+      }}
     >
-      {/* ✨ 1. 최상위 부모: p-8 제거, overflow-hidden 및 flex-col 추가 */}
       <div
         className="bg-white dark:bg-gray-800 rounded-2xl max-w-md w-full mx-4 shadow-2xl relative border border-transparent dark:border-gray-700 transition-colors overflow-hidden flex flex-col"
         onMouseDown={(e) => e.stopPropagation()}
@@ -78,8 +76,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
         onTouchStart={(e) => e.stopPropagation()}
         onClick={(e) => e.stopPropagation()}
       >
-
-        {/* ✨ 2. 히어로 이미지 영역 (썸네일이 있을 때만 렌더링) */}
         {selectedEvent.thumbnail && (
           <div className="w-full aspect-video relative shrink-0 bg-gray-100 dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 -mb-5">
             <img
@@ -88,7 +84,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
               className="absolute inset-0 w-full h-full object-cover"
             />
 
-            {/* 썸네일 위 뱃지 오버레이 */}
             <EventBadges
               type={selectedEvent.type}
               color={selectedEvent.color}
@@ -98,22 +93,23 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
               className="absolute top-4 left-4 z-10"
             />
 
-            {/* 썸네일 위 닫기 버튼 오버레이 */}
             <button
               onClick={closeModal}
               className="absolute top-4 right-4 z-10 p-1.5 bg-black/50 hover:bg-black/70 text-white rounded-full transition-colors backdrop-blur-sm shadow-sm flex items-center justify-center"
             >
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M6 18L18 6M6 6l12 12" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2.5}
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             </button>
           </div>
         )}
 
-        {/* ✨ 3. 정보 및 기능 영역 (여기에 p-8을 다시 적용) */}
         <div className="p-8 flex flex-col">
-
-          {/* 썸네일이 '없을' 경우에만 원래 위치에 닫기 버튼과 뱃지 렌더링 */}
           {!selectedEvent.thumbnail && (
             <>
               <button
@@ -123,7 +119,6 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
                 ✕
               </button>
 
-              {/* 기존 일반 배지 영역 */}
               <EventBadges
                 type={selectedEvent.type}
                 color={selectedEvent.color}
@@ -134,18 +129,18 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
             </>
           )}
 
-          {/* 제목 및 날짜 */}
           <h3 className="text-2xl font-bold text-gray-800 dark:text-white mb-2 transition-colors">
             {selectedEvent.title}
           </h3>
           {hasValidStart && (
             <p className="text-sm text-gray-500 mb-6 dark:text-gray-400 transition-colors">
-              🗓️ {format(selectedEvent.start, "yyyy.MM.dd")}
-              {!['생일', '주년'].includes(selectedEvent.type!) && hasValidEnd && ` ~ ${format(selectedEvent.end, "yyyy.MM.dd")}`}
+              🗓️ {format(selectedEvent.start, 'yyyy.MM.dd')}
+              {!['생일', '주년'].includes(selectedEvent.type!) &&
+                hasValidEnd &&
+                ` ~ ${format(selectedEvent.end, 'yyyy.MM.dd')}`}
             </p>
           )}
 
-          {/* 상세 정보 리스트 */}
           <div className="space-y-4 bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border dark:border-gray-800 transition-colors">
             {selectedEvent.location && (
               <div>
@@ -158,9 +153,8 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
               </div>
             )}
 
-            {/* 링크 영역 렌더링 */}
             {['생일', '주년'].includes(selectedEvent.type!) ? (
-              (vtuberInfo?.platforms && Object.keys(vtuberInfo.platforms).length > 0) ? (
+              vtuberInfo?.platforms && Object.keys(vtuberInfo.platforms).length > 0 ? (
                 <div>
                   <div className="flex flex-wrap gap-2 items-center">
                     {Object.entries(vtuberInfo.platforms).map(([platform, url]) => {
@@ -191,7 +185,9 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
             ) : (
               selectedEvent.link && (
                 <div>
-                  <p className="text-xs text-gray-400 dark:text-gray-500 font-semibold mb-1">🔗 {t('popup.source')}</p>
+                  <p className="text-xs text-gray-400 dark:text-gray-500 font-semibold mb-1">
+                    🔗 {t('popup.source')}
+                  </p>
                   <a
                     href={selectedEvent.link}
                     target="_blank"
@@ -206,20 +202,20 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
 
             {selectedEvent.memo && (
               <div>
-                <p className="text-xs text-gray-400 dark:text-gray-500 font-semibold mb-1">📝 {t('popup.memo')}</p>
+                <p className="text-xs text-gray-400 dark:text-gray-500 font-semibold mb-1">
+                  📝 {t('popup.memo')}
+                </p>
                 {selectedEvent.memo.split('\\n').map((text, idx) => (
-                  <p key={`memo-${idx}`} className="text-sm font-medium text-gray-700 dark:text-gray-300">{text}</p>
+                  <p key={`memo-${idx}`} className="text-sm font-medium text-gray-700 dark:text-gray-300">
+                    {text}
+                  </p>
                 ))}
               </div>
             )}
           </div>
 
-          {/* 하단 확인 및 공유 버튼 */}
           <div className="flex gap-2 mt-6">
-            <button
-              onClick={closeModal}
-              className="vir-primary-btn w-full font-bold text-base"
-            >
+            <button onClick={closeModal} className="vir-primary-btn w-full font-bold text-base">
               {t('common.confirm')}
             </button>
             <button
@@ -232,7 +228,7 @@ function DetailPopup({ eventId, closeModal, specificLocation }: DetailPopupProps
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default DetailPopup
+export default DetailPopup;

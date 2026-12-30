@@ -1,5 +1,7 @@
+'use client';
+
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import {
   elementLabels,
   elementShortLabels,
@@ -8,12 +10,7 @@ import {
   getSurnameKey,
   mbtiWeights,
 } from '@/utils/naming';
-import type {
-  ElementKey,
-  NamingGender,
-  NamingStyle,
-  VtuberNamingResult,
-} from '@/utils/naming';
+import type { ElementKey, NamingGender, NamingStyle, VtuberNamingResult } from '@/utils/naming';
 
 const STYLE_LABELS: Record<NamingStyle, string> = {
   korean: '한국풍 (KR)',
@@ -21,7 +18,7 @@ const STYLE_LABELS: Record<NamingStyle, string> = {
   western: '서양풍 (EN)',
 };
 
-export default function VTuberNamingPoC() {
+export default function NamingView() {
   const [birthDate, setBirthDate] = useState('2000-05-15');
   const [birthTime, setBirthTime] = useState('12:00');
   const [debutDate, setDebutDate] = useState('');
@@ -103,15 +100,11 @@ export default function VTuberNamingPoC() {
             사주 용신·81수리 4격·음양조화·발음오행 기반 버튜버 이름 조합 실증
           </p>
         </div>
-        <Link
-          to="/naming/appraisal"
-          className="text-sm underline text-blue-600 dark:text-blue-400"
-        >
+        <Link href="/naming/appraisal" className="text-sm underline text-blue-600 dark:text-blue-400">
           이름 감정기(Beta)로 이동 →
         </Link>
       </header>
 
-      {/* 입력 폼 */}
       <form
         onSubmit={handleSubmit}
         className="border border-slate-200 dark:border-slate-800 rounded-lg p-5 space-y-4 bg-white dark:bg-slate-900"
@@ -313,16 +306,14 @@ export default function VTuberNamingPoC() {
         </div>
       )}
 
-      {/* 분석 및 추천 결과 */}
       {result && (
         <section className="space-y-4">
-          {/* 사주 & 오행 요약 */}
           <div className="border border-slate-200 dark:border-slate-800 rounded-lg p-4 bg-slate-50 dark:bg-slate-900/60 text-sm space-y-2">
             {result.saju && (
               <div className="flex flex-wrap gap-x-4 gap-y-1">
                 <span>
-                  <strong>사주 4주:</strong> {result.saju.pillars.year}년 {result.saju.pillars.month}월{' '}
-                  {result.saju.pillars.day}일 {result.saju.pillars.hour}시
+                  <strong>사주 4주:</strong> {result.saju.pillars.year}년 {result.saju.pillars.month}
+                  월 {result.saju.pillars.day}일 {result.saju.pillars.hour}시
                 </span>
                 <span>
                   <strong>제1용신:</strong> {elementShortLabels[result.birthPrimaryElement]}
@@ -348,8 +339,8 @@ export default function VTuberNamingPoC() {
 
             <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
               <span>
-                <strong>최종 타겟 오행:</strong> 1순위 {elementShortLabels[result.targetElement]} / 2순위{' '}
-                {elementShortLabels[result.secondaryTargetElement]}
+                <strong>최종 타겟 오행:</strong> 1순위 {elementShortLabels[result.targetElement]} /
+                2순위 {elementShortLabels[result.secondaryTargetElement]}
               </span>
               <span>
                 <strong>오행 점수:</strong>{' '}
@@ -426,7 +417,7 @@ export default function VTuberNamingPoC() {
                         {copiedId === item.id ? '복사됨!' : '한글 이름 복사'}
                       </button>
                       <Link
-                        to="/naming/appraisal"
+                        href="/naming/appraisal"
                         className="px-2.5 py-1 border border-slate-300 dark:border-slate-700 rounded hover:bg-slate-100 dark:hover:bg-slate-800"
                       >
                         감정기로 검증하기 →

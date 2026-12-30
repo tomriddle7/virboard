@@ -1,23 +1,26 @@
-import { useState, useMemo, useEffect } from "react";
-import { useTranslation } from "react-i18next";
-import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
-import "leaflet/dist/leaflet.css";
-import L from "leaflet";
+'use client';
+
+import { useState, useMemo, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
+import 'leaflet/dist/leaflet.css';
+import L from 'leaflet';
 import BottomDrawer from '@/components/BottomDrawer';
 import type { DrawerDataType } from '@/components/BottomDrawer';
-import DetailPopup from '@/components/DetailPopup'; // 상세 모달 띄우기용
-// 라이브러리 기본 아이콘 깨짐 방지 설정
-import { Navigation } from "lucide-react";
-import markerIcon from "leaflet/dist/images/marker-icon.png";
-import markerShadow from "leaflet/dist/images/marker-shadow.png";
+import DetailPopup from '@/components/DetailPopup';
+import { Navigation } from 'lucide-react';
+import markerIcon from 'leaflet/dist/images/marker-icon.png';
+import markerShadow from 'leaflet/dist/images/marker-shadow.png';
 import type { VtuberEvent } from '@/types/Event';
-
-import { useAtomValue } from "jotai";
+import { useAtomValue } from 'jotai';
 import { filteredEventsAtom } from '@/store/atoms';
 
+const markerIconUrl = typeof markerIcon === 'string' ? markerIcon : markerIcon.src;
+const markerShadowUrl = typeof markerShadow === 'string' ? markerShadow : markerShadow.src;
+
 const DefaultIcon = L.icon({
-  iconUrl: markerIcon,
-  shadowUrl: markerShadow,
+  iconUrl: markerIconUrl,
+  shadowUrl: markerShadowUrl,
   iconSize: [25, 41],
   iconAnchor: [12, 41],
 });
@@ -28,17 +31,13 @@ function LocateButton() {
   const map = useMap();
 
   return (
-    // leaflet 기본 줌 컨트롤(top: 10px, height: 약 74px) 바로 아래에 오도록 top 값을 90px로 강제 지정합니다.
-    // 왼쪽 여백은 기본 컨트롤과 동일하게 10px(left-[10px])로 맞춥니다.
     <div className="absolute top-[90px] left-[10px] z-1000">
       <button
         onClick={() => map.locate({ setView: false })}
         className="box-content w-[30px] h-[30px] flex items-center justify-center bg-white bg-clip-padding rounded border-2 border-black/20! hover:bg-gray-100 transition-colors focus:outline-none group cursor-pointer"
         title={t('map.find_my_location')}
       >
-        <Navigation
-          className="w-[18px] h-[18px] text-black fill-blue-500/10 group-hover:fill-blue-500/30"
-        />
+        <Navigation className="w-[18px] h-[18px] text-black fill-blue-500/10 group-hover:fill-blue-500/30" />
       </button>
     </div>
   );
@@ -69,7 +68,7 @@ function LocationController() {
   );
 }
 
-export default function EventMap() {
+export default function EventMapView() {
   const { t } = useTranslation();
   const baseFilteredEvents = useAtomValue(filteredEventsAtom);
 
@@ -79,63 +78,61 @@ export default function EventMap() {
     return d;
   }, []);
 
-  // ✨ 서랍(Drawer)에 넘겨줄 데이터를 관리할 상태 추가
   const [drawerData, setDrawerData] = useState<DrawerDataType | null>(null);
-
   const [selectedEventId, setSelectedEventId] = useState<string | null>(null);
   const [currentSpecificLocation, setCurrentSpecificLocation] = useState<string | null>(null);
 
   const filteredEvents = useMemo(() => {
-    return baseFilteredEvents.filter(event => {
-      if (!event.end) return true; // 종료일이 없으면 계속 노출
+    return baseFilteredEvents.filter((event) => {
+      if (!event.end) return true;
       const startDate = new Date(event.start);
       const endDate = new Date(event.end);
-      // 오늘을 기준으로 진행중인 이벤트만 true 반환
       return startDate <= today && today <= endDate && event.status === 'ongoing';
     });
   }, [baseFilteredEvents, today]);
 
   const groupedEvents = useMemo(() => {
-    const groups: Record<string, { locationName: string; lat: number; lng: number; events: VtuberEvent[] }> = {};
+    const groups: Record<
+      string,
+      { locationName: string; lat: number; lng: number; events: VtuberEvent[] }
+    > = {};
 
-    filteredEvents.forEach(event => {
-      // 위경도가 없는 데이터(온라인 행사나 주소 변환 실패 건)는 지도 표시 대상에서 제외
+    filteredEvents.forEach((event) => {
       if (!event.latitude || !event.longitude) return;
 
-      // 1. 파이프(|)를 기준으로 문자열을 배열로 분할
-      const locArray = (event.location || '').split('|').map(s => s.trim());
-      const latArray = String(event.latitude).split('|').map(s => parseFloat(s.trim()));
-      const lngArray = String(event.longitude).split('|').map(s => parseFloat(s.trim()));
+      const locArray = (event.location || '').split('|').map((s) => s.trim());
+      const latArray = String(event.latitude)
+        .split('|')
+        .map((s) => parseFloat(s.trim()));
+      const lngArray = String(event.longitude)
+        .split('|')
+        .map((s) => parseFloat(s.trim()));
 
-      // 2. 위경도 개수가 다를 수 있는 휴먼 에러를 방어하기 위해 최소 길이로 순회
       const minLength = Math.min(latArray.length, lngArray.length);
 
       for (let i = 0; i < minLength; i++) {
         const lat = latArray[i];
         const lng = lngArray[i];
 
-        // 유효한 숫자인지 방어 코드 추가
         if (isNaN(lat) || isNaN(lng)) continue;
 
         const key = `${lat},${lng}`;
 
         if (!groups[key]) {
           groups[key] = {
-            // 장소명이 누락되었을 경우 첫 번째 장소명으로 폴백(Fallback) 처리
             locationName: locArray[i] || locArray[0] || t('map.no_address'),
-            lat: lat,
-            lng: lng,
-            events: []
+            lat,
+            lng,
+            events: [],
           };
         }
-        // 해당 마커 그룹에 이벤트 추가
         groups[key].events.push(event);
       }
     });
 
     return Object.values(groups);
   }, [filteredEvents, t]);
-  // 기본 위치는 서울로 설정하되, 국외 이벤트도 모두 한 지도에 나옵니다.
+
   const position: [number, number] = [37.5665, 126.978];
 
   return (
@@ -147,54 +144,44 @@ export default function EventMap() {
           scrollWheelZoom={true}
           className="w-full flex-1 z-0"
         >
-          {/* ✨ OSM 표준 타일 레이어 */}
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           />
 
           <LocationController />
-
-          {/* ✨ 여기에 버튼 컴포넌트를 추가합니다! */}
           <LocateButton />
 
-          {/* ✨ 이벤트 마커 렌더링 */}
-          {groupedEvents.map((group, index) => {
-            return (
-              <Marker
-                key={`marker-${index}`}
-                position={[group.lat, group.lng]}
-                eventHandlers={{
-                  click: () => {
-                    // 마커를 클릭하면 해당 위치의 행사 배열(group) 전체를 서랍으로 넘깁니다!
-                    setDrawerData({
-                      location: group.locationName, // 대표 장소명
-                      events: group.events // 필터링 없이 그대로 넘김
-                    });
-                  }
-                }}
-              />
-            );
-          })}
+          {groupedEvents.map((group, index) => (
+            <Marker
+              key={`marker-${index}`}
+              position={[group.lat, group.lng]}
+              eventHandlers={{
+                click: () => {
+                  setDrawerData({
+                    location: group.locationName,
+                    events: group.events,
+                  });
+                },
+              }}
+            />
+          ))}
         </MapContainer>
-        {/* ✨ 서랍 컴포넌트 렌더링 */}
+
         <BottomDrawer
           drawerData={drawerData}
           onClose={() => setDrawerData(null)}
           onEventClick={(id) => {
-            // 서랍 안의 행사 카드를 누르면 상세 팝업을 띄웁니다!
             setSelectedEventId(id);
             setCurrentSpecificLocation(drawerData?.location || t('map.no_address'));
           }}
         />
 
-        {/* ✨ 상세 팝업 렌더링 (Home.tsx와 동일한 방식) */}
         {selectedEventId && (
           <DetailPopup
-            eventId={selectedEventId} // ✨ 객체 대신 ID만 심플하게 전달!
-            specificLocation={currentSpecificLocation || undefined} // null일 경우 undefined로 처리
+            eventId={selectedEventId}
+            specificLocation={currentSpecificLocation || undefined}
             closeModal={() => {
-              // ✅ 모달을 닫을 때 두 상태를 모두 초기화
               setSelectedEventId(null);
               setCurrentSpecificLocation(null);
             }}
